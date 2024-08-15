@@ -68,5 +68,12 @@
     "answer": "Math.abs(a-b)",
     "correct": true,
     "timestamp": 1723746808382
+  },
+  {
+    "name": "Manhattan distance",
+    "canonical": "Math.abs(x1 - x2) + Math.abs(y1 - y2)",
+    "answer": "Math.abs(y2-y1)+Math.abs(x2-x1)",
+    "correct": true,
+    "timestamp": 1723747071363
   }
 ]
