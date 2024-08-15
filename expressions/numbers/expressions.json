@@ -89,5 +89,12 @@
     "answer": "1*100*365*24*60*60",
     "correct": true,
     "timestamp": 1723746153353
+  },
+  {
+    "name": "Fraction of an hour",
+    "canonical": "58 / 60",
+    "answer": "58/60",
+    "correct": true,
+    "timestamp": 1723746215130
   }
 ]
