@@ -47,5 +47,12 @@
     "answer": "6432-4000",
     "correct": true,
     "timestamp": 1723744460673
+  },
+  {
+    "name": "Area of circle with radius 2",
+    "canonical": "Math.PI * 4",
+    "answer": "2*2*Math.PI",
+    "correct": true,
+    "timestamp": 1723745964958
   }
 ]
