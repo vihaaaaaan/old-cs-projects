@@ -54,5 +54,12 @@
     "answer": "2*2*Math.PI",
     "correct": true,
     "timestamp": 1723745964958
+  },
+  {
+    "name": "Seconds in a day",
+    "canonical": "24 * 60 * 60",
+    "answer": "1*24*60*60",
+    "correct": true,
+    "timestamp": 1723746058216
   }
 ]
