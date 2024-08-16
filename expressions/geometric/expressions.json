@@ -103,5 +103,12 @@
     "answer": "2*Math.PI*r",
     "correct": true,
     "timestamp": 1723831330670
+  },
+  {
+    "name": "The curved surface area of a cylinder",
+    "canonical": "Math.PI * 2 * r * h",
+    "answer": "Math.PI*r*r*h",
+    "correct": false,
+    "timestamp": 1723831412956
   }
 ]
