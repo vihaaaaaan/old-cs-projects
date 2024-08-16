@@ -131,5 +131,12 @@
     "answer": "(2*Math.PI*r*h)+2*(2*Math.PI*r)",
     "correct": false,
     "timestamp": 1723831540679
+  },
+  {
+    "name": "Total surface area of a cylinder",
+    "canonical": "Math.PI * 2 * r * (h + r)",
+    "answer": "(2*Math.PI*r*h)+2*(Math.PI*r*r)",
+    "correct": true,
+    "timestamp": 1723831581612
   }
 ]
