@@ -152,5 +152,12 @@
     "answer": "Math.PI*r*s",
     "correct": true,
     "timestamp": 1723831803249
+  },
+  {
+    "name": "Total surface area of a cone from slant height",
+    "canonical": "Math.PI * r * (r + s)",
+    "answer": "(Math.Pi*r*s)+(Math.PI*r*r)",
+    "correct": false,
+    "timestamp": 1723831883189
   }
 ]
