@@ -215,5 +215,12 @@
     "answer": "(Math.PI*r*s)+(Math.PI*r*r)",
     "correct": true,
     "timestamp": 1723831965811
+  },
+  {
+    "name": "Total surface area of a cone from height",
+    "canonical": "Math.PI * r * (r + Math.sqrt(h ** 2 + r ** 2))",
+    "answer": "(Math.PI*r*Math.sqrt(r*r+h*h))+(Math.PI*r*r)",
+    "correct": true,
+    "timestamp": 1723832540239
   }
 ]
