@@ -68,5 +68,12 @@
     "answer": "s**2",
     "correct": true,
     "timestamp": 1723831159063
+  },
+  {
+    "name": "Area of a rectangle",
+    "canonical": "w*h",
+    "answer": "w*h",
+    "correct": true,
+    "timestamp": 1723831173333
   }
 ]
