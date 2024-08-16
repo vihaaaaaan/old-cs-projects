@@ -89,5 +89,12 @@
     "answer": "(b1+b2)/2*h",
     "correct": true,
     "timestamp": 1723831266430
+  },
+  {
+    "name": "Area of a circle",
+    "canonical": "Math.PI*r*r",
+    "answer": "Math.PI*r*r",
+    "correct": true,
+    "timestamp": 1723831297507
   }
 ]
