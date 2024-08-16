@@ -96,5 +96,12 @@
     "answer": "Math.PI*r*r",
     "correct": true,
     "timestamp": 1723831297507
+  },
+  {
+    "name": "Circumference of a circle",
+    "canonical": "Math.PI * 2 * r",
+    "answer": "2*Math.PI*r",
+    "correct": true,
+    "timestamp": 1723831330670
   }
 ]
