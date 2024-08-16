@@ -278,5 +278,12 @@
     "answer": "Math.sqrt((Math.abs(y2-y1)**2)+(Math.abs(x2-x1)**2))",
     "correct": false,
     "timestamp": 1723832963744
+  },
+  {
+    "name": "Length of hypotenuse",
+    "canonical": "Math.sqrt(a ** 2 + b ** 2)",
+    "answer": "Math.sqrt((Math.abs(a)**2)+(Math.abs(b)**2))",
+    "correct": true,
+    "timestamp": 1723832993006
   }
 ]
