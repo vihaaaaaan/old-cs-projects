@@ -250,5 +250,12 @@
     "answer": "4/3*(Math.PI*r*r)",
     "correct": false,
     "timestamp": 1723832668821
+  },
+  {
+    "name": "Volume of sphere",
+    "canonical": "4/3 * Math.PI * r ** 3",
+    "answer": "4/3*(Math.PI*r**2)",
+    "correct": false,
+    "timestamp": 1723832708984
   }
 ]
