@@ -222,5 +222,12 @@
     "answer": "(Math.PI*r*Math.sqrt(r*r+h*h))+(Math.PI*r*r)",
     "correct": true,
     "timestamp": 1723832540239
+  },
+  {
+    "name": "Volume of a cone",
+    "canonical": "Math.PI * r ** 2 * h / 3",
+    "answer": "(Math.PI*r*r*h)/3",
+    "correct": true,
+    "timestamp": 1723832587577
   }
 ]
