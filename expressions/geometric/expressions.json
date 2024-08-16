@@ -54,5 +54,12 @@
     "answer": "(w*2)+(l*h)",
     "correct": false,
     "timestamp": 1723831103788
+  },
+  {
+    "name": "Perimeter of a rectangle",
+    "canonical": "2 * (w + h)",
+    "answer": "(w*2)+(h*2)",
+    "correct": true,
+    "timestamp": 1723831110882
   }
 ]
