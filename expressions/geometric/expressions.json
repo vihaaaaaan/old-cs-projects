@@ -236,5 +236,12 @@
     "answer": "5*(Math.PI*r*r)",
     "correct": false,
     "timestamp": 1723832632808
+  },
+  {
+    "name": "Surface area of a sphere",
+    "canonical": "4 * Math.PI * r ** 2",
+    "answer": "4*(Math.PI*r*r)",
+    "correct": true,
+    "timestamp": 1723832638234
   }
 ]
