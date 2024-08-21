@@ -35,7 +35,7 @@
  *
  */
 
-drawLine(100, 50, width/2, height/2, 'red');
+drawLine(100, 50, 100, 200, 'red');
 
 //drawRect(50, 50, 60, 40, 'black');
 
