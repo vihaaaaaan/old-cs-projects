@@ -42,6 +42,6 @@
 drawFilledCircle(width/2, height/2, 75, 'yellow');
 
 drawCircle(width/2.2, height/2.2, 10, 'blue');
-drawCircle(width/1.8, height/2.2, 10, 'blue');
+drawCircle(width/1.3, height/2.2, 10, 'blue');
 
 //drawFilledRect(5, height - 20, 45, 15, 'purple');
