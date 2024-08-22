@@ -35,6 +35,11 @@
  *
  */
 
+document.addEventListener("click", (event) => {
+  console.log(`X: ${event.x}, Y: ${event.y}`)
+});
+
+
 //drawLine(100, 50, 100, 200, 'red');
 
 //drawRect(50, 50, 60, 40, 'black');
