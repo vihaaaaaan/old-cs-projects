@@ -70,19 +70,3 @@ drawCircle(width/1.83, height/2.2, 12, 'white', 3.5);
 drawFilledRect(340, 170, 30, 20, 'yellow');
 drawTopCircle(width/2, height/2.6, 70, 'orange');
 drawFilledRect(350, 146, 180, 20, 'orange');
-drawFilledCircle(width - 420, height - 200, 10, 'white');
-drawCircle(width - 420, height - 200, 10, 'black',3.25);
-drawFilledCircle(width - 480, height - 200, 10, 'white')
-drawCircle(width - 480, height - 200, 10, 'black', 3.25)
-drawFilledCircle(width - 450, height - 150, 20, 'white')
-drawCircle(width - 450, height - 150, 20, 'black',3.25)
-drawFilledRect(410, height - 176, 90, 25, 'orange');
-drawFilledRect(410, height - 225, 100, 25, 'orange');
-drawFilledCircle(450, height - 27, 70, 50, 'orange');
-drawCircle(450, height - 27, 70,  'black', 10);
-drawFilledRect(322, height - 90, 70, 90, 'LightGrey');
-drawFilledRect(510, height - 90, 70, 90, 'LightGrey');
-drawLine(395, 289, 398, 361, 'black', 10);
-drawLine(505, 292, 505, 363, 'black', 10);
-drawLine(427, 313, 424, 361, 'black', 5);
-drawLine(475, 314, 478, 361, 'black', 5);
