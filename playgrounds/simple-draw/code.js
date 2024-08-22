@@ -39,14 +39,21 @@ document.addEventListener("click", (event) => {
   console.log(`X: ${event.x}, Y: ${event.y}`)
 });
 
+const drawHalfCircle = (x, y, r, color) => {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.ellipse(x, y, r, r, 0, 0, Math.PI);
+  ctx.fill();
+};
+
 
 //drawLine(100, 50, 100, 200, 'red');
 
 //drawRect(50, 50, 60, 40, 'black');
 
 drawFilledRect(0, 0, 1000, 1000, 'lightblue');
-drawFilledCircle(width/2, height/2.6, 70, 'orange');
-drawFilledRect(300, 160, 800, 100, 'lightblue');
+drawHalfCircle(width/2, height/2.6, 70, 'orange');
+
 drawFilledCircle(width/2, height/2, 75, 'yellow');
 drawFilledCircle(width/2, height/1.7, 25, 'blue');
 drawFilledCircle(width/2, height/1.9, 35, 'yellow');
