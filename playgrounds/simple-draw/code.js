@@ -82,7 +82,7 @@ drawFilledCircle(450, height - 27, 70, 50, 'orange');
 drawCircle(450, height - 27, 70,  'black', 10);
 drawFilledRect(322, height - 90, 70, 90, 'LightBlue');
 drawFilledRect(510, height - 90, 70, 90, 'LightBlue');
-drawLine(395, 292, 398, 361, 'black', 10);
+drawLine(395, 292, 398, 400, 'black', 10);
 drawLine(505, 292, 505, 363, 'black', 10);
 drawLine(427, 313, 424, 361, 'black', 5);
 drawLine(475, 314, 478, 361, 'black', 5);
