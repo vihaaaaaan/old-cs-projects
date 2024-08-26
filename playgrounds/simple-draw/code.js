@@ -57,6 +57,10 @@ const drawTopCircle = (x, y, r, color) => {
 
 //drawRect(50, 50, 60, 40, 'black');
 
+let hatX = width/2;
+let hatY = height/2;
+
+
 drawFilledRect(0, 0, 1000, 1000, 'lightblue');
 
 drawFilledCircle(width/2, height/2, 75, 'yellow');
