@@ -57,6 +57,10 @@ const drawTopCircle = (x, y, r, color) => {
 
 //drawRect(50, 50, 60, 40, 'black');
 
+let x = width/2;
+let y = height/2;
+
+
 let hatX = width/2;
 let hatY = height/2;
 
