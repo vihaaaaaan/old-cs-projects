@@ -57,26 +57,26 @@ const drawTopCircle = (x, y, r, color) => {
 
 //drawRect(50, 50, 60, 40, 'black');
 
-let x = width / 2;
+let x = width/2;
 let y = height/2;
 
 
-let hatX = x;
+let hatX = width/2;
 let hatY = height/2;
 
 
 drawFilledRect(0, 0, 1000, 1000, 'lightblue');
 
-drawFilledCircle(x.45, height/1.95, 15, 'blue');
-drawCircle(x.45, height/1.95, 15, 'black', 3.5);
-drawFilledCircle(x, height/2, 75, 'yellow');
-drawFilledCircle(x, height/1.7, 25, 'blue');
-drawFilledCircle(x, height/1.9, 35, 'yellow');
-drawFilledCircle(x.2, height/2.2, 10, 'blue');
+drawFilledCircle(width/2.45, height/1.95, 15, 'blue');
+drawCircle(width/2.45, height/1.95, 15, 'black', 3.5);
+drawFilledCircle(width/2, height/2, 75, 'yellow');
+drawFilledCircle(width/2, height/1.7, 25, 'blue');
+drawFilledCircle(width/2, height/1.9, 35, 'yellow');
+drawFilledCircle(width/2.2, height/2.2, 10, 'blue');
 drawFilledCircle(width/1.83, height/2.2, 10, 'blue');
-drawCircle(x, height/2, 78, 'black', 7);
-drawCircle(x.2, height/2.2, 12, 'white', 3.5);
+drawCircle(width/2, height/2, 78, 'black', 7);
+drawCircle(width/2.2, height/2.2, 12, 'white', 3.5);
 drawCircle(width/1.83, height/2.2, 12, 'white', 3.5);
 drawFilledRect(395, 175, 30, 20, 'yellow');
-drawTopCircle(x, height/2.5, 70, 'orange');
+drawTopCircle(width/2, height/2.5, 70, 'orange');
 drawFilledRect(350, 153, 160, 20, 'orange');
