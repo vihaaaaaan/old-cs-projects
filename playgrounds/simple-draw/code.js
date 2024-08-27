@@ -79,4 +79,4 @@ drawCircle(width/2.2, height/2.2, 12, 'white', 3.5);
 drawCircle(width/1.83, height/2.2, 12, 'white', 3.5);
 drawFilledRect(width/2.37, height/2.6, 30, 20, 'yellow');
 drawTopCircle(width/2, height/2.5, 70, 'orange');
-drawFilledRect(width/3.5, 153, 160, 20, 'orange');
+drawFilledRect(width/3.5, height/1.6, 160, 20, 'orange');
