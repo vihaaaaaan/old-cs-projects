@@ -67,6 +67,7 @@ let hatY = height/2;
 
 drawFilledRect(0, 0, 1000, 1000, 'lightblue');
 
+drawFilledCircle(width/2.5, height/1.95, 15, 'blue');
 drawFilledCircle(width/2, height/2, 75, 'yellow');
 drawFilledCircle(width/2, height/1.7, 25, 'blue');
 drawFilledCircle(width/2, height/1.9, 35, 'yellow');
@@ -78,4 +79,3 @@ drawCircle(width/1.83, height/2.2, 12, 'white', 3.5);
 drawFilledRect(395, 175, 30, 20, 'yellow');
 drawTopCircle(width/2, height/2.5, 70, 'orange');
 drawFilledRect(350, 153, 160, 20, 'orange');
-drawFilledCircle(width/2.5, height/1.95, 15, 'blue');
