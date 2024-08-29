@@ -73,6 +73,6 @@ drawFilledRect(
   width / 2 - 70 - 55,
   height / 2 - 52,
   70 * 2 + 55,
-  height / 18,
+  20,
   "pink",
 );
