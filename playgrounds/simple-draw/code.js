@@ -55,7 +55,7 @@ const drawTopCircle = (x, y, r, color) => {
 
 drawFilledRect(0, 0, 1000, 1000, "lightblue");
 
-drawFilledCircle(width / 2 - 80, height / 1.95, 15, "blue");
+//drawFilledCircle(width / 2 - 80, height / 1.95, 15, "blue");
 drawFilledCircle(width / 2 + 80, height / 1.95, 15, "blue");
 drawCircle(width / 2 + 80, height / 1.95, 15, "black", 3.5);
 drawCircle(width / 2 - 80, height / 1.95, 15, "black", 3.5);
@@ -66,13 +66,9 @@ drawFilledCircle(width / 2.2, height / 2.2, 10, "blue");
 drawFilledCircle(width / 1.83, height / 2.2, 10, "blue");
 drawCircle(width / 2, height / 2, 78, "black", 7);
 drawCircle(width / 2.2, height / 2.2, 12, "white", 3.5);
+
 drawCircle(width / 1.83, height / 2.2, 12, "white", 3.5);
 drawFilledRect(width / 2 - 55, height / 2.5, 30, 20, "yellow");
+
 drawTopCircle(width / 2, height / 2.5, 70, "orange");
-drawFilledRect(
-  width / 2 - 70 - 55,
-  height / 2 - 52,
-  70 * 2 + 55,
-  20,
-  "pink",
-);
+drawFilledRect(width / 2 - 70 - 55, height / 2 - 52, 70 * 2 + 55, 20, "pink");
