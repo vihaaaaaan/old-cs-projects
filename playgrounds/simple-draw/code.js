@@ -75,4 +75,4 @@ drawTopCircle(width / 2, height / 2.5, 70, "orange");
 drawFilledRect(width / 2 - 70 - 55, height / 2 - 52, 70 * 2 + 55, 20, "orange");
 }
 
-face(1500, 1500)
+face(500, 500)
