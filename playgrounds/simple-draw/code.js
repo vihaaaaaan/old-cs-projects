@@ -58,7 +58,7 @@ const drawTopCircle = (x, y, r, color) => {
 drawFilledRect(0, 0, 1000, 1000, 'lightblue');
 
 drawFilledCircle(width/2-40, height/1.95, 15, 'blue');
-drawFilledCircle(width/2.45, height/1.95, 15, 'blue');
+//drawFilledCircle(width/2.45, height/1.95, 15, 'blue');
 drawCircle(width/2.45, height/1.95, 15, 'black', 3.5);
 drawFilledCircle(width/2, height/2, 75, 'yellow');
 drawFilledCircle(width/2, height/1.7, 25, 'blue');
