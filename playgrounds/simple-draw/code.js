@@ -72,7 +72,7 @@ drawTopCircle(width / 2, height / 2.5, 70, "orange");
 drawFilledRect(
   width / 2 - 70,
   height / 2 - 52,
-  70,
+  70 * 2,
   height / 18,
   "pink",
 );
