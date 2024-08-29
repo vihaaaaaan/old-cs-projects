@@ -58,11 +58,11 @@ drawFilledCircle(x - 80, y-10, 15, "blue");
 drawFilledCircle(x + 80, y-10, 15, "blue");
 drawCircle(x + 80, y-10, 15, "black", 3.5);
 drawCircle(x - 80, y-10, 15, "black", 3.5);
-drawFilledCircle(width / 2, height / 2, 75, "yellow");
-drawFilledCircle(width / 2, height / 1.7, 25, "blue");
-drawFilledCircle(width / 2, height / 1.9, 35, "yellow");
+drawFilledCircle(x, y, 75, "yellow");
+drawFilledCircle(x, y-25, 25, "blue");
+drawFilledCircle(x, height / 1.9, 35, "yellow");
 
-drawCircle(width / 2, height / 2, 78, "black", 7);
+drawCircle(x, height / 2, 78, "black", 7);
 
 drawCircle(width / 1.83, height / 2.2, 12, "white", 3.5);
 drawFilledCircle(width / 1.83, height / 2.2, 10, "blue");
@@ -71,8 +71,9 @@ drawFilledCircle(width / 2.2, height / 2.2, 10, "blue");
 drawCircle(width / 2.2, height / 2.2, 12, "white", 3.5);
 drawFilledRect(width / 2.2 - 12, height / 2.2-20, 24, 20, "yellow");
 
-drawTopCircle(width / 2, height / 2.5, 70, "orange");
-drawFilledRect(width / 2 - 70 - 55, height / 2 - 52, 70 * 2 + 55, 20, "orange");
+drawTopCircle(x, height / 2.5, 70, "orange");
+drawFilledRect(x - 70 - 55, height / 2 - 52, 70 * 2 + 55, 20, "orange");
 }
 
 face(100, 100)
+
