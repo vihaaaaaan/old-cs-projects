@@ -119,7 +119,7 @@ animate((t) => {
   drawFilledCircle((xposition), (yposition), 70, 'brown');
   drawCircle((xposition), (yposition), 70, 'black', 4);
   
-  face(xpos, ypos)
+  face(xposition, yposition)
  
  //if(xpos = width) {
  // (xspeed=-yspeed)
