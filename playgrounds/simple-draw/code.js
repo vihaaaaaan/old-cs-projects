@@ -82,24 +82,6 @@ let yposition=100
 let speedx=10
 let speedy=10
 
-/*animate() => {
-  clear();
-
-
-
-
-
-
-
-
-
-
-
-
-}
-
-
-*/
 
 
 
