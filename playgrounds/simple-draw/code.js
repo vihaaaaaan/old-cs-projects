@@ -96,22 +96,22 @@ animate(() => {
 
 
   
-  face(xposition, yposition, 30)
+  face(xposition, yposition, 15)
  
 
 
-  if(yposition > height-120) {
+  if(yposition > height-100) {
     (speedy=-speedy)
   }
-  if(yposition < 120) {
+  if(yposition < 100) {
     (speedy=-speedy)
   }
 
-  if(xposition > width - 120) {
+  if(xposition > width - 100) {
     (speedx=-speedx)
   }
 
-  if(xposition < 120) {
+  if(xposition < 100) {
     (speedx=-speedx)
   }
   
