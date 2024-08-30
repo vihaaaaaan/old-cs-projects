@@ -106,7 +106,7 @@ let speedy=10
 
 
 
-animate((t) => {
+animate(() => {
   clear();
 
   yposition= yposition+speedy;
@@ -116,8 +116,7 @@ animate((t) => {
    // yspeed = yspeed -1
  // }
 
-  drawFilledCircle((xposition), (yposition), 70, 'brown');
-  drawCircle((xposition), (yposition), 70, 'black', 4);
+
   
   face(xposition, yposition)
  
