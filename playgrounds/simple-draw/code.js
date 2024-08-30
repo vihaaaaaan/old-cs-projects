@@ -75,5 +75,5 @@ drawTopCircle(x, y - 52, 70, "orange");
 drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20, "orange");
 }
 
-face(100, 100)
+face(200, 200)
 
