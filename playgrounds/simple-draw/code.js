@@ -77,3 +77,66 @@ drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20, "orange");
 
 face(200, 200)
 
+let xposition=100
+let yposition=100
+let speedx=10
+let speedy=10
+
+/*animate() => {
+  clear();
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+*/
+
+
+
+
+
+
+animate((t) => {
+  clear();
+
+  yposition= yposition+speedy;
+  xposition= xposition+speedx;
+
+ // if(yspeed<1) {
+   // yspeed = yspeed -1
+ // }
+
+  drawFilledCircle((xposition), (yposition), 70, 'brown');
+  drawCircle((xposition), (yposition), 70, 'black', 4);
+  
+  face(xpos, ypos)
+ 
+ //if(xpos = width) {
+ // (xspeed=-yspeed)
+
+  if(yposition > height-100) {
+    (speedy=-speedy)
+  }
+  if(yposition < 100) {
+    (speedy=-speedy)
+  }
+
+  if(xposition > width - 100) {
+    (speedx=-speedx)
+  }
+
+  if(xposition < 100) {
+    (speedx=-speedx)
+  }
+  
+});
