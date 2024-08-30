@@ -53,29 +53,30 @@ const drawTopCircle = (x, y, r, color) => {
   ctx.fill();
 };
 
-const face = (x,y) => {
-drawFilledCircle(x - 80, y-10, 15, "blue");
-drawFilledCircle(x + 80, y-10, 15, "blue");
-drawCircle(x + 80, y-10, 15, "black", 3.5);
-drawCircle(x - 80, y-10, 15, "black", 3.5);
-drawFilledCircle(x, y, 75, "yellow");
-drawFilledCircle(x, y+33, 25, "blue");
-drawFilledCircle(x, y+10, 35, "yellow");
+const face = (x,y, s) => {
+drawFilledCircle(x - 80, y-10, s, "blue");
+drawFilledCircle(x + 80, y-10, s, "blue");
+drawCircle(x + 80, y-10, s, "black", 3.5);
+drawCircle(x - 80, y-10, s, "black", 3.5);
+drawFilledCircle(x, y, 75/15*s, "yellow");
+drawFilledCircle(x, y+33, 25/15*s, "blue");
+drawFilledCircle(x, y+10, 35/15*s, "yellow");
 
-drawCircle(x, y, 78, "black", 7);
+drawCircle(x, y, 78/15*s, "black", 7);
 
-drawCircle(x+35, y-15, 12, "white", 3.5);
-drawFilledCircle(x+35, y-15, 10, "blue");
+drawCircle(x+35, y-15, 12/15*s, "white", 3.5);
+drawFilledCircle(x+35, y-15, 10/15*s, "blue");
 
-drawFilledCircle(x-40, y-15, 10, "blue");
-drawCircle(x-40, y-15, 12, "white", 3.5);
-drawFilledRect(x-40 - 12, y-20-15, 24, 20, "yellow");
+drawFilledCircle(x-40, y-15, 10/15*s, "blue");
+drawCircle(x-40, y-15, 12/15*s, "white", 3.5);
+drawFilledRect(x-40 - 12, y-20-15, 24/15*s, 20/15*s, "yellow");
 
-drawTopCircle(x, y - 52, 70, "orange");
-drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20, "orange");
+drawTopCircle(x, y - 52, 70/15*s, "orange");
+drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20/15*s, "orange");
 }
 
-face(200, 200)
+face(200, 200 ,15)
+face 
 
 let xposition=100
 let yposition=100
