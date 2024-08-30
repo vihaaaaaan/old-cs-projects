@@ -77,7 +77,7 @@ drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20, "orange");
 
 face(200, 200)
 
-let xposition=50
+let xposition=100
 let yposition=100
 let speedx=10
 let speedy=10
