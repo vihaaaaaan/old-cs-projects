@@ -98,8 +98,7 @@ animate(() => {
   
   face(xposition, yposition)
  
- //if(xpos = width) {
- // (xspeed=-yspeed)
+
 
   if(yposition > height-100) {
     (speedy=-speedy)
