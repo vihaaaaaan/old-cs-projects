@@ -79,8 +79,8 @@ face(200, 200)
 
 let xposition=100
 let yposition=100
-let speedx=30
-let speedy=10
+let speedx=3
+let speedy=1
 
 
 
