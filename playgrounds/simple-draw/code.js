@@ -100,18 +100,18 @@ animate(() => {
  
 
 
-  if(yposition > height-100*2) {
+  if(yposition > height-120) {
     (speedy=-speedy)
   }
-  if(yposition < 100*2) {
+  if(yposition < 120) {
     (speedy=-speedy)
   }
 
-  if(xposition > width - 100*2) {
+  if(xposition > width - 120) {
     (speedx=-speedx)
   }
 
-  if(xposition < 100*2) {
+  if(xposition < 120) {
     (speedx=-speedx)
   }
   
