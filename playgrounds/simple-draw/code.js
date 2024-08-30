@@ -75,8 +75,7 @@ drawTopCircle(x, y - 52, 70/15*s, "orange");
 drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20/15*s, "orange");
 }
 
-face(200, 200 ,15)
-face 
+
 
 let xposition=100
 let yposition=100
@@ -97,7 +96,7 @@ animate(() => {
 
 
   
-  face(xposition, yposition)
+  face(xposition, yposition, 15)
  
 
 
