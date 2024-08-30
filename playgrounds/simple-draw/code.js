@@ -96,7 +96,7 @@ animate(() => {
 
 
   
-  face(xposition, yposition, 20)
+  face(xposition, yposition, 5)
  
 
 
