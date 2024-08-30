@@ -62,7 +62,7 @@ drawFilledCircle(x, y, 75, "yellow");
 drawFilledCircle(x, y-25, 25, "blue");
 drawFilledCircle(x, height / 1.9, 35, "yellow");
 
-drawCircle(x, height / 2, 78, "black", 7);
+drawCircle(x, y, 78, "black", 7);
 
 drawCircle(width / 1.83, height / 2.2, 12, "white", 3.5);
 drawFilledCircle(width / 1.83, height / 2.2, 10, "blue");
