@@ -72,7 +72,7 @@ drawCircle(x-40, y-15, 12/15*s, "white", 3.5);
 drawFilledRect(x-40 - 12, y-20-15, 24/15*s, 20/15*s, "yellow");
 
 drawTopCircle(x, y - 52, 70/15*s, "orange");
-drawFilledRect(x - 70 - 55, y - 52, 70 * 2 + 55, 20/15*s, "orange");
+drawFilledRect(x - 70 - 55, y - 52, (70 * 2 + 55)/15*s, 20/15*s, "orange");
 }
 
 
