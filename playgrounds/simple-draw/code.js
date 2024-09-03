@@ -77,8 +77,8 @@ drawFilledRect((x - 70 - 55)/15*s, (y - 52)/15*s, (70 * 2 + 55)/15*s, 20/15*s, "
 
 
 
-let xposition=100
-let yposition=100
+let xposition=50
+let yposition=50
 let speedx=12
 let speedy=12
 
