@@ -5,5 +5,12 @@
     "answer": "enoughSleep&&keepingUp",
     "correct": true,
     "timestamp": 1725388842865
+  },
+  {
+    "name": "Energetic?",
+    "canonical": "enoughSleep && !justWorkedOut",
+    "answer": "enoughSleep&&!justWorkedOut",
+    "correct": true,
+    "timestamp": 1725388862214
   }
 ]
