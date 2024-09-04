@@ -16,3 +16,7 @@
  *   - Globby Birds eat fish, mice, and nuts.
  *
  */
+
+const isFlobbyBird = (birdRed, spotted) => {
+  return birdRed&&spotted
+}
