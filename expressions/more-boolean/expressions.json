@@ -40,5 +40,12 @@
     "answer": "!hungry&&interested",
     "correct": true,
     "timestamp": 1725472433782
+  },
+  {
+    "name": "In the room where it happens?",
+    "canonical": "inTheClass || isProctor",
+    "answer": "inTheClass||isProctor",
+    "correct": true,
+    "timestamp": 1725472452157
   }
 ]
