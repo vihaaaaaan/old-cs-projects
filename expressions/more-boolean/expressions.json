@@ -47,5 +47,12 @@
     "answer": "inTheClass||isProctor",
     "correct": true,
     "timestamp": 1725472452157
+  },
+  {
+    "name": "Can go into creepy crawly cave?",
+    "canonical": "!afraidOfTheDark && !afraidOfSpiders",
+    "answer": "!afraidOfTheDark&&!afraidOfSpiders",
+    "correct": true,
+    "timestamp": 1725472474573
   }
 ]
