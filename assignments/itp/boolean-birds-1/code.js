@@ -40,3 +40,7 @@ const eatsWorms = (birdRed, spotted) => {
 const eatsNuts = (birdRed, spotted) => {
   return birdRed||!spotted
 }
+
+const eatsFish = (birdRed, spotted) => {
+  return spotted||!birdRed
+}
