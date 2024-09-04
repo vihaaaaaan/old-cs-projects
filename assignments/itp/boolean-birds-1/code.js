@@ -28,3 +28,7 @@ const isBloggyBird = (birdRed, spotted) => {
 const isFlibbleBird = (birdRed, spotted) => {
   return !birdRed&&spotted
 }
+
+const isGlobbyBird = (birdRed, spotted) => {
+  return !birdRed&&!spotted
+}
