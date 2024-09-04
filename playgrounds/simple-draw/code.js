@@ -35,12 +35,84 @@
  *
  */
 
-drawLine(0, 0, width, height, 'red');
+document.addEventListener("click", (event) => {
+  console.log(`X: ${event.x}, Y: ${event.y}`);
+});
 
-drawCircle(width / 2, height / 2, 10, 'blue');
+const drawHalfCircle = (x, y, r, color) => {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.ellipse(x, y, r, r, 0, 0, Math.PI);
+  ctx.fill();
+};
 
-drawRect(50, 50, 60, 40, 'black');
+const drawTopCircle = (x, y, r, color) => {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.ellipse(x, y, r, r, 0, Math.PI, 2 * Math.PI);
+  ctx.fill();
+};
 
-drawFilledCircle(width - 50, height - 50, 50, 'red');
+const face = (x,y, s) => {
+drawFilledCircle((x - 80)/15*s, (y-10)/15*s, s, "blue");
+drawFilledCircle((x + 80)/15*s, (y-10)/15*s, s, "blue");
+drawCircle((x + 80)/15*s, (y-10)/15*s, s, "black", 3.5/15*s);
+drawCircle((x - 80)/15*s, (y-10)/15*s, s, "black", 3.5/15*s);
+drawFilledCircle(x/15*s, y/15*s, 75/15*s, "yellow");
+drawFilledCircle(x/15*s, (y+33)/15*s, 25/15*s, "blue");
+drawFilledCircle(x/15*s, (y+10)/15*s, 35/15*s, "yellow");
 
-drawFilledRect(5, height - 20, 45, 15, 'purple');
+drawCircle(x/15*s, y/15*s, 78/15*s, "black", 7/15*s);
+
+drawCircle((x+35)/15*s, (y-15)/15*s, 12/15*s, "white", 3.5/15*s);
+drawFilledCircle((x+35)/15*s, (y-15)/15*s, 10/15*s, "blue");
+
+drawFilledCircle((x-40)/15*s, (y-15)/15*s, 10/15*s, "blue");
+drawCircle((x-40)/15*s, (y-15)/15*s, 12/15*s, "white", 3.5/15*s);
+drawFilledRect((x-40 - 12)/15*s, (y-20-15)/15*s, 24/15*s, 20/15*s, "yellow");
+
+drawTopCircle(x/15*s, (y - 52)/15*s, 70/15*s, "orange");
+drawFilledRect((x - 70 - 55)/15*s, (y - 52)/15*s, (70 * 2 + 55)/15*s, 20/15*s, "orange");
+}
+
+
+
+let xposition=100
+let yposition=100
+let speedx=12
+let speedy=3
+
+
+
+
+
+
+
+animate(() => {
+  clear();
+
+  yposition= yposition+speedy;
+  xposition= xposition+speedx;
+
+
+  
+  face(xposition, yposition, 15)
+ 
+
+
+  if(yposition > height-100) {
+    (speedy=-speedy)
+  }
+  if(yposition < 100) {
+    (speedy=-speedy)
+  }
+
+  if(xposition > width - 100) {
+    (speedx=-speedx)
+  }
+
+  if(xposition < 100) {
+    (speedx=-speedx)
+  }
+  
+});
