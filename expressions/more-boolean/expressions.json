@@ -5,5 +5,12 @@
     "answer": "!storeOpen||linesTooLong",
     "correct": true,
     "timestamp": 1725472250383
+  },
+  {
+    "name": "Wait for a sale?",
+    "canonical": "!storeOpen || !isASale",
+    "answer": "!storeOpen||!isASale",
+    "correct": true,
+    "timestamp": 1725472295262
   }
 ]
