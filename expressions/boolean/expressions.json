@@ -47,5 +47,12 @@
     "answer": "!fun||tired",
     "correct": true,
     "timestamp": 1725471886848
+  },
+  {
+    "name": "Time to sleep?",
+    "canonical": "!sleepy || !dark",
+    "answer": "!sleepy||!dark",
+    "correct": true,
+    "timestamp": 1725471900096
   }
 ]
