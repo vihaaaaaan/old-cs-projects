@@ -54,5 +54,12 @@
     "answer": "86400",
     "correct": true,
     "timestamp": 1725558942227
+  },
+  {
+    "name": "Minutes in a year",
+    "canonical": "60 * 24 * 365",
+    "answer": "525600",
+    "correct": true,
+    "timestamp": 1725558960851
   }
 ]
