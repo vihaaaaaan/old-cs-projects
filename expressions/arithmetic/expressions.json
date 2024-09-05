@@ -26,5 +26,12 @@
     "answer": "a/b",
     "correct": true,
     "timestamp": 1725559054463
+  },
+  {
+    "name": "Remainder",
+    "canonical": "a % b",
+    "answer": "a%b",
+    "correct": true,
+    "timestamp": 1725559067966
   }
 ]
