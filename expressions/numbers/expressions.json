@@ -61,5 +61,12 @@
     "answer": "525600",
     "correct": true,
     "timestamp": 1725558960851
+  },
+  {
+    "name": "Seconds in a century",
+    "canonical": "60 * 60 * 24 * 365 * 100",
+    "answer": "3153600000",
+    "correct": true,
+    "timestamp": 1725558976651
   }
 ]
