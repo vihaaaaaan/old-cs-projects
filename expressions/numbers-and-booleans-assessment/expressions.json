@@ -124,5 +124,12 @@
     "answer": "a*b",
     "correct": true,
     "timestamp": 1725907947351
+  },
+  {
+    "name": "Will we skip our trip to the store?",
+    "canonical": "!storeOpen || linesTooLong",
+    "answer": "!storeOpen||linesTooLong",
+    "correct": true,
+    "timestamp": 1725907965294
   }
 ]
