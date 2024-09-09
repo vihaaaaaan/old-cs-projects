@@ -47,5 +47,12 @@
     "answer": "enoughSleep&&keepingUp",
     "correct": true,
     "timestamp": 1725907733484
+  },
+  {
+    "name": "Sum",
+    "canonical": "a + b",
+    "answer": "a+b",
+    "correct": true,
+    "timestamp": 1725907739877
   }
 ]
