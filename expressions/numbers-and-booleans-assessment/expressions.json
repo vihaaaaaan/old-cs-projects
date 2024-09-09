@@ -138,5 +138,12 @@
     "answer": "isSenior||invitedBySenior",
     "correct": true,
     "timestamp": 1725907986566
+  },
+  {
+    "name": "Average",
+    "canonical": "(a + b) / 2",
+    "answer": "(a+b)/2",
+    "correct": true,
+    "timestamp": 1725907995951
   }
 ]
