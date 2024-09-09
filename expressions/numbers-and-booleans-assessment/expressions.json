@@ -12,5 +12,12 @@
     "answer": "inTheClass||isProctor",
     "correct": true,
     "timestamp": 1725907594295
+  },
+  {
+    "name": "Manhattan distance",
+    "canonical": "Math.abs(x1 - x2) + Math.abs(y1 - y2)",
+    "answer": "Math.abs(x2-x1)+Math.abs(y2-y1)",
+    "correct": true,
+    "timestamp": 1725907633794
   }
 ]
