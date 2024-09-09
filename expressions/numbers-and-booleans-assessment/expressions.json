@@ -187,5 +187,12 @@
     "answer": "fireLit||!haveMatches",
     "correct": true,
     "timestamp": 1725908129277
+  },
+  {
+    "name": "Can pay attention?",
+    "canonical": "!hungry && interested",
+    "answer": "!hungry&&interested",
+    "correct": true,
+    "timestamp": 1725908145573
   }
 ]
