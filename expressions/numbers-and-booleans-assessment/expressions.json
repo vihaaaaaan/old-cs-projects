@@ -40,5 +40,12 @@
     "answer": "done||!fun",
     "correct": true,
     "timestamp": 1725907716612
+  },
+  {
+    "name": "Doing well?",
+    "canonical": "enoughSleep && keepingUp",
+    "answer": "enoughSleep&&keepingUp",
+    "correct": true,
+    "timestamp": 1725907733484
   }
 ]
