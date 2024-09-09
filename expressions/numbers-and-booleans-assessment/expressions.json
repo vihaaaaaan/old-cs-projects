@@ -103,5 +103,12 @@
     "answer": "!storeOpen||!isASale",
     "correct": true,
     "timestamp": 1725907898918
+  },
+  {
+    "name": "Dragging?",
+    "canonical": "!enoughSleep && lotsOfWork",
+    "answer": "!enoughSleep&&lotsOfWork",
+    "correct": true,
+    "timestamp": 1725907919207
   }
 ]
