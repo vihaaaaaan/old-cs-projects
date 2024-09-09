@@ -26,5 +26,12 @@
     "answer": "86400",
     "correct": true,
     "timestamp": 1725907676781
+  },
+  {
+    "name": "Time to sleep?",
+    "canonical": "!sleepy || !dark",
+    "answer": "!sleepy||!dark",
+    "correct": true,
+    "timestamp": 1725907701212
   }
 ]
