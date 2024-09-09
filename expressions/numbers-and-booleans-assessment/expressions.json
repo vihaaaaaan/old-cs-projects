@@ -159,5 +159,12 @@
     "answer": "\tMath.abs(a-b)",
     "correct": true,
     "timestamp": 1725908046247
+  },
+  {
+    "name": "Super beat?",
+    "canonical": "!enoughSleep && !eatenEnough",
+    "answer": "!enoughSleep&&!eatenEnough",
+    "correct": true,
+    "timestamp": 1725908068310
   }
 ]
