@@ -33,5 +33,12 @@
     "answer": "!sleepy||!dark",
     "correct": true,
     "timestamp": 1725907701212
+  },
+  {
+    "name": "Having fun?",
+    "canonical": "done || !fun",
+    "answer": "done||!fun",
+    "correct": true,
+    "timestamp": 1725907716612
   }
 ]
