@@ -145,5 +145,12 @@
     "answer": "(a+b)/2",
     "correct": true,
     "timestamp": 1725907995951
+  },
+  {
+    "name": "Ready for some football?",
+    "canonical": "fast && strong",
+    "answer": "fast&&strong",
+    "correct": true,
+    "timestamp": 1725908017669
   }
 ]
