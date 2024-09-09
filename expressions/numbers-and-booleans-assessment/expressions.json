@@ -68,5 +68,12 @@
     "answer": "\tr**2*Math.PI",
     "correct": false,
     "timestamp": 1725907786988
+  },
+  {
+    "name": "Area of circle with radius 2",
+    "canonical": "Math.PI * 4",
+    "answer": "r**2*Math.PI",
+    "correct": false,
+    "timestamp": 1725907798836
   }
 ]
