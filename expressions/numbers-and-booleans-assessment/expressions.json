@@ -194,5 +194,12 @@
     "answer": "!hungry&&interested",
     "correct": true,
     "timestamp": 1725908145573
+  },
+  {
+    "name": "Not feeling it?",
+    "canonical": "!fun || tired",
+    "answer": "!fun||tired",
+    "correct": true,
+    "timestamp": 1725908169285
   }
 ]
