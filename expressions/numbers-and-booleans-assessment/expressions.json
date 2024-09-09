@@ -89,5 +89,12 @@
     "answer": "a-b",
     "correct": true,
     "timestamp": 1725907843661
+  },
+  {
+    "name": "Coming to bookclub?",
+    "canonical": "member && !outSick",
+    "answer": "member&&!outSick",
+    "correct": true,
+    "timestamp": 1725907859171
   }
 ]
