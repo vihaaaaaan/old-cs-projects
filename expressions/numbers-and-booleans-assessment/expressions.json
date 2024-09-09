@@ -82,5 +82,12 @@
     "answer": "2**2*Math.PI",
     "correct": true,
     "timestamp": 1725907829899
+  },
+  {
+    "name": "Difference",
+    "canonical": "a - b",
+    "answer": "a-b",
+    "correct": true,
+    "timestamp": 1725907843661
   }
 ]
