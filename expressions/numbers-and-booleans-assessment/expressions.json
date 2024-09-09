@@ -180,5 +180,12 @@
     "answer": "a%b",
     "correct": true,
     "timestamp": 1725908111473
+  },
+  {
+    "name": "Lighting a fire?",
+    "canonical": "fireLit || !haveMatches",
+    "answer": "fireLit||!haveMatches",
+    "correct": true,
+    "timestamp": 1725908129277
   }
 ]
