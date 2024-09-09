@@ -152,5 +152,12 @@
     "answer": "fast&&strong",
     "correct": true,
     "timestamp": 1725908017669
+  },
+  {
+    "name": "Distance",
+    "canonical": "Math.abs(a - b)",
+    "answer": "\tMath.abs(a-b)",
+    "correct": true,
+    "timestamp": 1725908046247
   }
 ]
