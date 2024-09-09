@@ -19,5 +19,12 @@
     "answer": "Math.abs(x2-x1)+Math.abs(y2-y1)",
     "correct": true,
     "timestamp": 1725907633794
+  },
+  {
+    "name": "Seconds in a day",
+    "canonical": "24 * 60 * 60",
+    "answer": "86400",
+    "correct": true,
+    "timestamp": 1725907676781
   }
 ]
