@@ -201,5 +201,12 @@
     "answer": "!fun||tired",
     "correct": true,
     "timestamp": 1725908169285
+  },
+  {
+    "name": "Ratio",
+    "canonical": "a / b",
+    "answer": "a/b",
+    "correct": true,
+    "timestamp": 1725908179238
   }
 ]
