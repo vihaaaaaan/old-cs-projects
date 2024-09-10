@@ -26,5 +26,12 @@
     "answer": "s.lenght",
     "correct": false,
     "timestamp": 1725992753399
+  },
+  {
+    "name": "Length",
+    "canonical": "s.length",
+    "answer": "s.length",
+    "correct": true,
+    "timestamp": 1725992758662
   }
 ]
