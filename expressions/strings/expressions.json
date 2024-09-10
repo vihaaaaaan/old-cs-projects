@@ -103,5 +103,12 @@
     "answer": "s.toUPPERCASE()",
     "correct": false,
     "timestamp": 1725993290660
+  },
+  {
+    "name": "UPPER CASE",
+    "canonical": "s.toUpperCase()",
+    "answer": "s.toUpperCase()",
+    "correct": true,
+    "timestamp": 1725993326302
   }
 ]
