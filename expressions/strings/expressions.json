@@ -61,5 +61,12 @@
     "answer": "s.slice[1]",
     "correct": false,
     "timestamp": 1725992884672
+  },
+  {
+    "name": "All but first",
+    "canonical": "s.slice(1)",
+    "answer": "s.slice(1)",
+    "correct": true,
+    "timestamp": 1725992902664
   }
 ]
