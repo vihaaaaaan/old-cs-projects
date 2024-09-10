@@ -110,5 +110,12 @@
     "answer": "s.toUpperCase()",
     "correct": true,
     "timestamp": 1725993326302
+  },
+  {
+    "name": "lower case",
+    "canonical": "s.toLowerCase()",
+    "answer": "s.toLowerCase()",
+    "correct": true,
+    "timestamp": 1725993334092
   }
 ]
