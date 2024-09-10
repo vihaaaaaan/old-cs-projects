@@ -19,5 +19,12 @@
     "answer": "s[0,-0]",
     "correct": false,
     "timestamp": 1725992626748
+  },
+  {
+    "name": "Length",
+    "canonical": "s.length",
+    "answer": "s.lenght",
+    "correct": false,
+    "timestamp": 1725992753399
   }
 ]
