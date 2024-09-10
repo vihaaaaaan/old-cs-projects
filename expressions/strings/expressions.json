@@ -40,5 +40,12 @@
     "answer": "s[s.length-1]",
     "correct": true,
     "timestamp": 1725992809557
+  },
+  {
+    "name": "All but first",
+    "canonical": "s.slice(1)",
+    "answer": "s.slice",
+    "correct": false,
+    "timestamp": 1725992834926
   }
 ]
