@@ -68,5 +68,12 @@
     "answer": "s.slice(1)",
     "correct": true,
     "timestamp": 1725992902664
+  },
+  {
+    "name": "First three",
+    "canonical": "s.slice(0,3)",
+    "answer": "s.slice(0, 3)",
+    "correct": true,
+    "timestamp": 1725992928104
   }
 ]
