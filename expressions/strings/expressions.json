@@ -19,5 +19,12 @@
     "answer": "\ts.length",
     "correct": true,
     "timestamp": 1726079570194
+  },
+  {
+    "name": "Last character",
+    "canonical": "s[s.length - 1]",
+    "answer": "\ts[s.length-1]",
+    "correct": true,
+    "timestamp": 1726079577738
   }
 ]
