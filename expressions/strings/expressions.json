@@ -26,5 +26,12 @@
     "answer": "\ts[s.length-1]",
     "correct": true,
     "timestamp": 1726079577738
+  },
+  {
+    "name": "All but first",
+    "canonical": "s.slice(1)",
+    "answer": "\ts.slice(1)",
+    "correct": true,
+    "timestamp": 1726079585417
   }
 ]
