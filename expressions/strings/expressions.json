@@ -82,5 +82,12 @@
     "answer": "\ts.slice(0,3).toUpperCase()+s.slice(3).toLowerCase()\t",
     "correct": true,
     "timestamp": 1726079635537
+  },
+  {
+    "name": "Position of first 'a'",
+    "canonical": "s.indexOf('a')",
+    "answer": "\ts.indexOf('a')",
+    "correct": true,
+    "timestamp": 1726079642063
   }
 ]
