@@ -54,5 +54,12 @@
     "answer": "s.slice(-3)",
     "correct": true,
     "timestamp": 1726079607537
+  },
+  {
+    "name": "UPPER CASE",
+    "canonical": "s.toUpperCase()",
+    "answer": "s.toUpperCase()",
+    "correct": true,
+    "timestamp": 1726079615592
   }
 ]
