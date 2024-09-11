@@ -145,5 +145,12 @@
     "answer": "s.slice(0,3).toUpperCase()+s.slice(3).toLowerCase()",
     "correct": true,
     "timestamp": 1726079437880
+  },
+  {
+    "name": "Position of first 'a'",
+    "canonical": "s.indexOf('a')",
+    "answer": "s.indexOf(a)",
+    "correct": false,
+    "timestamp": 1726079465137
   }
 ]
