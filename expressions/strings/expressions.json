@@ -152,5 +152,12 @@
     "answer": "s.indexOf(a)",
     "correct": false,
     "timestamp": 1726079465137
+  },
+  {
+    "name": "Position of first 'a'",
+    "canonical": "s.indexOf('a')",
+    "answer": "s.indexOf('a')",
+    "correct": true,
+    "timestamp": 1726079492457
   }
 ]
