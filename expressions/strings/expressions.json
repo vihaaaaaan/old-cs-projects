@@ -47,5 +47,12 @@
     "answer": "s.slice(1, -1)",
     "correct": true,
     "timestamp": 1726079599760
+  },
+  {
+    "name": "Last three",
+    "canonical": "s.slice(-3)",
+    "answer": "s.slice(-3)",
+    "correct": true,
+    "timestamp": 1726079607537
   }
 ]
