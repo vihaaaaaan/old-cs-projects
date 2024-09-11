@@ -33,5 +33,12 @@
     "answer": "\ts.slice(1)",
     "correct": true,
     "timestamp": 1726079585417
+  },
+  {
+    "name": "First three",
+    "canonical": "s.slice(0,3)",
+    "answer": "s.slice(0, 3)",
+    "correct": true,
+    "timestamp": 1726079591808
   }
 ]
