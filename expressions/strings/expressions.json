@@ -75,5 +75,12 @@
     "answer": "s[0].toUpperCase()+s.slice(1).toLowerCase()",
     "correct": true,
     "timestamp": 1726079627793
+  },
+  {
+    "name": "Capitalize first three",
+    "canonical": "s.slice(0,3).toUpperCase() + s.slice(3).toLowerCase()",
+    "answer": "\ts.slice(0,3).toUpperCase()+s.slice(3).toLowerCase()\t",
+    "correct": true,
+    "timestamp": 1726079635537
   }
 ]
