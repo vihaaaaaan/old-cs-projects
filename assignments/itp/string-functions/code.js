@@ -20,5 +20,5 @@ const allButFirstAndLast = (s) => {
   return s.slice(1,-1)
 }
 const firstHalf = (s) => {
-  return s.slice(s.length/2)
+  return s.slice(0,s.length/2)
 }
