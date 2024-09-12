@@ -38,5 +38,5 @@ const swapFrontAndBack = (s) => {
   return s.slice(s.length/2)+s.slice(0,s.length/2)
 }
 const simplePigLatin = (s, i ) => {
-  return s.slice(s.indexOf(i))+s[0]+"ay"
+  return s.slice(1, s.indexOf(i))+s[0]+"ay"
 }
