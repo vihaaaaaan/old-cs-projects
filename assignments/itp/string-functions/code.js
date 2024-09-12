@@ -34,3 +34,6 @@ const stringContains = (s,f) => {
 const firstAndLast = (s) => {
   return s[0]+s[-1]
 }
+const swapFrontAndBack = (s) => {
+  return s.slice(s.length/2)+s.slice(0,s.length/2)
+}
