@@ -28,3 +28,9 @@ const secondHalf = (s) => {
 const findFnord = (s) => {
   return s.indexOf('fnord')
 }
+const stringContains = (s,f) => {
+  return 
+}
+const firstAndLast = (s) => {
+  return s[0]+s[-1]
+}
