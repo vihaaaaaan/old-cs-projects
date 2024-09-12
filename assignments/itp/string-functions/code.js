@@ -32,8 +32,11 @@ const stringContains = (s,f) => {
   return 
 }
 const firstAndLast = (s) => {
-  return s[0]+s[-1]
+  return s[0]+s[s.length-1]
 }
 const swapFrontAndBack = (s) => {
   return s.slice(s.length/2)+s.slice(0,s.length/2)
+}
+const simplePigLatin = (s) => {
+  return 
 }
