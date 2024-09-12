@@ -25,3 +25,6 @@ const firstHalf = (s) => {
 const secondHalf = (s) => {
   return s.slice(s.length/2)
 }
+const findFnord = (s) => {
+  return s.indexOf('fnord')
+}
