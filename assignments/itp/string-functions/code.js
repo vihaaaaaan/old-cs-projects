@@ -10,3 +10,6 @@ const everyOther = (s) => {
 const allButFirst = (s) => {
   return s.slice(1)
 }
+const firstThree = (s) => {
+  return s.slice(0,2)
+}
