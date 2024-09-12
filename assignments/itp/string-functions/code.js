@@ -5,5 +5,5 @@ const lastCharacter = (s) => {
   return s[s.length-1]
 }
 const everyOther = (s) => {
-  return s.(0,2,4)
+  return s.[0,2,4]
 }
