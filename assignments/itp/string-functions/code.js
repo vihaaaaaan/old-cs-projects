@@ -29,7 +29,7 @@ const findFnord = (s) => {
   return s.indexOf('fnord')
 }
 const stringContains = (s,f) => {
-  return f<=s||s<=f
+  return f.indexOf(s)
 }
 const firstAndLast = (s) => {
   return s[0]+s[s.length-1]
