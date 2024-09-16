@@ -43,3 +43,6 @@ const simplePigLatin = (s, i ) => {
 const isAllUpperCase = (s) => {
   return !(s.toUpperCase())
 }
+const capitalize = (s) => {
+  return s[0].toUpperCase()+s.slice(1).toLowerCase()
+}
