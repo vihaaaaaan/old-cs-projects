@@ -46,3 +46,6 @@ const isAllUpperCase = (s) => {
 const capitalize = (s) => {
   return s[0].toUpperCase()+s.slice(1).toLowerCase()
 }
+const capitalizeFirstThree = (s) => {
+  return s.slice(0,3).toUpperCase()+s.slice(3).toLowerCase()	
+}
