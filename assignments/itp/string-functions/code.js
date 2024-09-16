@@ -40,3 +40,6 @@ const swapFrontAndBack = (s) => {
 const simplePigLatin = (s, i ) => {
   return s.slice(1, s.indexOf(i))+s[0]+"ay"
 }
+const isAllUpperCase = (s) => {
+  return !(s.toUpperCase())
+}
