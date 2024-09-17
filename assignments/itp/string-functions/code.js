@@ -61,3 +61,6 @@ const lastName = (s) => {
 const sameIgnoringCase = (s,i) => {
   return !(s===i)
 }
+const upDown = (s) => {
+  return s.toUpperCase+s
+}
