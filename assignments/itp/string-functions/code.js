@@ -55,3 +55,6 @@ const concatenate =(s1,s2) => {
 const firstName = (s) => {
   return s.slice(0, s.indexOf(" "))
 }
+const firstName = (s) => {
+  return s.slice(s.indexOf(" "))
+}
