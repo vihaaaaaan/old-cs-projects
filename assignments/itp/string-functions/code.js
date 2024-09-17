@@ -41,7 +41,7 @@ const simplePigLatin = (s, i ) => {
   return s.slice(i)+s.slice(0,i)+"ay"
 }
 const isAllUpperCase = (s) => {
-  return !(s.toUpperCase())
+  return s.toUpperCase() === s
 }
 const capitalize = (s) => {
   return s[0].toUpperCase()+s.slice(1).toLowerCase()
