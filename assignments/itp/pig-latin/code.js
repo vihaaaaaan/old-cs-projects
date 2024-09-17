@@ -31,3 +31,7 @@
 //
 // Feel free to play around in the REPL to make sure you understand how this
 // operator works.
+
+const simplePigLatin = (s, i ) => {
+  return s.slice(i)+s.slice(0,i)+"ay"
+}
