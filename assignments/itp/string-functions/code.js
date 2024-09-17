@@ -50,5 +50,5 @@ const capitalizeFirstThree = (s) => {
   return s.slice(0,3).toUpperCase()+s.slice(3).toLowerCase()	
 }
 const concatenate =(s1,s2) => {
-return s1+s2
+  return s1+s2
 }
