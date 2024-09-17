@@ -59,5 +59,5 @@ const lastName = (s) => {
   return s.slice((s.indexOf(" "))+1)
 }
 const sameIgnoringCase = (s,i) => {
-  return s===i
+  return !(s===i)
 }
