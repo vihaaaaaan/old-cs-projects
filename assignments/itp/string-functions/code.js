@@ -64,3 +64,6 @@ const sameIgnoringCase = (s,i) => {
 const upDown = (s) => {
   return s.toUpperCase()+s
 }
+const upDownLastCharacter = (s) =>{
+  return s.slice[-1]
+}
