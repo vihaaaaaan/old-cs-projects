@@ -65,5 +65,5 @@ const upDown = (s) => {
   return s.toUpperCase()+s
 }
 const upDownLastCharacter = (s) =>{
-  return s.slice[-1]
+  return s.slice(-1)
 }
