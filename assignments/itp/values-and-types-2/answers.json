@@ -33,5 +33,6 @@
   "Boolean",
   "\"b\"",
   "false",
-  "String"
+  "String",
+  "Boolean"
 ]
