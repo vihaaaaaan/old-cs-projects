@@ -32,4 +32,4 @@ const lineOfCircles = (radius) =>{
   }
 };
 
-lineOfCircles(57);
+lineOfCircles(5);
