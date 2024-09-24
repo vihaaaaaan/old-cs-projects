@@ -23,3 +23,7 @@
  *
  *  clear()
  */
+
+const lineOfCircles = (radius) =>{
+  drawFilledCircle(20, 20, radius, 'red')
+};
