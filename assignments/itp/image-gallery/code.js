@@ -30,4 +30,4 @@ const lineOfCircles = (radius) =>{
   drawFilledCircle(i*radius*2, height/2, radius, 'red')
 };
 
-lineOfCircles(5);
+lineOfCircles(50);
