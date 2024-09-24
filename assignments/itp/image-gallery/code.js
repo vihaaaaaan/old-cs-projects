@@ -25,8 +25,8 @@
  */
 
 const lineOfCircles = (radius) =>{
-  for (let i = 0; i < width; i += radius * 2)
-  drawFilledCircle(i, 20, radius, 'red')
+  for (let i = 0; i < width; i++)
+  drawFilledCircle(i*radius*2, 20, radius, 'red')
 };
 
 lineOfCircles(5);
