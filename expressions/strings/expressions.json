@@ -89,5 +89,12 @@
     "answer": "s.toUpperCase()",
     "correct": true,
     "timestamp": 1727287753368
+  },
+  {
+    "name": "lower case",
+    "canonical": "s.toLowerCase()",
+    "answer": "s.toLowerCase()",
+    "correct": true,
+    "timestamp": 1727287759752
   }
 ]
