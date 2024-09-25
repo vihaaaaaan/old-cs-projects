@@ -19,5 +19,12 @@
     "answer": "s.length",
     "correct": true,
     "timestamp": 1727288026276
+  },
+  {
+    "name": "Last character",
+    "canonical": "s[s.length - 1]",
+    "answer": "s.slice(-1)",
+    "correct": true,
+    "timestamp": 1727288035604
   }
 ]
