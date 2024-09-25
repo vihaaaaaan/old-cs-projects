@@ -75,5 +75,12 @@
     "answer": "s.toLowerCase()",
     "correct": true,
     "timestamp": 1727288098194
+  },
+  {
+    "name": "Capitalize",
+    "canonical": "s[0].toUpperCase() + s.substring(1).toLowerCase()",
+    "answer": "s[0].toUpperCase()+s.slice(1).toLowerCase()",
+    "correct": true,
+    "timestamp": 1727288143667
   }
 ]
