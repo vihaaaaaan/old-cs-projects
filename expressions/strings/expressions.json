@@ -47,5 +47,12 @@
     "answer": "s.slice(0,3)",
     "correct": true,
     "timestamp": 1727288070195
+  },
+  {
+    "name": "All but first and last",
+    "canonical": "s.slice(1, -1)",
+    "answer": "s.slice(1,-1)",
+    "correct": true,
+    "timestamp": 1727288077915
   }
 ]
