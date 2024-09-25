@@ -61,5 +61,12 @@
     "answer": "s.slice(-3)",
     "correct": true,
     "timestamp": 1727288084842
+  },
+  {
+    "name": "UPPER CASE",
+    "canonical": "s.toUpperCase()",
+    "answer": "s.toUpperCase()",
+    "correct": true,
+    "timestamp": 1727288092900
   }
 ]
