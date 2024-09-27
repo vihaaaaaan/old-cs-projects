@@ -38,5 +38,5 @@ const doHomework = (hasHW, schoolNight) => {
   return hasHW&&schoolNight
 }
 const neither = (t,f) => {
-  return !t&&f
+  return !t&&!f
 }
