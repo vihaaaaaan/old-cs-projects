@@ -13,3 +13,6 @@ const lastName = (s) => {
 const doingWell = (enoughSleep, keepingUp) => {
   return enoughSleep&&keepingUp
 }
+const pencilsNeeded = (numStudents, pencils) => {
+  return numStudents*pencils
+}
