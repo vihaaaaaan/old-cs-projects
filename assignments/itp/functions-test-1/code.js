@@ -43,3 +43,6 @@ const neither = (t,f) => {
 const canDoSlapstick = (funny, athletic, dancer) => {
   return funny&&(athletic||dancer)
 }
+const firstX = (s) => {
+  return s.indexOf("x")
+}
