@@ -58,3 +58,6 @@ const secondX = (s) => {
 const initials = (s) => {
   return s[0]+"."+s[s.indexOf(" ")+1]+"."
 }
+const isEven = (a) => {
+  return a%2===0
+}
