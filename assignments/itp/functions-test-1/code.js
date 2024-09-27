@@ -64,3 +64,6 @@ const isEven = (a) => {
 const honorRoll = (gpa, hClasses) => {
   return (gpa>3.8)||(gpa>3.5&&hClasses)
 }
+const longerThan = (s,i) => {
+  return s>i
+}
