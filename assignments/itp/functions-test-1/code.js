@@ -4,3 +4,6 @@ const averageOfTwo = (a,b) => {
 const distance = (a,b) => {
   return Math.abs(a-b)
 }
+const firstName = (s) => {
+  return s.slice(0, s.indexOf(" "))
+}
