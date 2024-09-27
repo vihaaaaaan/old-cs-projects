@@ -61,3 +61,6 @@ const initials = (s) => {
 const isEven = (a) => {
   return a%2===0
 }
+const honorRoll = (gpa, hClasses) => {
+  return (gpa>3.8)||(gpa>3.5&&hClasses)
+}
