@@ -65,7 +65,7 @@ const honorRoll = (gpa, hClasses) => {
   return (gpa>3.8)||(gpa>3.5&&hClasses)
 }
 const longerThan = (s,x) => {
-  return s.lenght>x.lenght
+  return s.length>x.length
 }
 const enoughSpots = (a,b) => {
   return b<=a
