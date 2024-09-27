@@ -52,3 +52,6 @@ const afterX = (s) => {
 const xMarksTheSpot = (s) => {
   return s.slice((s.indexOf("x")-1),(s.indexOf("x")+2))
 }
+const secondX = (s) => {
+  return s.indexOf("x")
+}
