@@ -50,5 +50,5 @@ const afterX = (s) => {
   return s.slice((s.indexOf("x")+1))
 }
 const xMarksTheSpot = (s) => {
-  return s.slice((s.indexOf("x")-1),(s.indexOf("x")+1))
+  return s.slice((s.indexOf("x")-1),(s.indexOf("x")+2))
 }
