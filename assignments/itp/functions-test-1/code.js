@@ -22,9 +22,10 @@ const percentage = (correctAnswers, numQuestions) => {
 const midpoint = (a,b) => {
   return (a+b)/2
 }
-const testScore = (three, four) => {
+//*const testScore = (three, four) => {
   return 
 }
+*//
 const circumference = (r) => {
   return 2*Math.PI*r
 }
