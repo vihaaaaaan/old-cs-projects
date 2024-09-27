@@ -55,3 +55,6 @@ const xMarksTheSpot = (s) => {
 const secondX = (s) => {
   return s.indexOf("x")
 }
+const initials = (s) => {
+  return s[0]+"."+s[s.indexOf(" ")+1]+"."
+}
