@@ -28,3 +28,6 @@ const testScore = (three, four) => {
 const circumference = (r) => {
   return 2*Math.PI*r
 }
+const late = (sLate) => {
+  return !sLate
+}
