@@ -47,5 +47,5 @@ const firstX = (s) => {
   return s.indexOf("x")
 }
 const afterX = (s) => {
-  return (s.indexOf("x"))+1
+  return s.slice((s.indexOf("x")+1))
 }
