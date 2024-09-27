@@ -23,7 +23,7 @@ const midpoint = (a,b) => {
   return (a+b)/2
 }
 const testScore = (three, four) => {
-  return 
+  return (3*three)+four
 }
 const circumference = (r) => {
   return 2*Math.PI*r
