@@ -31,3 +31,6 @@ const circumference = (r) => {
 const late = (sLate) => {
   return !sLate
 }
+const tardy = (sLate, pass) => {
+  return sLate&&!pass
+}
