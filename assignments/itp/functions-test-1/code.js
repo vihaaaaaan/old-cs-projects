@@ -19,3 +19,6 @@ const pencilsNeeded = (numStudents, pencils) => {
 const percentage = (correctAnswers, numQuestions) => {
   return (correctAnswers/numQuestions)*100
 }
+const midpoint = (a,b) => {
+  return (a+b)/2
+}
