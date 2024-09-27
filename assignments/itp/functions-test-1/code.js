@@ -16,3 +16,6 @@ const doingWell = (enoughSleep, keepingUp) => {
 const pencilsNeeded = (numStudents, pencils) => {
   return numStudents*pencils
 }
+const percentage = (correctAnswers, numQuestions) => {
+  return (correctAnswers/numQuestions)*100
+}
