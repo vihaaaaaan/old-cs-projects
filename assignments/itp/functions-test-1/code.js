@@ -46,3 +46,6 @@ const canDoSlapstick = (funny, athletic, dancer) => {
 const firstX = (s) => {
   return s.indexOf("x")
 }
+const afterX = (s) => {
+  return (s.indexOf("x"))+1
+}
