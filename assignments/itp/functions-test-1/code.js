@@ -40,3 +40,6 @@ const doHomework = (hasHW, schoolNight) => {
 const neither = (t,f) => {
   return !t&&!f
 }
+const canDoSlapstick = (funny, athletic, dancer) => {
+  return funny&&(athletic||dancer)
+}
