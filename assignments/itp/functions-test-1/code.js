@@ -34,3 +34,6 @@ const late = (sLate) => {
 const tardy = (sLate, pass) => {
   return sLate&&!pass
 }
+const doHomework = (hasHW, schoolNight) => {
+  return hasHW&&schoolNight
+}
