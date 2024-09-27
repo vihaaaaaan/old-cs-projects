@@ -70,3 +70,6 @@ const longerThan = (s,i) => {
 const enoughSpots = (a,b) => {
   return b<=a
 }
+const spaceInBag = (b ,numBags) => {
+  return b>=(numBags*15)
+}
