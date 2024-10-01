@@ -66,4 +66,4 @@ const concentricCircles = (t) => {
     console.log((inc = inc + t));
   }
 };
-concentricCircles(100);
+concentricCircles(0.1);
