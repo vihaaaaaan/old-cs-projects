@@ -57,7 +57,7 @@ const circlenf = (r,t,c) => {
 
 const concentricCircles = (t) => {
   let a=height/2
-  let inc=0
+  let inc=1
 
   while(a>inc) {
     circlenf(inc, t, "red")
