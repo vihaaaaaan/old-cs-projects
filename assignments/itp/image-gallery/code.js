@@ -63,4 +63,4 @@ const concentricCircles = (t) => {
     circlenf(inc, t, c)
   }
 }
-concentriccircles(3,10)
+concentricCircles(3,10)
