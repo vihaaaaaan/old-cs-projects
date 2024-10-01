@@ -24,7 +24,7 @@
  *  clear()
  */
 
-/*const lineOfCircles = (radius) =>{
+const lineOfCircles = (radius) =>{
   const numCircles = Math.floor(width/(radius*2));
   const extraSpace = width-numCircles*radius*2;
   for (let i = 0; i < numCircles; i++) {
@@ -32,7 +32,7 @@
   }
 };
 
-lineOfCircles(50);*/
+lineOfCircles(50);
 
 const lineOfCirclesAlt = (r) => {
   const numCircles = Math.floor(width / (r * 2));
