@@ -55,7 +55,7 @@ const circlenf = (r,t,c) => {
   drawCircle(width/2, height/2 , r, c, t)
 }
 
-const concentricCircles = (t, b) => {
+const concentricCircles = (t) => {
   let a=height/2
   let inc=0
 
@@ -66,4 +66,4 @@ const concentricCircles = (t, b) => {
     console.log(inc=inc+10)
   }
 }
-concentricCircles(3,10)
+concentricCircles(10)
