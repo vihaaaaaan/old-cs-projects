@@ -60,9 +60,9 @@ const concentricCircles = (t) => {
   let inc=1
 
   while(a>inc) {
-    circlenf(inc, t, "red")
-    console.log(inc=inc+10)
     circlenf(inc, t, "blue")
+    console.log(inc=inc+10)
+    circlenf(inc, t, "red")
     console.log(inc=inc+10)
   }
 }
