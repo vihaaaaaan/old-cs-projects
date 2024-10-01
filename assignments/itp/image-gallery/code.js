@@ -1,4 +1,4 @@
-/
+.                                                                     .
 /*
  * This code is running in an environment the same as simple-draw. Thus you have
  * two variables that will be helpful.
@@ -69,4 +69,21 @@ const concentricCircles = (t) => {
 };
 concentricCircles(1);*/
 
-const 
+const line = (a1, b1, a2, b2) => {
+  drawline(a1, b1, a2, b2, "black", 1)
+}
+
+const curve = (n) => {
+  let a1= 1
+  let b1= 1
+  let a2= 1
+  let b2= height
+
+  while(b2<height) {
+    line(a1, b1, a2, b2)
+    console.log(b1=b1-n)
+    console.log(a2=a2-n)
+  }
+}
+
+curve(1)
