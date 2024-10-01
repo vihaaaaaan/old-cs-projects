@@ -50,3 +50,17 @@ const lineOfCirclesAlt = (r) => {
 };
 
 lineOfCirclesAlt(50);*/
+
+const concentricCircles = (t) => {
+  let a=100
+  let inc=0
+
+  while(a>inc) {
+    let c = "red"
+    circlenf(inc, t, c)
+    console.log(inc=inc+b)
+    c="blue"
+    circlenf(inc, t, c)
+  }
+}
+concentriccircles(3,10)
