@@ -33,3 +33,20 @@ const lineOfCircles = (radius) =>{
 };
 
 lineOfCircles(50);
+
+const lineOfCirclesAlt = (r) => {
+  const numCircles = Math.floor(width / (r * 2));
+  const extraSpace = width - numCircles * r * 2;
+  for (let i = 0; i < numCircles; i++) {
+    if (i % 2 === 0)  {
+    drawFilledCircle(extraSpace / 2 + r + i * r * 2, height / 2, r, "blue");
+
+    }else{
+    drawFilledCircle(extraSpace / 2 + r + i * r * 2, height / 2, r, "red");
+
+    }
+  
+  }
+};
+
+lineOfCirclesAlt(59);
