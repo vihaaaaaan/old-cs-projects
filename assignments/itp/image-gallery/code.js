@@ -51,19 +51,19 @@ const lineOfCirclesAlt = (r) => {
 
 lineOfCirclesAlt(50);*/
 
-const circlenf = (r,t,c) => {
-  drawCircle(width/2, height/2 , r, c, t)
-}
+const circlenf = (r, t, c) => {
+  drawCircle(width / 2, height / 2, r, c, t);
+};
 
 const concentricCircles = (t) => {
-  let a=height/2
-  let inc=1
+  let a = height / 2;
+  let inc = 1;
 
-  while(a>inc) {
-    circlenf(inc, t, "blue")
-    console.log(inc=inc+10)
-    circlenf(inc, t, "red")
-    console.log(inc=inc+10)
+  while (a > inc) {
+    circlenf(inc, t, "blue");
+    console.log((inc = inc + t));
+    circlenf(inc, t, "red");
+    console.log((inc = inc + t));
   }
-}
-concentricCircles(10)
+};
+concentricCircles(5);
