@@ -51,7 +51,11 @@ const lineOfCirclesAlt = (r) => {
 
 lineOfCirclesAlt(50);*/
 
-const concentricCircles = (t) => {
+const circlenf = (r,t,c) => {
+  drawCircle(width/2, height/2 , r, c, t)
+}
+
+const concentricCircles = (t, b) => {
   let a=100
   let inc=0
 
