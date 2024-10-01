@@ -49,4 +49,4 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-lineOfCirclesAlt(59);
+lineOfCirclesAlt(50);
