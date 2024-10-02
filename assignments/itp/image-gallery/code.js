@@ -1,4 +1,4 @@
-                                                                    .
+
 /*
  * This code is running in an environment the same as simple-draw. Thus you have
  * two variables that will be helpful.
