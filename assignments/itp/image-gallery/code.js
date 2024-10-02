@@ -86,6 +86,6 @@ const curve = (n) => {
   }
 }
 
-curve(1)
+curve(2)
 
 
