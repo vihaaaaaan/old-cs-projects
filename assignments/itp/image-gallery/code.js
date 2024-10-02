@@ -79,11 +79,11 @@ const curve = (n) => {
   let a2= 1
   let b2= height
 
-  while(b2<height) {
+  while(b1<height) {
     line(a1, b1, a2, b2)
-    console.log(b1=b1-n)
-    console.log(a2=a2-n)
+    console.log(b1=b1+n)
+    console.log(a2=a2+n)
   }
 }
 
-curve(1)
+
