@@ -70,7 +70,7 @@ const concentricCircles = (t) => {
 concentricCircles(1);*/
 
 const line = (a1, b1, a2, b2) => {
-  drawline(a1, b1, a2, b2, "black", 1)
+  drawLine(a1, b1, a2, b2, "black", 1)
 }
 
 const curve = (n) => {
