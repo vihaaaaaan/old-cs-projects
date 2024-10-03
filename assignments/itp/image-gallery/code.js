@@ -60,7 +60,7 @@ const concentricCircles = (t) => {
   let a = height / 2;
   let inc = 1;
 
-  while (a > inc+t) {
+  while (a > inc+t*1.24) {
     circlenf(inc, t, "blue");
     console.log((inc = inc + t));
     circlenf(inc, t, "red");
