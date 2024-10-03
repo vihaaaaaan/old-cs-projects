@@ -60,14 +60,14 @@ const concentricCircles = (t) => {
   let a = height / 2;
   let inc = 1;
 
-  while (a > inc+t*1.5) {
+  while (a > inc+t*1.3) {
     circlenf(inc, t, "blue");
     console.log((inc = inc + t));
     circlenf(inc, t, "red");
     console.log((inc = inc + t));
   }
 };
-concentricCircles(100);
+concentricCircles(30);
 
 /*const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1)
