@@ -67,7 +67,7 @@ const concentricCircles = (t) => {
     console.log((inc = inc + t));
   }
 };
-concentricCircles(400);
+concentricCircles(150);
 
 /*const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1)
