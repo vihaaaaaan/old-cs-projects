@@ -48,9 +48,9 @@ const lineOfCirclesAlt = (r) => {
     }
   
   }
-};*/
+};
 
-lineOfCirclesAlt(50);
+lineOfCirclesAlt(50);*/
 
 const circlenf = (r, t, c) => {
   drawCircle(width / 2, height / 2, r, c, t);
