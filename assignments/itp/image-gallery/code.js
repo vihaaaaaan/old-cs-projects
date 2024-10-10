@@ -52,22 +52,13 @@ const lineOfCirclesAlt = (r) => {
 lineOfCirclesAlt(50);
 */
 
+const concentricCircles = (n) => {
+ drawFilledCircle(width/2, height/2, "blue")
+}
 
 
 
-const concentricCircles = (t) => {
-  const r = Math.min(width,height)/2
-  let a = height / 2;
-  let inc = 1;
 
-  while (a > inc) {
-    circlenf(inc, t, "blue");
-    console.log((inc = inc + t));
-    circlenf(inc, t, "red");
-    console.log((inc = inc + t));
-  }
-};
-concentricCircles(20);
 /*
 const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1)
