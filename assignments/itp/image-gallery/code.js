@@ -89,11 +89,12 @@ const curve = (n) => {
 curve(10)
 
 */
-const drawLineOfCircles => 
+const lineOfCircles = (radius) =>{
+  const numCircles = Math.floor(width/(radius*2));
+  const extraSpace = width-numCircles*radius*2;
+  for (let i = 0; i < numCircles; i++) {
+    drawFilledCircle(extraSpace/2+radius+i*radius*2, height/2, radius, 'red')
+  }
+};
 
-const blueCircle => (x,y,r) = {
-  drawCircle(x,y,r, "blue")
-}
-
-let x1 = radius
-let y1 = radius
+lineOfCircles(50);
