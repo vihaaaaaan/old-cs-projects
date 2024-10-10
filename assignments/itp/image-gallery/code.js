@@ -55,7 +55,7 @@ lineOfCirclesAlt(50);
 const concentricCircles = (n) => {
  drawFilledCircle(width/2, height/2, height/2, "blue")
 }
-
+concentricCircles(1)
 
 
 
