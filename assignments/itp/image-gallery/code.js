@@ -94,7 +94,7 @@ const lineOfCircles = (radius) =>{
   const extraSpace = width-numCircles*radius*2;
   for (let i = 0; i < numCircles; i++) {
     drawCircle(extraSpace/2+radius+i*radius*2, radius, radius, 'blue')
-    drawCircle(extraSpace/2+radius+i*radius*2, (radius)*2, radius, 'blue')
+    drawCircle(extraSpace/2+radius+i*radius*2, (radius*1.5)*2, radius, 'blue')
     drawCircle(extraSpace/2+radius+i*radius*2, radius, radius, 'blue')
     drawCircle(extraSpace/2+radius+i*radius*2, radius, radius, 'blue')
     drawCircle(extraSpace/2+radius+i*radius*2, radius, radius, 'blue')
