@@ -53,11 +53,11 @@ lineOfCirclesAlt(50);
 */
 
 const concentricCircles = (n) => {
- drawFilledCircle(width/2, height/2, height/2, "blue")
-}
-concentricCircles(1)
-
-
+  for (i = 0; i < n; i++) {
+    drawFilledCircle(width / 2, height / 2, height / 2, "blue");
+  }
+};
+concentricCircles(1);
 
 /*
 const line = (a1, b1, a2, b2) => {
