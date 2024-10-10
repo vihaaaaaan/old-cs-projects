@@ -1,4 +1,3 @@
-
 /*
  * This code is running in an environment the same as simple-draw. Thus you have
  * two variables that will be helpful.
@@ -89,20 +88,25 @@ const curve = (n) => {
 curve(10)
 
 */
-const lineOfCircles = (radius, row) =>{
-  const d= radius*2
-  const numCircles = Math.floor(width/(radius*2));
-  const extraSpace = width-numCircles*radius*2;
+const lineOfCircles = (radius, row, vExtraSpace) => {
+  const d = radius * 2;
+  const numCircles = Math.floor(width / (radius * 2));
+  const extraSpace = width - numCircles * radius * 2;
   for (let i = 0; i < numCircles; i++) {
-    drawCircle(extraSpace/2+radius+i*radius*2, (d*row)+radius, radius, 'blue')
+    drawCircle(
+      extraSpace / 2 + radius + i * radius * 2,
+      d * row + radius,
+      radius,
+      "blue",
+    );
   }
-}
-const rowsOfCircles = (radius) =>{
-  const numRows = Math.floor(height/(radius*2))
-  const extraSpace = height-numRows*radius*2;
-  for (let i = 0; i<numRows; i++) {
-lineOfCircles(radius,i);
+};
+const rowsOfCircles = (radius) => {
+  const numRows = Math.floor(height / (radius * 2));
+  const vExtraSpace = height - numRows*d
+  for (let i = 0; i < numRows; i++) {
+    lineOfCircles(radius, i, vExtraSpace);
   }
-}
-rowsOfCircles(20)
+};
+rowsOfCircles(20);
 //lineOfCircles(25,0);
