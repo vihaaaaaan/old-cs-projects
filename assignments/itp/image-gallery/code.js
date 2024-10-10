@@ -96,7 +96,7 @@ const lineOfCircles = (radius) =>{
     drawCircle(extraSpace/2+radius+i*radius*2, radius, radius, 'blue')
   }
 };
-const rowsOfCircles = (radius) =>{
+const rowsOfCircles = () =>{
   const numRows = Math.floor(height/(radius*2))
   const extraSpace = height-numCircles*radius*2;
   for (let i = 0; i<numRows; i++) {
