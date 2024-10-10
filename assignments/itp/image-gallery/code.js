@@ -97,4 +97,4 @@ const lineOfCircles = (radius) =>{
   }
 };
 
-lineOfCircles(25);
+lineOfCircles(20);
