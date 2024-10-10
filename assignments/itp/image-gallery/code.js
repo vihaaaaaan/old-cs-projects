@@ -50,7 +50,7 @@ const lineOfCirclesAlt = (r) => {
 };
 
 lineOfCirclesAlt(50);
-
+*/
 const circlenf = (r, t, c) => {
   drawCircle(width / 2, height / 2, r, c, t);
 }
@@ -87,7 +87,7 @@ const curve = (n) => {
 
 curve(10)
 
-*/
+
 const lineOfCircles = (radius, row, vExtraSpace) => {
   const d = radius * 2;
   const numCircles = Math.floor(width / (radius * 2));
