@@ -104,4 +104,4 @@ const rowsOfCircles = (radius) =>{
   }
 }
 
-lineOfCircles(20);
+lineOfCircles(25);
