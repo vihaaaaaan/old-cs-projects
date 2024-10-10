@@ -105,4 +105,4 @@ const rowsOfCircles = () =>{
   }
 }
 
-lineOfCircles(25,1);
+lineOfCircles(25,2);
