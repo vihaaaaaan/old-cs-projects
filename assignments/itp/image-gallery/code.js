@@ -89,7 +89,7 @@ const curve = (n) => {
 curve(10)
 
 */
-const lineOfCircles = (radius) =>{
+const lineOfCircles = (radius, row) =>{
   const numCircles = Math.floor(width/(radius*2));
   const extraSpace = width-numCircles*radius*2;
   for (let i = 0; i < numCircles; i++) {
@@ -104,4 +104,4 @@ const rowsOfCircles = () =>{
   }
 }
 
-lineOfCircles(25);
+lineOfCircles(25,0);
