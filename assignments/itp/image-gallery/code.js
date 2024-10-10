@@ -50,7 +50,7 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-lineOfCirclesAlt(50);*/
+lineOfCirclesAlt(50);
 
 const circlenf = (r, t, c) => {
   drawCircle(width / 2, height / 2, r, c, t);
@@ -69,7 +69,7 @@ const concentricCircles = (t) => {
 };
 concentricCircles(20);
 
-/*const line = (a1, b1, a2, b2) => {
+const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1)
 }
 
@@ -89,3 +89,11 @@ const curve = (n) => {
 curve(10)
 
 */
+const drawLineOfCircles => 
+
+const blueCircle => (x,y,r) = {
+  drawCircle(x,y,r, "blue")
+}
+
+let x1 = radius
+let y1 = radius
