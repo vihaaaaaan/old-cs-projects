@@ -97,12 +97,12 @@ const lineOfCircles = (radius, row) =>{
     drawCircle(extraSpace/2+radius+i*radius*2, (d*row)+radius, radius, 'blue')
   }
 }
-const rowsOfCircles = () =>{
+const rowsOfCircles = (radius) =>{
   const numRows = Math.floor(height/(radius*2))
   const extraSpace = height-numCircles*radius*2;
   for (let i = 0; i<numRows; i++) {
 lineOfCircles(25,0);
   }
 }
-
-lineOfCircles(25,0);
+rowOfCircles(20)
+//lineOfCircles(25,0);
