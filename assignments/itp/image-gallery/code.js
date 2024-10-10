@@ -101,7 +101,7 @@ const rowsOfCircles = (radius) =>{
   const numRows = Math.floor(height/(radius*2))
   const extraSpace = height-numRows*radius*2;
   for (let i = 0; i<numRows; i++) {
-lineOfCircles(25,0);
+lineOfCircles(radius,i);
   }
 }
 rowsOfCircles(20)
