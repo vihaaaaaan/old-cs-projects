@@ -81,7 +81,7 @@ const curve = (n) => {
 curve(10)
 
 
-const lineOfCircles = (radius, row, vExtraSpace) => {
+const lineOfCcircles = (radius, row, vExtraSpace) => {
   const d = radius * 2;
   const numCircles = Math.floor(width / (radius * 2));
   const extraSpace = width - numCircles * radius * 2;
@@ -99,10 +99,10 @@ const rowsOfCircles = (radius) => {
   const numRows = Math.floor(height / (radius * 2));
   const vExtraSpace = height - numRows*d
   for (let i = 0; i < numRows; i++) {
-    lineOfCircles(radius, i, vExtraSpace);
+    lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-rowsOfCircles(20);
+rowsOfCcircles(20);
 
 
 const lineOfCheckers = () => {
