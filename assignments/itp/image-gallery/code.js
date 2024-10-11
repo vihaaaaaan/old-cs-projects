@@ -49,7 +49,7 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-lineOfCirclesAlt(50);
+//lineOfCirclesAlt(50);
 
 
 const concentricCircles = (n) => {
