@@ -65,7 +65,7 @@ radius -= reduce;
 }
 };
 
-concentricCircles(50);
+concentricCircles(10);
 
 
 const line = (a1, b1, a2, b2) => {
