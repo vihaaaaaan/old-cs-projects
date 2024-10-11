@@ -102,7 +102,7 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-rowsOfCcircles(20);
+rowsOfCircles(20);
 
 
 const lineOfCheckers = () => {
