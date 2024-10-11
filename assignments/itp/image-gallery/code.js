@@ -50,7 +50,7 @@ const lineOfCirclesAlt = (r) => {
 };
 
 lineOfCirclesAlt(50);
-*/
+
 
 const concentricCircles = (n) => {
   for (let i = 0; i < n; i++) {
@@ -60,7 +60,7 @@ const concentricCircles = (n) => {
 };
 concentricCircles(1);
 
-/*
+
 const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1)
 }
