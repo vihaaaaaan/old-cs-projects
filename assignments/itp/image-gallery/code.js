@@ -79,7 +79,7 @@ const curve = (n) => {
 }
 
 curve(10)
-*/
+
 
 const lineOfCircles = (radius, row, vExtraSpace) => {
   const d = radius * 2;
@@ -103,5 +103,9 @@ const rowsOfCircles = (radius) => {
   }
 };
 rowsOfCircles(20);
-//lineOfCircles(25,0);
+*/
 
+const lineOfCheckers = () => {
+  drawFilledRect(0,0,50,50,"blue")
+}
+lineOfCheckers()
