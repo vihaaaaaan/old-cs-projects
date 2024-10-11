@@ -52,13 +52,20 @@ const lineOfCirclesAlt = (r) => {
 //lineOfCirclesAlt(50);
 
 
-const concentricCircles = (n) => {
-  for (let i = 0; i < n; i++) {
-  
-    drawFilledCircle(width / 2, height / 2, height / 2, "blue");
-  }
+const concentricCircles = (rings) => {
+let radius = height / 2;
+ let reduce = radius / rings;
+ for (let i = 0; i < rings; i++) {
+ if (i % 2 === 0) {
+ drawFilledCircle(width / 2, height / 2, radius, "blue");
+} else {
+  drawFilledCircle(width / 2, height / 2, radius, "red");
+}
+radius -= reduce;
+}
 };
-//concentricCircles(1);
+
+concentricCircles(20);
 
 
 const line = (a1, b1, a2, b2) => {
