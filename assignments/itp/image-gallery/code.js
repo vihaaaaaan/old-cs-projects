@@ -52,10 +52,10 @@ const lineOfCirclesAlt = (r) => {
 //lineOfCirclesAlt(50);
 
 
-const concentricCircles = (rings) => {
+const concentricCircles = (n) => {
 let radius = height / 2;
- let reduce = radius / rings;
- for (let i = 0; i < rings; i++) {
+ let reduce = radius / n;
+ for (let i = 0; i < n; i++) {
  if (i % 2 === 0) {
  drawFilledCircle(width / 2, height / 2, radius, "blue");
 } else {
