@@ -32,7 +32,7 @@ const lineOfCircles = (radius) =>{
   }
 };
 
-lineOfCircles(50);
+//lineOfCircles(50);
 
 const lineOfCirclesAlt = (r) => {
   const numCircles = Math.floor(width / (r * 2));
@@ -58,7 +58,7 @@ const concentricCircles = (n) => {
     drawFilledCircle(width / 2, height / 2, height / 2, "blue");
   }
 };
-concentricCircles(1);
+//concentricCircles(1);
 
 
 const line = (a1, b1, a2, b2) => {
@@ -78,7 +78,7 @@ const curve = (n) => {
   }
 }
 
-curve(10)
+//curve(10)
 
 
 const lineOfCcircles = (radius, row, vExtraSpace) => {
@@ -102,7 +102,7 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-rowsOfCircles(20);
+//rowsOfCircles(20);
 
 
 const lineOfCheckers = () => {
