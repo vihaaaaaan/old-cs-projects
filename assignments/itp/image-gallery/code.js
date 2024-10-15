@@ -120,7 +120,6 @@ const lineOfSquares = (w, row, vExtraSpace) => {
       w,
       w,
       "blue"
-      "red"
       ,
     );
   }
