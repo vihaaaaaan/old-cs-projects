@@ -119,12 +119,11 @@ const lineOfSquares = (w, row, vExtraSpace) => {
   drawFilledRect(0,0,50,50,"blue")
   }
 };
-const rowsOfCircles = (radius) => {
-  const d = radius*2
-  const numRows = Math.floor(height / (radius * 2));
-  const vExtraSpace = height - numRows*d
+const rowsOfSquares = (w) => {
+  const numRows = Math.floor(height / w);
+  const vExtraSpace = height - numRows*w
   for (let i = 0; i < numRows; i++) {
-    lineOfCcircles(radius, i, vExtraSpace);
+    lineOfSquares(w, i, vExtraSpace);
   }
 };
 //rowsOfCircles(20);
