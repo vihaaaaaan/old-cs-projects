@@ -109,10 +109,22 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-rowsOfCircles(20);
+//rowsOfCircles(20);
 
 
-const lineOfCheckers = () => {
+const lineOfSquares = (w, row, vExtraSpace) => {
+  const numSquare = Math.floor(width / w)
+  const extraSpace = width - numSquare * w;
+  for (let i = 0; i < numSquare; i++) {
   drawFilledRect(0,0,50,50,"blue")
-}
-lineOfCheckers()
+  }
+};
+const rowsOfCircles = (radius) => {
+  const d = radius*2
+  const numRows = Math.floor(height / (radius * 2));
+  const vExtraSpace = height - numRows*d
+  for (let i = 0; i < numRows; i++) {
+    lineOfCcircles(radius, i, vExtraSpace);
+  }
+};
+//rowsOfCircles(20);
