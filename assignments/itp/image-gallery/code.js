@@ -119,7 +119,9 @@ const lineOfSquares = (w, row, vExtraSpace) => {
       w * row + w + vExtraSpace / 2,
       w,
       w,
-      "blue",
+      "blue"
+      "red"
+      ,
     );
   }
 };
@@ -127,7 +129,7 @@ const rowsOfSquares = (n) => {
   const numRows = Math.floor(height / w);
   const vExtraSpace = height - numRows * w;
   for (let i = 0; i < numRows; i++) {
-    lineOfSquares(n, i, vExtraSpace);
+    lineOfSquares(w, i, vExtraSpace);
   }
 };
 rowsOfSquares(20);
