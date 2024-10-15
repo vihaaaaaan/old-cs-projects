@@ -116,7 +116,7 @@ const lineOfSquares = (w, row, vExtraSpace) => {
   const numSquare = Math.floor(width / w)
   const extraSpace = width - numSquare * w;
   for (let i = 0; i < numSquare; i++) {
-  drawFilledRect(0,0,50,50,"blue")
+  drawFilledRect(extraSpace/2+w+i*w,(w*row+w)+vExtraSpace/2,w,w,"blue")
   }
 };
 const rowsOfSquares = (w) => {
