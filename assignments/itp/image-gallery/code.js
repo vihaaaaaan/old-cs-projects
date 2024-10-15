@@ -126,4 +126,4 @@ const rowsOfSquares = (w) => {
     lineOfSquares(w, i, vExtraSpace);
   }
 };
-//rowsOfCircles(20);
+rowsOfSquares(5);
