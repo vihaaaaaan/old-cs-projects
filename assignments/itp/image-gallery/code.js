@@ -123,11 +123,11 @@ const lineOfSquares = (w, row, vExtraSpace) => {
     );
   }
 };
-const rowsOfSquares = (w) => {
+const rowsOfSquares = (n) => {
   const numRows = Math.floor(height / w);
   const vExtraSpace = height - numRows * w;
   for (let i = 0; i < numRows; i++) {
-    lineOfSquares(w, i, vExtraSpace);
+    lineOfSquares(n, i, vExtraSpace);
   }
 };
 rowsOfSquares(20);
