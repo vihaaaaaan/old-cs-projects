@@ -140,5 +140,5 @@ const rowsOfSquares = (w) => {
     lineOfSquares(w, i, vExtraSpace);
   }
 };
-rowsOfSquares(10);
+rowsOfSquares(25);
 
