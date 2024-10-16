@@ -115,9 +115,21 @@ const lineOfSquares = (w, row, vExtraSpace) => {
   const extraSpace = width - numSquare * w;
   for (let i = 0; i < numSquare; i++) {
     if (i % 2 === 0) {
-      drawFilledCircle(extraSpace / 2 + r + i * r * 2, height / 2, r, "blue");
+      drawFilledRect(
+        extraSpace / 2 + w + i * w,
+        w * row + w + vExtraSpace / 2,
+        w,
+        w,
+        "blue",
+      );
     } else {
-      drawFilledCircle(extraSpace / 2 + r + i * r * 2, height / 2, r, "red");
+      drawFilledRect(
+        extraSpace / 2 + w + i * w,
+        w * row + w + vExtraSpace / 2,
+        w,
+        w,
+        "red",
+      );
     }
   }
 };
@@ -128,4 +140,13 @@ const rowsOfSquares = (w) => {
     lineOfSquares(w, i, vExtraSpace);
   }
 };
-//rowsOfSquares(20);
+rowsOfSquares(20);
+for (let i = 0; i < numSquare; i++) {
+  drawFilledRect(
+    extraSpace / 2 + w + i * w,
+    w * row + w + vExtraSpace / 2,
+    w,
+    w,
+    "blue",
+  );
+}
