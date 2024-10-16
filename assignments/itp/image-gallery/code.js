@@ -113,7 +113,7 @@ const rowsOfCircles = (radius) => {
 const lineOfSquares = (w, row, vExtraSpace) => {
   const numSquare = Math.floor(width / w);
   const extraSpace = width - numSquare * w;
-  for (let i = 0; i < numSquare; i++) {
+  for (let i = 0; i < 8; i++) {
     if (i % 2 === 0) {
       drawFilledRect(
         extraSpace / 2 + w + i * w,
@@ -141,12 +141,4 @@ const rowsOfSquares = (w) => {
   }
 };
 rowsOfSquares(20);
-for (let i = 0; i < numSquare; i++) {
-  drawFilledRect(
-    extraSpace / 2 + w + i * w,
-    w * row + w + vExtraSpace / 2,
-    w,
-    w,
-    "blue",
-  );
-}
+
