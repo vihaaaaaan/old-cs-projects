@@ -163,11 +163,11 @@ const rowsOfSquares = (w, numRow) => {
   const vExtraSpace = height - numRows * w;
     if (numRow === i) {
     lineOfSquares(w, i, vExtraSpace);
-  }
+  
   } else {
   lineOfSquares2(w, i, vExtraSpace);
   }
   
-;
+};
 rowsOfSquares(25,);
 
