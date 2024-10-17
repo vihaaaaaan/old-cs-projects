@@ -161,8 +161,10 @@ const lineOfSquares2 = (w, row, vExtraSpace) => {
 const rowsOfSquares = (w, numRow) => {
   const numRows = Math.floor(height / w);
   const vExtraSpace = height - numRows * w;
+  const evenRow = numRow % 2 === 0;
+  const evenCol = i%2===0;
   for (let i = 0; i < 8; i++) {
-    if (numRow === i) {
+    if (evenRow === evenCol) {
       lineOfSquares(w, i, vExtraSpace);
     } else {
       lineOfSquares2(w, i, vExtraSpace);
