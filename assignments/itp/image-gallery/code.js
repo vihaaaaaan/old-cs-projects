@@ -128,17 +128,10 @@ const lineOfSquares = (w, row, vExtraSpace) => {
         w * row + w + vExtraSpace / 2,
         w,
         w,
-        "blue",
+        "red",
       );
     }
   }
 };
-const rowsOfSquares = (w) => {
-  const numRows = Math.floor(height / w);
-  const vExtraSpace = height - numRows * w;
-  for (let i = 0; i < 8; i++) {
-    lineOfSquares(w, i, vExtraSpace);
-  }
-};
-rowsOfSquares(25);
+
 
