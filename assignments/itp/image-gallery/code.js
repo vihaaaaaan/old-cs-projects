@@ -169,4 +169,4 @@ const rowsOfSquares = (w, numRow) => {
     }
   }
 };
-rowsOfSquares(25);
+rowsOfSquares(35);
