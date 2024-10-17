@@ -158,7 +158,7 @@ const lineOfSquares2 = (w, row, vExtraSpace) => {
   }
 };
 
-const rowsOfSquares = (w, numRow) => {
+const rowsOfSquares = (w, numRow, i) => {
   const numRows = Math.floor(height / w);
   const vExtraSpace = height - numRows * w;
   const evenRow = numRow % 2 === 0;
