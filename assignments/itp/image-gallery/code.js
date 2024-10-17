@@ -128,7 +128,7 @@ const lineOfSquares = (w, row, vExtraSpace) => {
         w * row + w + vExtraSpace / 2,
         w,
         w,
-        "red",
+        "blue",
       );
     }
   }
