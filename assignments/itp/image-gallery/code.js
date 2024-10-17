@@ -134,4 +134,36 @@ const lineOfSquares = (w, row, vExtraSpace) => {
   }
 };
 
+const lineOfSquares = (w, row, vExtraSpace) => {
+  const numSquare = Math.floor(width / w);
+  const extraSpace = width - numSquare * w;
+  for (let i = 0; i < 8; i++) {
+    if (i % 2 === 0) {
+      drawFilledRect(
+        extraSpace / 2 + w + i * w,
+        w * row + w + vExtraSpace / 2,
+        w,
+        w,
+        "red",
+      );
+    } else {
+      drawFilledRect(
+        extraSpace / 2 + w + i * w,
+        w * row + w + vExtraSpace / 2,
+        w,
+        w,
+        "blue",
+      );
+    }
+  }
+};
+
+const rowsOfSquares = (w) => {
+  const numRows = Math.floor(height / w);
+  const vExtraSpace = height - numRows * w;
+  for (let i = 0; i < 8; i++) {
+    lineOfSquares(w, i, vExtraSpace);
+  }
+};
+rowsOfSquares(25);
 
