@@ -167,6 +167,7 @@ const rowsOfSquares = (w, numRow) => {
   } else {
   lineOfSquares2(w, i, vExtraSpace);
   }
-};
+  
+;
 rowsOfSquares(25,);
 
