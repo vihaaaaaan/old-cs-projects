@@ -161,13 +161,12 @@ const lineOfSquares2 = (w, row, vExtraSpace) => {
 const rowsOfSquares = (w, numRow) => {
   const numRows = Math.floor(height / w);
   const vExtraSpace = height - numRows * w;
-  for(let i = 0; i < 8; i++) {
-    if (numRow % 2 === 0) {
+    if (numRow === i) {
     lineOfSquares(w, i, vExtraSpace);
   }
   } else {
   lineOfSquares2(w, i, vExtraSpace);
   }
 };
-rowsOfSquares(25);
+rowsOfSquares(25,);
 
