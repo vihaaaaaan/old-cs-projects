@@ -175,6 +175,7 @@ const rowsOfSquares = (w, numRow, i) => {
 
 const rowsOfsSquares = (w, numRow, i) => {
   const numRows = Math.floor(height / w);
+  const extraSpace = width - numSquare * w;
   const vExtraSpace = height - numRows * w;
   const evenRow = numRow % 2 === 0;
   const evenCol = i % 2 === 0;
