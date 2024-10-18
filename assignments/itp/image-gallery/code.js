@@ -162,7 +162,7 @@ const rowsOfSquares = (w, numRow, i) => {
   const numRows = Math.floor(height / w);
   const vExtraSpace = height - numRows * w;
   const evenRow = numRow % 2 === 0;
-  const evenCol = i%2===0;
+  const evenCol = i % 2 === 0;
   for (let i = 0; i < 8; i++) {
     if (evenRow === evenCol) {
       lineOfSquares(w, i, vExtraSpace);
@@ -171,4 +171,31 @@ const rowsOfSquares = (w, numRow, i) => {
     }
   }
 };
-rowsOfSquares(35);
+//rowsOfSquares(35);
+
+const rowsOfsSquares = (w, numRow, i) => {
+  const numRows = Math.floor(height / w);
+  const vExtraSpace = height - numRows * w;
+  const evenRow = numRow % 2 === 0;
+  const evenCol = i % 2 === 0;
+  for (let i = 0; i < 8; i++) {
+    if (evenRow === evenCol) {
+      drawFilledRect(
+        extraSpace / 2 + w + i * w,
+        w * row + w + vExtraSpace / 2,
+        w,
+        w,
+        "blue",
+      );
+    } else {
+      drawFilledRect(
+        extraSpace / 2 + w + i * w,
+        w * row + w + vExtraSpace / 2,
+        w,
+        w,
+        "red",
+      );
+    }
+  }
+};
+rowsOfsSquares(35);
