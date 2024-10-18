@@ -173,12 +173,12 @@ const rowsOfSquares = (w, row, i) => {
 };
 //rowsOfSquares(35);
 
-const rowsOfsSquares = (w, numRow, i) => {
+const rowsOfsSquares = (w, row, i) => {
   const numRows = Math.floor(height / w);
   const numSquare = Math.floor(width / w);
   const extraSpace = width - numSquare * w;
   const vExtraSpace = height - numRows * w;
-  const evenRow = numRow % 2 === 0;
+  const evenRow = row % 2 === 0;
   const evenCol = i % 2 === 0;
   for (let i = 0; i < 8; i++) {
     if (evenRow === evenCol) {
