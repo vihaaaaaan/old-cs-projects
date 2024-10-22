@@ -37,7 +37,7 @@ const lineOfCircles = (radius) => {
   }
 };
 
-lineOfCircles(50);
+//lineOfCircles(50);
 
 const lineOfCirclesAlt = (r) => {
   const numCircles = Math.floor(width / (r * 2));
