@@ -66,7 +66,7 @@ const concentricCircles = (n) => {
   }
 };
 
-concentricCircles(10);
+//concentricCircles(10);
 
 const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1);
@@ -108,7 +108,7 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-//rowsOfCircles(20);
+rowsOfCircles(20);
 
 const lineOfSquares = (w, row, vExtraSpace) => {
   const numSquare = Math.floor(width / w);
