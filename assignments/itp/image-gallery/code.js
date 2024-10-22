@@ -171,7 +171,7 @@ const rowsOfSquares = (w, row, i) => {
     }
   }
 };
-//rowsOfSquares(35);
+rowsOfSquares(35);
 
 for(let i=0; i<10; i++) {
   
