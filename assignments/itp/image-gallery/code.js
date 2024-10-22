@@ -51,7 +51,7 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-//lineOfCirclesAlt(50);
+lineOfCirclesAlt(50);
 
 const concentricCircles = (n) => {
   let radius = height / 2;
@@ -171,7 +171,7 @@ const rowsOfSquares = (w, row, i) => {
     }
   }
 };
-rowsOfSquares(35);
+//rowsOfSquares(35);
 
 for(let i=0; i<10; i++) {
   
