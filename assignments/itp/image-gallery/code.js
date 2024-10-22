@@ -108,7 +108,7 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-rowsOfCircles(20);
+//rowsOfCircles(20);
 
 const lineOfSquares = (w, row, vExtraSpace) => {
   const numSquare = Math.floor(width / w);
