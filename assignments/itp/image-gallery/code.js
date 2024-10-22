@@ -51,7 +51,7 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-lineOfCirclesAlt(50);
+//lineOfCirclesAlt(50);
 
 const concentricCircles = (n) => {
   let radius = height / 2;
@@ -66,7 +66,7 @@ const concentricCircles = (n) => {
   }
 };
 
-//concentricCircles(10);
+concentricCircles(10);
 
 const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1);
