@@ -135,8 +135,7 @@ const lineOfSquaresx = (w, row, vExtraSpace) => {
 };
 
 const lineOfSquares = (w, row, vExtraSpace) => {
-  const numSquare = Math.floor(width / w);
-  const extraSpace = width - numSquare * w;
+
   for (let i = 0; i < 8; i++) {
     const evenRow = row % 2 === 0;
     const evenCol = i % 2 === 0;
