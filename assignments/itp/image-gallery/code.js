@@ -140,7 +140,7 @@ const lineOfSquares = (w, row, vExtraSpace) => {
   const evenRow = row % 2 === 0;
   for (let i = 0; i < 8; i++) {
    const evenCol = i % 2 === 0;
-   
+
     if (evenRow === evenCol) {
       drawFilledRect(
         extraSpace / 2 + w + i * w,
@@ -168,6 +168,6 @@ const rowsOfSquares = (w) => {
     lineOfSquares(w, i, vExtraSpace);
   }
 };
-rowsOfSquares(35);
+rowsOfSquares(20);
 
 
