@@ -139,8 +139,8 @@ const lineOfSquares = (w, row, vExtraSpace) => {
   const extraSpace = width - numSquare * w;
   const evenRow = row % 2 === 0;
   for (let i = 0; i < 8; i++) {
+   const evenCol = i % 2 === 0;
    
-    const evenCol = i % 2 === 0;
     if (evenRow === evenCol) {
       drawFilledRect(
         extraSpace / 2 + w + i * w,
