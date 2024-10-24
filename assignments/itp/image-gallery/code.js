@@ -163,7 +163,7 @@ const lineOfSquares = (n, row, vExtraSpace) => {
 
 const rowsOfSquares = (n) => {
   const l = Math.floor(height / n);
-  const vExtraSpace = height - numRows * n;
+  const vExtraSpace = height - l * n;
   for (let i = 0; i < w; i++) {
     lineOfSquares(n, i, vExtraSpace);
   }
