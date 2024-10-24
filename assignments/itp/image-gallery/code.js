@@ -135,8 +135,8 @@ const lineOfSquaresx = (w, row, vExtraSpace) => {
 };
 
 const lineOfSquares = (n, row, vExtraSpace) => {
-  const numSquare = Math.floor(width / n);
-  const extraSpace = width - numSquare * n;
+  const w = Math.floor(width / n);
+  const extraSpace = width - w * n;
   const evenRow = row % 2 === 0;
   for (let i = 0; i < 8; i++) {
    const evenCol = i % 2 === 0;
@@ -162,8 +162,8 @@ const lineOfSquares = (n, row, vExtraSpace) => {
 };
 
 const rowsOfSquares = (n) => {
-  const numRows = Math.floor(height / n);
-  const vExtraSpace = height - numRows * n;
+  const l = Math.floor(height / n);
+  const vExtraSpace = height - l * n;
   for (let i = 0; i < 8; i++) {
     lineOfSquares(n, i, vExtraSpace);
   }
