@@ -134,38 +134,38 @@ const lineOfSquaresx = (w, row, vExtraSpace) => {
   }
 };
 
-const lineOfSquares = (w, row, vExtraSpace) => {
-  const numSquare = Math.floor(width / w);
-  const extraSpace = width - numSquare * w;
+const lineOfSquares = (n, row, vExtraSpace) => {
+  const w = Math.floor(width / n);
+  const extraSpace = width - numSquare * n;
   const evenRow = row % 2 === 0;
-  for (let i = 0; i < w; i++) {
+  for (let i = 0; i < n; i++) {
    const evenCol = i % 2 === 0;
 
     if (evenRow === evenCol) {
       drawFilledRect(
-        extraSpace / 2 + w + i * w,
-        w * row + w + vExtraSpace / 2,
-        w,
-        w,
+         w/ 2 + n + i * n,
+        n * row + n + vExtraSpace / 2,
+        n,
+        n,
         "blue",
       );
     } else {
       drawFilledRect(
-        extraSpace / 2 + w + i * w,
-        w * row + w + vExtraSpace / 2,
-        w,
-        w,
+        extraSpace / 2 + n + i * n,
+        n * row + n + vExtraSpace / 2,
+        n,
+        n,
         "red",
       );
     }
   }
 };
 
-const rowsOfSquares = (w) => {
-  const numRows = Math.floor(height / w);
-  const vExtraSpace = height - numRows * w;
+const rowsOfSquares = (n) => {
+  const l = Math.floor(height / n);
+  const vExtraSpace = height - numRows * n;
   for (let i = 0; i < w; i++) {
-    lineOfSquares(w, i, vExtraSpace);
+    lineOfSquares(n, i, vExtraSpace);
   }
 };
 rowsOfSquares(20);
