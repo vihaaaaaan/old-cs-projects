@@ -168,6 +168,6 @@ const rowsOfSquares = (w) => {
     lineOfSquares(w, i, vExtraSpace);
   }
 };
-rowsOfSquares(8);
+rowsOfSquares(20);
 
 
