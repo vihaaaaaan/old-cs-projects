@@ -117,12 +117,22 @@ const lineOfCcirclesR = (radius, row, vExtraSpace) => {
   const numCircles = Math.floor(width / (radius * 2));
   const extraSpace = width - numCircles * radius * 2;
   for (let i = 0; i < numCircles; i++) {
+    if (Math.random() > 0,5) {
     drawCircle(
       extraSpace / 2 + radius + i * radius * 2,
       d * row + radius + vExtraSpace / 2,
       radius,
       "blue",
     );
+    } else {
+      drawFilledCircle(
+      extraSpace / 2 + radius + i * radius * 2,
+      d * row + radius + vExtraSpace / 2,
+      radius,
+      "blue",
+      );
+    }
+    
   }
 };
 const rowsOfCirclesR = (radius) => {
