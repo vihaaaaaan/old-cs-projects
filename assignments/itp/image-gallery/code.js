@@ -137,7 +137,7 @@ const rowsOfCirclesR = (radius) => {
 //lineOfCircles(50);
 //lineOfCirclesAlt(50);
 //concentricCircles(10);
-checkerboard(width/3, height/11, width/3.8, height/25);
+//checkerboard(width/3, height/11, width/3.8, height/25);
 //curve(10)
 //rowsOfCircles(20);
-//rowsOfCirclesR(20);
+rowsOfCirclesR(20);
