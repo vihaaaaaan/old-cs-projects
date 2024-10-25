@@ -37,8 +37,6 @@ const lineOfCircles = (radius) => {
   }
 };
 
-//lineOfCircles(50);
-
 const lineOfCirclesAlt = (r) => {
   const numCircles = Math.floor(width / (r * 2));
   const extraSpace = width - numCircles * r * 2;
@@ -50,8 +48,6 @@ const lineOfCirclesAlt = (r) => {
     }
   }
 };
-
-//lineOfCirclesAlt(50);
 
 const concentricCircles = (n) => {
   let radius = height / 2;
@@ -66,7 +62,19 @@ const concentricCircles = (n) => {
   }
 };
 
-//concentricCircles(10);
+const checkerboard = (n, sq, x, y) => {
+  for (let r = 0; r < 8; r++) {
+    for (let c = 0; c < 8; c++) {
+      if (r % 2 === c % 2) {
+        drawFilledRect(x + sq * c, y + sq * r, sq, sq, "blue");
+      } else {
+        drawFilledRect(x + sq * c, y + sq * r, sq, sq, "red");
+      }
+    }
+  }
+};
+checkerboard(20, 40, width/2 * 2 , height/2 * 2);
+
 
 const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1);
@@ -110,65 +118,7 @@ const rowsOfCircles = (radius) => {
 };
 //rowsOfCircles(20);
 
-const lineOfSquaresx = (w, row, vExtraSpace) => {
-  const numSquare = Math.floor(width / w);
-  const extraSpace = width - numSquare * w;
-  for (let i = 0; i < 8; i++) {
-    if (i % 2 === 0) {
-      drawFilledRect(
-        extraSpace / 2 + w + i * w,
-        w * row + w + vExtraSpace / 2,
-        w,
-        w,
-        "blue",
-      );
-    } else {
-      drawFilledRect(
-        extraSpace / 2 + w + i * w,
-        w * row + w + vExtraSpace / 2,
-        w,
-        w,
-        "red",
-      );
-    }
-  }
-};
 
-const lineOfSquares = (n, row, vExtraSpace) => {
-  const w = Math.floor(width / n);
-  const extraSpace = width - w * n;
-  const evenRow = row % 2 === 0;
-  for (let i = 0; i < n; i++) {
-   const evenCol = i % 2 === 0;
-
-    if (evenRow === evenCol) {
-      drawFilledRect(
-        extraSpace / 2 + n + i * n,
-        n * row + n + vExtraSpace / 2,
-        n,
-        n,
-        "blue",
-      );
-    } else {
-      drawFilledRect(
-        extraSpace / 2 + n + i * n,
-        n * row + n + vExtraSpace / 2,
-        n,
-        n,
-        "red",
-      );
-    }
-  }
-};
-
-const rowsOfSquares = (n) => {
-  const l = Math.floor(height / n);
-  const vExtraSpace = height - l * n;
-  for (let i = 0; i < n; i++) {
-    lineOfSquares(n, i, vExtraSpace);
-  }
-};
-//rowsOfSquares(20);
 
 const lineOfCcirclesR = (radius, row, vExtraSpace) => {
   const d = radius * 2;
@@ -191,4 +141,8 @@ const rowsOfCirclesR = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
+
+//lineOfCircles(50);
+//lineOfCirclesAlt(50);
+//concentricCircles(10);
 rowsOfCirclesR(20);
