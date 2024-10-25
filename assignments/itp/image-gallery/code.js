@@ -73,13 +73,10 @@ const checkerboard = (n, sq, x, y) => {
     }
   }
 };
-checkerboard(20, 40, 4,5);
-
 
 const line = (a1, b1, a2, b2) => {
   drawLine(a1, b1, a2, b2, "black", 1);
 };
-
 const curve = (n) => {
   let a1 = 1;
   let b1 = 1;
@@ -92,8 +89,6 @@ const curve = (n) => {
     console.log((a2 = a2 + n));
   }
 };
-
-//curve(10)
 
 const lineOfCcircles = (radius, row, vExtraSpace) => {
   const d = radius * 2;
@@ -116,9 +111,6 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-//rowsOfCircles(20);
-
-
 
 const lineOfCcirclesR = (radius, row, vExtraSpace) => {
   const d = radius * 2;
@@ -145,4 +137,7 @@ const rowsOfCirclesR = (radius) => {
 //lineOfCircles(50);
 //lineOfCirclesAlt(50);
 //concentricCircles(10);
+checkerboard(20, 40, 10, 5);
+//curve(10)
+//rowsOfCircles(20);
 //rowsOfCirclesR(20);
