@@ -108,7 +108,7 @@ const rowsOfCircles = (radius) => {
     lineOfCcircles(radius, i, vExtraSpace);
   }
 };
-rowsOfCircles(20);
+//rowsOfCircles(20);
 
 const lineOfSquaresx = (w, row, vExtraSpace) => {
   const numSquare = Math.floor(width / w);
@@ -170,4 +170,25 @@ const rowsOfSquares = (n) => {
 };
 //rowsOfSquares(20);
 
-
+const lineOfCcirclesR = (radius, row, vExtraSpace) => {
+  const d = radius * 2;
+  const numCircles = Math.floor(width / (radius * 2));
+  const extraSpace = width - numCircles * radius * 2;
+  for (let i = 0; i < numCircles; i++) {
+    drawCircle(
+      extraSpace / 2 + radius + i * radius * 2,
+      d * row + radius + vExtraSpace / 2,
+      radius,
+      "blue",
+    );
+  }
+};
+const rowsOfCirclesR = (radius) => {
+  const d = radius * 2;
+  const numRows = Math.floor(height / (radius * 2));
+  const vExtraSpace = height - numRows * d;
+  for (let i = 0; i < numRows; i++) {
+    lineOfCcircles(radius, i, vExtraSpace);
+  }
+};
+rowsOfCirclesR(20);
