@@ -135,7 +135,7 @@ const lineOfCcirclesR = (radius, row, vExtraSpace) => {
     
   }
 };
-const rowsOfCirclesR = (radius) => {
+/*const rowsOfCirclesR = (radius) => {
   const d = radius * 2;
   const numRows = Math.floor(height / (radius * 2));
   const vExtraSpace = height - numRows * d;
