@@ -73,7 +73,7 @@ const checkerboard = (n, sq, x, y) => {
     }
   }
 };
-checkerboard(20, 40, width/2 * 2 , height/2 * 2);
+checkerboard(20, 40, 4,5);
 
 
 const line = (a1, b1, a2, b2) => {
