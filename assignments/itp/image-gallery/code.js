@@ -142,4 +142,4 @@ const randomBxOfCircles = (r) => {
 //checkerboard(width/3, height/11, width/3.8, height/25);
 //curve(10)
 //rowsOfCircles(20);
-randomBxOfCircles(4);
+randomBxOfCircles(20);
