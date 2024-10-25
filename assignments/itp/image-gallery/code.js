@@ -119,7 +119,7 @@ const randomBxOfCircles = (r) => {
   const yextraSpace = height - ynumCircles * r * 2;
   for (let x = 0; x < numCircles; x++)
     for (let y = 0; y < ynumCircles; y++)
-      if (Math.random() < 0.1) {
+      if (Math.random() < 0.5) {
         drawCircle(
           extraSpace / 2 + r + x * r * 2,
           yextraSpace / 2 + r + y * r * 2,
