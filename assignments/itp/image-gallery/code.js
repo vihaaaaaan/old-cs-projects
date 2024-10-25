@@ -63,7 +63,7 @@ const concentricCircles = (n) => {
 };
 
 const checkerboard = (n, sq, x, y) => {
-  for (let r = 0; r < 8; r++) {
+  for (let r = 0; r < 10; r++) {
     for (let c = 0; c < 8; c++) {
       if (r % 2 === c % 2) {
         drawFilledRect(x + sq * c, y + sq * r, sq, sq, "blue");
