@@ -112,42 +112,34 @@ const rowsOfCircles = (radius) => {
   }
 };
 
-const lineOfCcirclesR = (radius, row, vExtraSpace) => {
-  const d = radius * 2;
-  const numCircles = Math.floor(width / (radius * 2));
-  const extraSpace = width - numCircles * radius * 2;
-  for (let i = 0; i < numCircles; i++) {
-    if (Math.random() > 0.5) {
-    drawCircle(
-      extraSpace / 2 + radius + i * radius * 2,
-      d * row + radius + vExtraSpace / 2,
-      radius,
-      "blue",
-    );
-    } else {
-      drawFilledCircle(
-      extraSpace / 2 + radius + i * radius * 2,
-      d * row + radius + vExtraSpace / 2,
-      radius,
-      "blue",
-      );
-    }
-    
-  }
+const randomBxOfCircles = (r) => {
+  const numCircles = Math.floor(width / (r * 2));
+  const ynumCircles = Math.floor(height / (r * 2));
+  const extraSpace = width - numCircles * r * 2;
+  const yextraSpace = height - ynumCircles * r * 2;
+  for (let x = 0; x < numCircles; x++)
+    for (let y = 0; y < ynumCircles; y++)
+      if (Math.random() < 0.1) {
+        drawCircle(
+          extraSpace / 2 + r + x * r * 2,
+          yextraSpace / 2 + r + y * r * 2,
+          r,
+          "blue",
+        );
+      } else {
+        drawFilledCircle(
+          extraSpace / 2 + r + x * r * 2,
+          yextraSpace / 2 + r + y * r * 2,
+          r,
+          "blue",
+        );
+      }
 };
-/*const rowsOfCirclesR = (radius) => {
-  const d = radius * 2;
-  const numRows = Math.floor(height / (radius * 2));
-  const vExtraSpace = height - numRows * d;
-  for (let i = 0; i < numRows; i++) {
-    lineOfCcircles(radius, i, vExtraSpace);
-  }
-};
-*/
+
 //lineOfCircles(50);
 //lineOfCirclesAlt(50);
 //concentricCircles(10);
 //checkerboard(width/3, height/11, width/3.8, height/25);
 //curve(10)
 //rowsOfCircles(20);
-rowsOfCirclesR(20);
+randomBxOfCircles(4);
