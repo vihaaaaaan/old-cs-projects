@@ -40,9 +40,6 @@ const lineOfCircles = (radius) => {
 
 //lineOfCircles(10)
 
-
-
-
 const lineOfCirclesAlt = (r) => {
   const numCircles = Math.floor(width / (r * 2));
   const extraSpace = width - numCircles * r * 2;
@@ -55,17 +52,18 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-lineOfCirclesAlt(20)
+//lineOfCirclesAlt(20)
+
 const concentricCircles = (n) => {
   let radius = height / 2;
-  let reduce = radius / n;
+  let subtract = radius / n;
   for (let i = 0; i < n; i++) {
     if (i % 2 === 0) {
       drawFilledCircle(width / 2, height / 2, radius, "blue");
     } else {
       drawFilledCircle(width / 2, height / 2, radius, "red");
     }
-    radius -= reduce;
+    radius -= subtract;
   }
 };
 
