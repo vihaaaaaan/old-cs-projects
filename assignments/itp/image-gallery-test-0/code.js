@@ -85,7 +85,7 @@ const lineOfCcircles = (radius, row, vExtraSpace) => {
 };
 const rowsOfCircles = (n) => {
   const d = n * 2;
-  const numRows = Math.floor(height / (radius * 2));
+  const numRows = Math.floor(height / (d));
   const vExtraSpace = height - numRows * d;
   for (let i = 0; i < numRows; i++) {
     lineOfCcircles(radius, i, vExtraSpace);
