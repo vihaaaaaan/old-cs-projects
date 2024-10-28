@@ -70,7 +70,7 @@ const concentricCircles = (n) => {
 
 //concentricCircles(20)
 
-const lineOfCcircles = (ns, row, vExtraSpace) => {
+const lineOfCcircles = (n, row, vExtraSpace) => {
   const d = radius * 2;
   const numCircles = Math.floor(width / (d));
   const extraSpace = width - numCircles * radius * 2;
