@@ -72,7 +72,7 @@ const concentricCircles = (n) => {
 const lineOfCcircles = (radius, row, vExtraSpace) => {
   const d = radius * 2;
   const numCircles = Math.floor(width / (d));
-  const extraSpace = width - numCircles * radius * 2;
+  const extraSpace = width - numCircles * d;
   for (let i = 0; i < numCircles; i++) {
     drawCircle(
       extraSpace / 2 + radius + i * radius * 2,
