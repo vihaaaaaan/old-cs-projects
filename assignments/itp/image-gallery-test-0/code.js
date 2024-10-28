@@ -67,4 +67,4 @@ const concentricCircles = (n) => {
   }
 };
 
-const concentricCircles(20)
+concentricCircles(20)
