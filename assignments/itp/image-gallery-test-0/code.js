@@ -55,7 +55,7 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-lineOfCriclesAlt(20)
+lineOfCirclesAlt(20)
 const concentricCircles = (n) => {
   let radius = height / 2;
   let reduce = radius / n;
