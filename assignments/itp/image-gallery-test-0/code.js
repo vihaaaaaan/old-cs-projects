@@ -91,5 +91,5 @@ const rowsOfCircles = (n) => {
   }
 };
 
-rowsOfCircles(20
+rowsOfCircles(20)
 
