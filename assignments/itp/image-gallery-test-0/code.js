@@ -48,7 +48,7 @@ const lineOfCirclesAlt = (r) => {
     if (i % 2 === 0) {
       drawFilledCircle(extraSpace / 2 + r + i * r * 2, height / 2, r, "blue");
     } else {
-      drawFilledCircle(extraSpace / 2 + r + i * d, height / 2, r, "red");
+      drawFilledCircle(extraSpace / 2 + r + i * d, height , r, "red");
     }
   }
 };
