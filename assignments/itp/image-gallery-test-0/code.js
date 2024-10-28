@@ -38,3 +38,4 @@ const lineOfCircles = (radius) => {
   }
 };
 
+lineOfCircles(10)
