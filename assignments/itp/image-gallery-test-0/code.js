@@ -69,25 +69,27 @@ const concentricCircles = (n) => {
 
 //concentricCircles(20)
 
-const lineOfCcircles = (n, row, vExtraSpace) => {
-  const d = n * 2;
-  const numCircles = Math.floor(width / d);
-  const extraSpace = width - numCircles * d;
+const lineOfCcircles = (radius, row, vExtraSpace) => {
+  const d = radius * 2;
+  const numCircles = Math.floor(width / (d));
+  const extraSpace = width - numCircles * radius * 2;
   for (let i = 0; i < numCircles; i++) {
     drawCircle(
-      extraSpace / 2 + i * n * 2,
-      d * row + d + vExtraSpace / 2,
+      extraSpace / 2 + radius + i * radius * 2,
+      d * row + radius + vExtraSpace / 2,
+      radius,
       "blue",
     );
   }
 };
-const rowsOfCircles = (n) => {
-  const d = n * 2;
-  const numRows = Math.floor(height / d);
+const rowsOfCircles = (radius) => {
+  const d = radius * 2;
+  const numRows = Math.floor(height / (radius * 2));
   const vExtraSpace = height - numRows * d;
   for (let i = 0; i < numRows; i++) {
-    lineOfCcircles(n, i, vExtraSpace);
+    lineOfCcircles(radius, i, vExtraSpace);
   }
 };
 
-rowsOfCircles(20);
+rowsOfCircles(20)
+
