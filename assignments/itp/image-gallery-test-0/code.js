@@ -78,7 +78,6 @@ const lineOfCcircles = (n, row, vExtraSpace) => {
     drawCircle(
       extraSpace / 2 + i * n*3,
       d * row + radius*2 + vExtraSpace / 2,
-      radius,
       "blue",
     );
   }
