@@ -53,7 +53,7 @@ const lineOfCirclesAlt = (r) => {
   }
 };
 
-//lineOfCirclesAlt(20)
+lineOfCirclesAlt(20)
 
 const concentricCircles = (n) => {
   let radius = height / 2;
