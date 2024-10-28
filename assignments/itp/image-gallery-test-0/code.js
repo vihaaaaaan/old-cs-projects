@@ -60,7 +60,7 @@ const concentricCircles = (n) => {
   let subtract = radius / n;
   for (let i = 0; i < n; i++) {
     if (i % 2 === 0) {
-      drawFilledCircle(width / 2, height / 3, radius, "blue");
+      drawFilledCircle(width / 2, height / 2, radius, "blue");
     } else {
       drawFilledCircle(width / 2, height / 2, radius, "red");
     }
