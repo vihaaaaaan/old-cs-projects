@@ -46,7 +46,7 @@ const lineOfCirclesAlt = (r) => {
   const extraSpace = width - numCircles * r * 2;
   for (let i = 0; i < numCircles; i++) {
     if (i % 2 === 0) {
-      drawFilledCircle(extraSpace / 2 + r + i * r * 2, height / 2, r, "blue");
+      drawFilledCircle(extraSpace / 2 + r + i * d, height / 2, r, "blue");
     } else {
       drawFilledCircle(extraSpace / 2 + r + i * d, height /2, r, "red");
     }
