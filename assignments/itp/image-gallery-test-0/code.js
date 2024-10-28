@@ -92,7 +92,7 @@ const rowsOfCircles = (radius) => {
   }
 };
 
-rowsOfCircles(20)
+//rowsOfCircles(20)
 
 
 
