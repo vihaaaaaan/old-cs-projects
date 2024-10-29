@@ -30,7 +30,7 @@ const oneCircle = () => {
 //oneCircle
 
 const vLineOfCircles = (r) => {
-  let d = r * 2;
+  const d = r * 2;
   const numCircles = Math.floor(height / d);
   const extraSpace = width - (numCircles * d);
   for (let i = 0; i < numCircles; i++) {
