@@ -29,7 +29,7 @@ const oneCircle = () => {
 drawFilledCircle(height*3/2,height/2,height/2,"blue")
 }
 oneCircle
-const vLineOfCircles = (r) => {
+/*const vLineOfCircles = (r) => {
   let d=r*2
   const numCircles = Math.floor(height/d)
   const extraspace = width - 
