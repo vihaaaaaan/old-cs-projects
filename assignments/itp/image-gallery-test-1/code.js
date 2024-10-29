@@ -23,4 +23,13 @@
  *
  *  clear()
  */
+
+
+const oneCircle = (width,height) => {
 drawFilledCircle(width/2,height/2,height/2,"blue")
+}
+const vLineOfCircles = (r) => {
+  let d=r*2
+  const numCircles = Math.floor(height/d)
+  const extraspace = width - 
+}
