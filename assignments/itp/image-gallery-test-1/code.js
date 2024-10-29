@@ -23,3 +23,4 @@
  *
  *  clear()
  */
+drawFilledCircle(width/2,height/2,height/2,"blue")
