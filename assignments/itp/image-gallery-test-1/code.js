@@ -28,9 +28,14 @@
 const oneCircle = () => {
 drawFilledCircle(width/2,height/2,height/2,"blue")
 }
-oneCircle
-/*const vLineOfCircles = (r) => {
+//oneCircle
+
+const vLineOfCircles = (r) => {
   let d=r*2
   const numCircles = Math.floor(height/d)
-  const extraspace = width - 
-}*/
+  const extraspace = width - numCircles*d
+  for(let i=0; i<numCircles; i++) {
+    drawFilledCircle(extraSpace / 2 + r + i * d, width/2, r, "red")
+  }
+}
+vLineOfCircles(10)
