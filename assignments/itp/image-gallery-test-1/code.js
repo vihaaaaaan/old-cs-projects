@@ -24,10 +24,7 @@
  *  clear()
  */
 
-const oneCircle = () => {
-  drawFilledCircle(width / 2, height / 2, height / 2, "blue");
-};
-//oneCircle
+
 
 const vLineOfCircles = (r) => {
   const d = r * 2;
