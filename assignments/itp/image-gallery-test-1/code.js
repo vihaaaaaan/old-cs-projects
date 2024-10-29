@@ -26,7 +26,7 @@
 
 
 const oneCircle = () => {
-drawFilledCircle(height*3/2,height/2,height/2,"blue")
+drawFilledCircle(width/2,height/2,height/2,"blue")
 }
 oneCircle
 /*const vLineOfCircles = (r) => {
