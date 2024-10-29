@@ -33,7 +33,7 @@ drawFilledCircle(width/2,height/2,height/2,"blue")
 const vLineOfCircles = (r) => {
   let d=r*2
   const numCircles = Math.floor(height/d)
-  const extraspace = width - numCircles*d
+  const extraSpace = width - numCircles*d
   for(let i=0; i<numCircles; i++) {
     drawFilledCircle(extraSpace / 2 + r + i * d, width/2, r, "red")
   }
