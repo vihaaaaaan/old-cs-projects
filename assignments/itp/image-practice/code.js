@@ -78,4 +78,11 @@ const centeredCircle = () => {
   const r=30
   drawCircle(width/2,height/2,r,"red")
 }
-centeredCircle()
+//centeredCircle()
+
+const twoCirclesCentered = () => {
+  const r=30
+  drawFilledCircle(width/2-r,height/2,r,"blue")
+  drawFilledCircle(width/2+r,height/2,r,"red")
+}
+twoCirclesCentered()
