@@ -36,4 +36,12 @@ const yardLines = () => {
   }
 
 }
-yardLines()
+//yardLines()
+
+const footballFeild = () => {
+  const space=width/13
+  for(let i=0; 0<i<12; i++) {
+      drawLine((space*i)+space,0,(space*i)+space,height,"blue",1)
+  }
+}
+footballFeild
