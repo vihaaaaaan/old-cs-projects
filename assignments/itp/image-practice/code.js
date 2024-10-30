@@ -27,7 +27,7 @@
 const fiftyYL = () => {
 drawLine(width/2,0,width/2,height,"blue",1)
 }
-fiftyYL
+fiftyYL()
 
 /*const yardLines = (n) => {
   for(let i=0; i<n; i++) {
