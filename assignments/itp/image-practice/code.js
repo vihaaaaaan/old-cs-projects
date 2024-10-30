@@ -51,6 +51,7 @@ const footballFeild = () => {
 //footballFeild()
 
 const circleInTopLeftCorner = () => {
-  drawCircle(radius,radius,10,"red")
+  const r=10
+  drawCircle(r,r,r,"red")
 }
 circleInTopLeftCorner()
