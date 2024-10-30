@@ -28,9 +28,10 @@ const fiftyYL = () => {
 drawLine(width/2,0,width/2,height,"blue",1)
 }
 fiftyYL
-const yardLines = (n) => {
+
+/*const yardLines = (n) => {
   for(let i=0; i<n; i++) {
     drawLine(x1,0,x2,height,"blue",1)
   }
 
-}
+}*/
