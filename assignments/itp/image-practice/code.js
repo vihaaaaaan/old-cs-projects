@@ -66,10 +66,16 @@ const circleInBotomLeftCorner = () => {
   const r=30
   drawCircle(r,height-r,r,"red")
 }
-circleInBotomLeftCorner()
+//circleInBotomLeftCorner()
 
 const circleInBottomRightCorner = () => {
   const r=30
   drawCircle(width-r,height-r,r,"red")
 }
-circleInBottomRightCorner()
+//circleInBottomRightCorner()
+
+const centeredCircle = () => {
+  const r=30
+  drawCircle(width/2,height/2,r,"red")
+}
+centeredCircle()
