@@ -39,7 +39,7 @@ const yardLines = () => {
 //yardLines()
 
 const footballFeild = () => {
-  const space=width/13
+  const space=width/14
   for(let i=0; i<10; i++) {
       drawLine((space*i)+space*2,0,(space*i)+space*2,height,"blue",1)
   }
