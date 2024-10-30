@@ -29,10 +29,11 @@ drawLine(width/2,0,width/2,height,"blue",1)
 }
 //fiftyYL()
 
-const yardLines = (n) => {
+const yardLines = () => {
   const space = width/10
   for(let i=0; i<9; i++) {
     drawLine(space*i,0,space*i,height,"blue",1)
   }
 
 }
+yardLines()
