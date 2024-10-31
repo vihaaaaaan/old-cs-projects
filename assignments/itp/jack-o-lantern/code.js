@@ -77,5 +77,16 @@ const skippdyPumpkin = (x, y, r) => {
     darkOrange,
     drawFilledCircle(x, y + r / 4, 30, darkOrange),
   );
+  drawTriangle(
+    x + r / 7 + 10,
+    y - r / 7,
+    x + r / 2 + 30,
+    y - r / 4,
+    x + r / 2 + 30,
+    y - r / 2 - 10,
+    "black",
+    4,
+    drawFilledCircle(x, y + r / 4, 30, darkOrange),
+  );
 };
 skippdyPumpkin(width / 2, height / 2, 120);
