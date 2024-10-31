@@ -47,6 +47,6 @@ const skippdyPumpkin = (x, y, r) => {
   const brown = "5e4118"
   drawFilledCircle(x - r / 4, y, r, pumpkin);
   drawFilledCircle(x + r / 4, y, r, pumpkin);
-  drawFilledRect(x-r/15,y-r-r/6,r/8,r/4.5,brown)
+  drawFilledRect(x-r/15,y-r-r/6,r/6,r/4.5,brown)
 };
 skippdyPumpkin(width / 2, height / 2, 120);
