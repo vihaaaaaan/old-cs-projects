@@ -42,3 +42,8 @@ const burntOrange = "#be5103";
 const yellowOrange = "#ffb800";
 const redOrange = "#ff4b33";
 const neonOrange = "#ff5c00";
+
+const skippdyPumpkin = () => {
+  drawFilledCircle(width/2,height/2, 20, pumpkin)
+}
+skippdyPumpkin()
