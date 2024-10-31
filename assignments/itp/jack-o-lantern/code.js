@@ -87,6 +87,7 @@ const skippdyPumpkin = (x, y, r) => {
     "black",
     4,
     drawFilledCircle(x, y + r / 4, 30, darkOrange),
+      drawCircle(x, y + r / 4, 30, "black",4),
   );
 };
 skippdyPumpkin(width / 2, height / 2, 120);
