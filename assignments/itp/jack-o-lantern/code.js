@@ -44,9 +44,10 @@ const redOrange = "#ff4b33";
 const neonOrange = "#ff5c00";
 
 const skippdyPumpkin = (x, y, r) => {
-  const brown = "#5e4118"
+  const brown = "#5e4118";
   drawFilledCircle(x - r / 4, y, r, pumpkin);
   drawFilledCircle(x + r / 4, y, r, pumpkin);
-  drawFilledRect(x-r/15,y-r-r/4.5,r/6,r/3.5,brown)
+  drawFilledRect(x - r / 15, y - r - r / 4.5, r / 6, r / 3.5, brown);
+  drawFilledTriangle(x-r/8,y-r/6,x-r/5,y-r/5,x-r/8,y-r/2,darkOrange)
 };
 skippdyPumpkin(width / 2, height / 2, 120);
