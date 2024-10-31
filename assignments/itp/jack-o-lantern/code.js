@@ -57,6 +57,15 @@ const skippdyPumpkin = (x, y, r) => {
     y - r / 2 - 10,
     darkOrange,
   );
+  drawTriangle(
+    x - r / 7 - 10,
+    y - r / 7,
+    x - r / 2 - 30,
+    y - r / 4,
+    x - r / 2 - 30,
+    y - r / 2 - 10,
+    black,4,
+  );
   drawFilledTriangle(
     x + r / 7 + 10,
     y - r / 7,
