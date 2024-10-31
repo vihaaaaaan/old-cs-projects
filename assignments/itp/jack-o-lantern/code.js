@@ -44,7 +44,7 @@ const redOrange = "#ff4b33";
 const neonOrange = "#ff5c00";
 
 const skippdyPumpkin = (x,y,r) => {
-  drawFilledCircle(x-(r/8),y, r, pumpkin)
- drawFilledCircle(x+(r/8),y, r, pumpkin)
+  drawFilledCircle(x-(r/10),y, r, pumpkin)
+ drawFilledCircle(x+(r/10),y, r, pumpkin)
 }
 skippdyPumpkin(width/2,height/2,120)
