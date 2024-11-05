@@ -9,8 +9,8 @@
   "": {
     "name": "",
     "xPosition": "(Math.sin(t/200)+1)/2*100",
-    "yPosition": "height/2",
+    "yPosition": "(Math.sin(t/200)+1)/2*100",
     "r": "25",
-    "ts": 1730832408471
+    "ts": 1730832429647
   }
 }
