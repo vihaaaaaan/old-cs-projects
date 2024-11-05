@@ -36,9 +36,9 @@
   },
   "infinity": {
     "name": "infinity",
-    "xPosition": "(Math.sin(t/600)+1)/2*width-r",
+    "xPosition": "(Math.sin(t/600)+1)/2*width",
     "yPosition": "(Math.sin(t/300)+1)/2*height",
     "r": "(Math.sin(t/200)+1)/2*100",
-    "ts": 1730834218441
+    "ts": 1730834239598
   }
 }
