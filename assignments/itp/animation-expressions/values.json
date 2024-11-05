@@ -19,5 +19,12 @@
     "yPosition": "(Math.sin(t/500)+1)/2*100",
     "r": "(Math.sin(t/200)+1)/2*100",
     "ts": 1730833398145
+  },
+  "bar": {
+    "name": "bar",
+    "xPosition": "(Math.sin(t/500)+width/2)/2*100",
+    "yPosition": "(Math.sin(t/500)+height/2)/2*100",
+    "r": "(Math.sin(t/200)+1)/2*100",
+    "ts": 1730833495737
   }
 }
