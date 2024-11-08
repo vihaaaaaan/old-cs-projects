@@ -46,7 +46,7 @@
     "xPosition": "(Math.sin(t/600)+1)/2*width",
     "yPosition": "(Math.sin(t/300)+1)/2*height",
     "r": "(Math.sin(t/420)+1)/2*50+20",
-    "ts": 1730834520880
+    "ts": 1731092309798
   },
   "pulse*": {
     "name": "pulse*",
