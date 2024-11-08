@@ -27,7 +27,7 @@
 const drawFrame = (t, sinceLast) => {
   clear();
   drawFilledCircle(
-    ((Math.sin(t / 600) + 1) / 2) *  width-2*(((Math.sin(t / 420) + 1) / 2) * 50 + 20)-  ((Math.sin(t / 420) + 1) / 2) * 50 + 20,
+    ((Math.sin(t / 600) + 1) / 2) * width,
     ((Math.sin(t / 300) + 1) / 2) * height,
     ((Math.sin(t / 420) + 1) / 2) * 30,
     "blue",
