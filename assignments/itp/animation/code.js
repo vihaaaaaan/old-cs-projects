@@ -25,11 +25,12 @@
  */
 
 const drawFrame = (t, sinceLast) => {
+  const r=((Math.sin(t / 420) + 1) / 2) * 30;
   clear();
   drawFilledCircle(
-    ((Math.sin(t / 600) + 1) / 2) * width,
+    ((Math.sin(t / 600) + 1) / 2) * width-2*r+r,
     ((Math.sin(t / 300) + 1) / 2) * height,
-    ((Math.sin(t / 420) + 1) / 2) * 30,
+    r,
     "blue",
   );
 };
