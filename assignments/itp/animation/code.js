@@ -24,7 +24,7 @@
  *  clear()
  */
 
-const drawFrame = (t, sinceLast) => {
+const drawFrame = (t) => {
   const r=((Math.sin(t / 420) + 1) / 2) * 30;
   clear();
   drawFilledCircle(
