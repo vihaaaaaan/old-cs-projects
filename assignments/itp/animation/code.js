@@ -33,7 +33,7 @@ const drawFrame = (t) => {
   );
 };
 
-const pulse
+
 
 // Leave this call alone, probably. It causes the function drawFrame to be
 // called 60 times a second.
