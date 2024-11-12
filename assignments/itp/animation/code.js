@@ -29,7 +29,7 @@ const drawFrame = (t) => {
   const x = ((Math.sin(t / 600) + 1) / 2) * (width - 2 * r) + r;
   const y = ((Math.sin(t / 300) + 1) / 2) * (height - 2 * r) + r;
   clear();
-  drawFilledCircle(x, y, r, "#b35209");
+  drawCircle(x, y, r, "#b35209");
 };
 
 // Leave this call alone, probably. It causes the function drawFrame to be
