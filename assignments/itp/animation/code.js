@@ -24,7 +24,7 @@
  *  clear()
  */
 
-const infinity = (t) => {
+const drawFrame = (t) => {
   const r=((Math.sin(t / 420) + 1) / 2) * 30;
   clear();
   drawFilledCircle(
@@ -35,9 +35,6 @@ const infinity = (t) => {
   );
 };
 
-const 
-
 // Leave this call alone, probably. It causes the function drawFrame to be
 // called 60 times a second.
-animate(infinity);
-
+animate(drawFrame);
