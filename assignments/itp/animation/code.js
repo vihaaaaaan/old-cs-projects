@@ -25,11 +25,14 @@
  */
 
 const drawFrame = (t, sinceLast) => {
-  // Typically the easiest thing is to clear the whole screen between each frame.
+  const r=((Math.sin(t / 420) + 1) / 2) * 30;
   clear();
-
-  // Then draw whatever you want.
-  drawFilledCircle(t / 5 % width, height/2, 25, "blue");
+  drawFilledCircle(
+    ((Math.sin(t / 600) + 1) / 2) * width-2*r+r+r,
+    ((Math.sin(t / 300) + 1) / 2) * height,
+    r,
+    "blue",
+  );
 };
 
 // Leave this call alone, probably. It causes the function drawFrame to be
