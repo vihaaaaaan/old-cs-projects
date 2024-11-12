@@ -31,7 +31,7 @@ const drawFrame = (t) => {
     ((Math.sin(t / 600) + 1) / 2) * (width-(2*r))+r,
     ((Math.sin(t / 300) + 1) / 2) * height,
     r,
-    "#2198a3",
+    "#b35209",
   );
 };
 
