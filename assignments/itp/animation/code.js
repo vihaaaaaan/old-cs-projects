@@ -36,7 +36,7 @@ const drawFrame = (t) => {
 drawFilledRect(0, 0, width, height, "#D2B48C");
 const infinity = () => {
   for (let t = 0; t < 50000; t += 50) {
-    const r1 = ((Math.sin(t / 180) + 1) / 2) * 15;
+    const r1 = ((Math.sin(t / 180) + 1) / 2) * 5;
     const x1 =((Math.sin(t / 600) + 1) / 2) * 250 + 100;
     const y1 = ((Math.sin(t / 300) + 1) / 2)*height/1.9+100;
     const r = ((Math.sin(t/180)+1)/2)*60
