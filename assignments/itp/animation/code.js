@@ -41,7 +41,7 @@ const infinity = () => {
     const y = ((Math.sin(t / 300) + 1) / 2) * (height - 2 * r) + r;
     //const r1= ((Math.sin(t/180)+1)/2)*60
     drawCircle(x, y, r, "#2a5a8c");
-    drawCircle(x1, y1, r1,"#2a5a8c");
+   // drawCircle(x1, y1, r1,"#2a5a8c");
   }
 };
 
