@@ -32,7 +32,7 @@ const drawFrame = (t) => {
   drawCircle(x, y, r, "#b35209");
 };
 
-//animate(drawFrame);
+animate(drawFrame);
 drawFilledRect(0,0,width,height,"#D2B48C")
 const infinity = () => {
   for (let t = 0; t < 50000; t += 50) {
@@ -43,6 +43,6 @@ const infinity = () => {
   }
 };
 
-infinity();
+//infinity();
 
 
