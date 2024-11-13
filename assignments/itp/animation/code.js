@@ -33,7 +33,7 @@ const drawFrame = (t) => {
 };
 
 animate(drawFrame);
-drawFilledRect(0,0,width,height,"#deb98a")
+drawFilledRect(0,0,width,height,"#D2B48C")
 const infinity = () => {
   for (let t = 0; t < 50000; t += 50) {
     const r = ((Math.sin(t / 180) + 1) / 2) * 60;
