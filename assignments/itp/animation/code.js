@@ -32,7 +32,16 @@ const drawFrame = (t) => {
   drawCircle(x, y, r, "#b35209");
 };
 
-// Leave this call alone, probably. It causes the function drawFrame to be
-// called 60 times a second.
-animate(drawFrame);
+//animate(drawFrame);
+
+const infinity = (t) => {
+  for (t=0;t>10000;t++)
+  const r = ((Math.sin(t / 420) + 1) / 2) * 30;
+  const x = ((Math.sin(t / 600) + 1) / 2) * (width - 2 * r) + r;
+  const y = ((Math.sin(t / 300) + 1) / 2) * (height - 2 * r) + r;
+  drawCircle(x, y, r, "#b35209"); 
+
+}
+
+
 
