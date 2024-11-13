@@ -36,7 +36,7 @@ const drawFrame = (t) => {
 
 const infinity = () => {
   for (let t = 0; t < 50000; t += 50) {
-    const r = ((Math.sin(t / 101) + 1) / 2) * 60;
+    const r = ((Math.sin(t / 102) + 1) / 2) * 60;
     const x = ((Math.sin(t / 600) + 1) / 2) * (width - 2 * r) + r;
     const y = ((Math.sin(t / 300) + 1) / 2) * (height - 2 * r) + r;
     drawCircle(x, y, r, "#b35209");
