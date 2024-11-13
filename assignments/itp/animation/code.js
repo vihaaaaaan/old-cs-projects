@@ -34,7 +34,7 @@ const drawFrame = (t) => {
 
 //animate(drawFrame);
 
-const infinity = (t) => {
+const infinity = () => {
   for (let t = 0; t < 50000; t += 50) {
     const r = ((Math.sin(t / 420) + 1) / 2) * 30;
     const x = ((Math.sin(t / 600) + 1) / 2) * (width - 2 * r) + r;
