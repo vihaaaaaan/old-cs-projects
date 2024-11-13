@@ -44,3 +44,5 @@ const infinity = () => {
 };
 
 infinity();
+
+drawFilledRect(0,0,width,height,"blue")
