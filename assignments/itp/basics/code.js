@@ -92,5 +92,5 @@ const markedTardy = (minsLate,goodMood) => {
   return !goodMood&&minsLate>0||goodMood&&minsLate>5
 }
 const perfectSquare = (x) => {
-  return x**
+  return x
 }
