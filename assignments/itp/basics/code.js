@@ -85,3 +85,6 @@ const nAfterX = (x,y) => {
 const distanceFromEnd = (x,y) => {
   return Math.abs(x.length-x.indexOf(y))
 }
+const distanceBetweenAandB = (s) => {
+  return Math.abs(s.indexOf('a')-s.indexOf('b'))
+}
