@@ -68,5 +68,5 @@ const divisibleBy = (x,y) => {
   return x%y===0
 }
 const between = (x,y,z) => {
-  return x<=y<=z
+  return x<y<z
 }
