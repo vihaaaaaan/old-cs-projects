@@ -28,6 +28,6 @@ const fraction = (x,y) => {
 const nBits = (x) => {
   return 2**x
 }
-const nthCharacter = (s,x) => {
+const nthCharacter = (i,x) => {
 return s[s.indexOf(x)]
 }
