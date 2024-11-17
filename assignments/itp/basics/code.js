@@ -16,3 +16,6 @@ const sum = (x,y) => {
 const timesTen = (s) => {
   return s*10
 }
+const left = (x,y) => {
+  return x-y
+}
