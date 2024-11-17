@@ -49,3 +49,6 @@ const downUp = (s) => {
 const goodLineman = (b,s) => {
   return s&&b
 }
+const goodPublicSpeaker = (b,s) => {
+  return b&&!s
+}
