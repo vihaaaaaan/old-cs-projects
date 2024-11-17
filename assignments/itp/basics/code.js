@@ -73,3 +73,6 @@ const between = (x,y,z) => {
 const evenLength = (s) => {
   return (s.length)%2===0
 }
+const longerThan = (x,y) => {
+  return x.length>y.length
+}
