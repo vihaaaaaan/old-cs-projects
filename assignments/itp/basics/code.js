@@ -4,3 +4,6 @@ const meaningOfLife = () => {
 const theArgument = (s) => {
   return s
 }
+const firstArgument = (x,y) => {
+  return x
+}
