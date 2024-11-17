@@ -25,3 +25,6 @@ const leftOver = (x,y) => {
 const fraction = (x,y) => {
   return x/y
 }
+const nBits = (x) => {
+  return 2**x
+}
