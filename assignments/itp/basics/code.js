@@ -70,3 +70,6 @@ const divisibleBy = (x,y) => {
 const between = (x,y,z) => {
   return x<y&&y<z
 }
+const evenLength = (s) => {
+  return (s[0])%2===0
+}
