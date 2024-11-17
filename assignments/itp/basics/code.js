@@ -59,7 +59,7 @@ const equal = (x,y) => {
   return x===y
 }
 const notEqual = (x,y) => {
-  return x!=y
+  return x!==y
 }
 const isEven = (s) => {
   return s%2===0
