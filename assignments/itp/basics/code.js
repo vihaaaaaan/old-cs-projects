@@ -79,3 +79,6 @@ const longerThan = (x,y) => {
 const totalLength = (x,y) => {
   return x.length+y.length
 }
+const nAfterX = (x,y) => {
+  return x[(x.indexOf('x'))+y]
+}
