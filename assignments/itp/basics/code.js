@@ -44,5 +44,5 @@ const lastName = (s) => {
   return s.slice((s.indexOf(" "))+1)
 }
 const downUp = (s) => {
-  return s.toLowerCase+s.toUpperCase
+  return s.toLowerCase()+s.toUpperCase()
 }
