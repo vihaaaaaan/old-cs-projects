@@ -55,3 +55,6 @@ const goodPublicSpeaker = (b,s) => {
 const entertaining = (b,s) => {
   return b||s
 }
+const equal = (x,y) => {
+  return x===y
+}
