@@ -22,3 +22,6 @@ const left = (x,y) => {
 const leftOver = (x,y) => {
   return x%y
 }
+const fraction = (x,y) => {
+  return x/y
+}
