@@ -10,3 +10,6 @@ const firstArgument = (x,y) => {
 const secondArgument = (x,y) => {
   return y
 }
+const sum = (x,y) => {
+  return x+y
+}
