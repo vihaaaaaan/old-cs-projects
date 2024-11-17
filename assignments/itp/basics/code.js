@@ -19,3 +19,6 @@ const timesTen = (s) => {
 const left = (x,y) => {
   return x-y
 }
+const leftOver = (x,y) => {
+  return x%y
+}
