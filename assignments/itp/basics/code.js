@@ -52,3 +52,6 @@ const goodLineman = (b,s) => {
 const goodPublicSpeaker = (b,s) => {
   return b&&!s
 }
+const entertaining = (b,s) => {
+  return b||s
+}
