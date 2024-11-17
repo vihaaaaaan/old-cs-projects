@@ -89,5 +89,5 @@ const distanceBetweenAandB = (s) => {
   return Math.abs(s.indexOf('a')-s.indexOf('b'))
 }
 const markedTardy = (minsLate,goodMood) => {
-  return !goodMood&&minsLate>0||goodmood&&minsLate>5
+  return !goodMood&&minsLate>0||goodMood&&minsLate>5
 }
