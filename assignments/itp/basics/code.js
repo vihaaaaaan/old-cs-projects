@@ -40,6 +40,7 @@ const fullName = (x,y) => {
 const firstName = (s) => {
   return s.slice(0, s.indexOf(" "))
 }
+
 const lastName = (s) => {
   return s.slice((s.indexOf(" "))+1)
 }
