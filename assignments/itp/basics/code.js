@@ -76,3 +76,6 @@ const evenLength = (s) => {
 const longerThan = (x,y) => {
   return x.length>y.length
 }
+const totalLength = (x,y) => {
+  return x.length+y.length
+}
