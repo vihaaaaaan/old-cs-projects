@@ -46,3 +46,6 @@ const lastName = (s) => {
 const downUp = (s) => {
   return s.toLowerCase()+s.toUpperCase()
 }
+const goodLineman = (b,s) => {
+  return s&&b
+}
