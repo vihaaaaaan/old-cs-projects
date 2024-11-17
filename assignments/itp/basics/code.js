@@ -7,3 +7,6 @@ const theArgument = (s) => {
 const firstArgument = (x,y) => {
   return x
 }
+const secondArgument = (x,y) => {
+  return y
+}
