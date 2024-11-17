@@ -71,5 +71,5 @@ const between = (x,y,z) => {
   return x<y&&y<z
 }
 const evenLength = (s) => {
-  return (s[0])%2===0
+  return (s.length)%2===0
 }
