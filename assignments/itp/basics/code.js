@@ -35,5 +35,5 @@ const nthCharacterFromEnd = (s,x) => {
   return s.slice(s.length-x,s.length-x+1)
 }
 const fullName = (x,y) => {
-  return x+y
+  return 'x'+'y'
 }
