@@ -13,3 +13,6 @@ const secondArgument = (x,y) => {
 const sum = (x,y) => {
   return x+y
 }
+const timesTen = (s) => {
+  return s*10
+}
