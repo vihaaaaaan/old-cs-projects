@@ -29,5 +29,8 @@ const nBits = (x) => {
   return 2**x
 }
 const nthCharacter = (s,x) => {
-return s[x]
+  return s[x]
+}
+const nthCharacterFromEnd = (s,x) => {
+  return s.slice(s.length-x,s.length-x+1)
 }
