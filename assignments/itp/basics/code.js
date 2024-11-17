@@ -59,5 +59,5 @@ const equal = (x,y) => {
   return x===y
 }
 const notEqual = (x,y) => {
-  return !x===!y
+  return x!=y
 }
