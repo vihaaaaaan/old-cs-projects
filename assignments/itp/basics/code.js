@@ -64,3 +64,6 @@ const notEqual = (x,y) => {
 const isEven = (s) => {
   return s%2===0
 }
+const divisibleBy = (x,y) => {
+  return x%y===0
+}
