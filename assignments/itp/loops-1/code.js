@@ -12,6 +12,14 @@ const indexOfCharacter = (x1, x2) => {
       return i;
     }
   }
-    return -1;
-  
+  return -1;
 };
+
+const isPrime = (s) => {
+  if (s<= 1) return false;
+  for (let i=2; i<= Math.sqrt(n); i++) {
+    if (n%i===0) {
+      return false
+    }
+  }
+}
