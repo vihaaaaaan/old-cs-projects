@@ -9,7 +9,7 @@ const doubleString = (s) => {
 const indexOfCharacter = (x1, x2) => {
   for (let i = 0; i < x1.length; i++) {
     if ((x1[i]) === x2) {
-      return i;
+      return i
     }
     return -1;
   }
