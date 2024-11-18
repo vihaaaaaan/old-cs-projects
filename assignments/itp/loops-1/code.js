@@ -11,6 +11,6 @@ const indexOfCharacter = (x1, x2) => {
     if ((x1[i]) === x2) {
       return i
     }
-    return -1;
+    return -1
   }
 };
