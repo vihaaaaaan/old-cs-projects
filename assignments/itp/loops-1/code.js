@@ -22,4 +22,5 @@ const isPrime = (s) => {
       return false
     }
   }
+  return true
 }
