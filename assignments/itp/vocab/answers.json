@@ -17,5 +17,6 @@
   "parameter",
   "number",
   "boolean",
-  "operator"
+  "operator",
+  "string"
 ]
