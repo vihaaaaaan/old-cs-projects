@@ -6,5 +6,6 @@
   "property",
   "argument",
   "returns",
-  "statement"
+  "statement",
+  "call"
 ]
