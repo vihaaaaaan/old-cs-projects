@@ -12,5 +12,6 @@
   "arguments",
   "number",
   "assignment",
-  "value"
+  "value",
+  "literal value"
 ]
