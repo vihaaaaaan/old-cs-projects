@@ -16,5 +16,6 @@
   "literal value",
   "parameter",
   "number",
-  "boolean"
+  "boolean",
+  "operator"
 ]
