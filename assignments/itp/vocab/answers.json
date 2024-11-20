@@ -9,5 +9,6 @@
   "statement",
   "call",
   "expression",
-  "arguments"
+  "arguments",
+  "number"
 ]
