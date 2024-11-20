@@ -3,5 +3,6 @@
   "pass",
   "type",
   "method",
-  "property"
+  "property",
+  "argument"
 ]
