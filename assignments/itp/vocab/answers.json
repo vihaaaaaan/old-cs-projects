@@ -19,5 +19,6 @@
   "boolean",
   "operator",
   "string",
-  "side effect"
+  "side effect",
+  "string"
 ]
