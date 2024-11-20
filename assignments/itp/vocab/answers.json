@@ -13,5 +13,6 @@
   "number",
   "assignment",
   "value",
-  "literal value"
+  "literal value",
+  "parameter"
 ]
