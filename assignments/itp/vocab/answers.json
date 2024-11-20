@@ -10,5 +10,6 @@
   "call",
   "expression",
   "arguments",
-  "number"
+  "number",
+  "statement"
 ]
