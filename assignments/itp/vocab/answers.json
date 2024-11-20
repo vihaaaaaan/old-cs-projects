@@ -8,5 +8,6 @@
   "returns",
   "statement",
   "call",
-  "expression"
+  "expression",
+  "arguments"
 ]
