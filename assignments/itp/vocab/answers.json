@@ -11,5 +11,6 @@
   "expression",
   "arguments",
   "number",
-  "assignment"
+  "assignment",
+  "value"
 ]
