@@ -20,5 +20,6 @@
   "variable",
   "type",
   "methods",
-  "arguments"
+  "arguments",
+  "boolean"
 ]
