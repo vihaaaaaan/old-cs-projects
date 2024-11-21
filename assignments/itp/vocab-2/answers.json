@@ -10,5 +10,6 @@
   "statement",
   "literal values",
   "method",
-  "side effect"
+  "side effect",
+  "pass"
 ]
