@@ -17,5 +17,6 @@
   "string",
   "call",
   "number",
-  "variable"
+  "variable",
+  "type"
 ]
