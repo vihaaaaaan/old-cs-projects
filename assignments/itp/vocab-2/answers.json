@@ -14,5 +14,6 @@
   "pass",
   "parameter",
   "index",
-  "string"
+  "string",
+  "call"
 ]
