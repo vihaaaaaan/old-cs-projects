@@ -16,5 +16,6 @@
   "index",
   "string",
   "call",
-  "number"
+  "number",
+  "variable"
 ]
