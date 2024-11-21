@@ -2,5 +2,6 @@
   "operator",
   "name",
   "expression",
-  "arguments"
+  "arguments",
+  "literal value"
 ]
