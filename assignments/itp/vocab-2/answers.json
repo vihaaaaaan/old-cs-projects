@@ -12,5 +12,6 @@
   "method",
   "side effect",
   "pass",
-  "parameter"
+  "parameter",
+  "index"
 ]
