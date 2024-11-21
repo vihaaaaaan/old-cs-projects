@@ -19,5 +19,6 @@
   "number",
   "variable",
   "type",
-  "methods"
+  "methods",
+  "arguments"
 ]
