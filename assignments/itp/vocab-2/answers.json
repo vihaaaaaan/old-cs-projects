@@ -18,5 +18,6 @@
   "call",
   "number",
   "variable",
-  "type"
+  "type",
+  "methods"
 ]
