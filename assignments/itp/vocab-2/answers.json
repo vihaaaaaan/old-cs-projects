@@ -15,5 +15,6 @@
   "parameter",
   "index",
   "string",
-  "call"
+  "call",
+  "number"
 ]
