@@ -22,5 +22,6 @@
   "methods",
   "arguments",
   "boolean",
-  "expression"
+  "expression",
+  "parameter"
 ]
