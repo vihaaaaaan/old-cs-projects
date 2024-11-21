@@ -11,5 +11,6 @@
   "literal values",
   "method",
   "side effect",
-  "pass"
+  "pass",
+  "parameter"
 ]
