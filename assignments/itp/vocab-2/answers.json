@@ -7,5 +7,6 @@
   "string",
   "assigns",
   "number",
-  "statement"
+  "statement",
+  "literal values"
 ]
