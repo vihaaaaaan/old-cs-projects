@@ -9,5 +9,6 @@
   "number",
   "statement",
   "literal values",
-  "method"
+  "method",
+  "side effect"
 ]
