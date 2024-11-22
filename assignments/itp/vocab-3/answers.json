@@ -10,5 +10,6 @@
   "string",
   "arguments",
   "operators",
-  "number"
+  "number",
+  "value"
 ]
