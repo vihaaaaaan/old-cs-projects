@@ -40,5 +40,6 @@
   "call",
   "method",
   "string",
-  "method"
+  "method",
+  "operators"
 ]
