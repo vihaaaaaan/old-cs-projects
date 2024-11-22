@@ -39,5 +39,6 @@
   "return value",
   "call",
   "method",
-  "string"
+  "string",
+  "operator"
 ]
