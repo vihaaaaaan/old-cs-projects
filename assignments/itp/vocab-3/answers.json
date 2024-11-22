@@ -9,5 +9,6 @@
   "bollean",
   "string",
   "arguments",
-  "operators"
+  "operators",
+  "number"
 ]
