@@ -12,5 +12,6 @@
   "operators",
   "number",
   "value",
-  "type"
+  "type",
+  "literal value"
 ]
