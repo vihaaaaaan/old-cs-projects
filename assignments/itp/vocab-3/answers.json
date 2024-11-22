@@ -11,5 +11,6 @@
   "arguments",
   "operators",
   "number",
-  "value"
+  "value",
+  "type"
 ]
