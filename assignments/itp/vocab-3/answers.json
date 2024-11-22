@@ -20,5 +20,6 @@
   "function",
   "pass",
   "call",
-  "variable"
+  "variable",
+  "value"
 ]
