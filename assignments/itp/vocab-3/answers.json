@@ -13,5 +13,6 @@
   "number",
   "value",
   "type",
-  "literal value"
+  "literal value",
+  "index"
 ]
