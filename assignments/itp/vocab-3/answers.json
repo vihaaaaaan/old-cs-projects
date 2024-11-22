@@ -30,5 +30,7 @@
   "expressions",
   "statement",
   "bolean",
-  "statemetns"
+  "statemetns",
+  null,
+  "value"
 ]
