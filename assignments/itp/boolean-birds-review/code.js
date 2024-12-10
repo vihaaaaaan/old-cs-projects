@@ -41,3 +41,7 @@ const eatsWorms = (red,spotted) => {
 const eatsNuts = (red,spotted) => {
   return !(!red&&spotted)
 }
+
+const eatsFish = (red,spotted) => {
+  return !(!spotted&&red)
+}
