@@ -13,3 +13,7 @@ const multiply = (a,b) => {
 const divide = (a,b) => {
   return a/b
 }
+
+const remainder = (a,b) => {
+  return a%b
+}
