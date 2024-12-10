@@ -2,6 +2,6 @@ const add = (a, b) => {
   return a + b;
 };
 
-const subtact = (a,b) => {
+const subtract = (a,b) => {
   return a-b
 }
