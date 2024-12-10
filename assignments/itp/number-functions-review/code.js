@@ -27,5 +27,5 @@ const averageOfThree = (a,b,c) => {
 }
 
 const distance = (a,b) => {
-  return a-b
+  return Math.abs(a-b)
 }
