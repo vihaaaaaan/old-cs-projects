@@ -25,3 +25,7 @@ const isFlobbyBird = (red,spotted) => {
 const isBloggyBird = (red,spotted) => {
   return !spotted&&red
 }
+
+const isFlibbleBird = (red,spotted) => {
+  return !red&&spotted
+}
