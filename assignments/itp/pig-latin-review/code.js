@@ -35,3 +35,10 @@
 const pigLatin=(s)=>{
   return s.slice(s.search(/[aeiou]/),s.length)+s.slice(0,s.search(/[aeiou]/))+"ay"
 }
+const advancedPigLatin=(s)=>{
+  if(s.search(/[aeiou]/)===0){
+    return s+"way"
+  }else{
+    return s.slice(s.search(/[aeiou]/),s.length)+s.slice(0,s.search(/[aeiou]/))+"ay"
+  }
+}
