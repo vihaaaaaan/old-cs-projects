@@ -19,3 +19,6 @@ const lastThree=(s)=>{
 const allButFirstAndLast=(s)=>{
   return s.slice(1,s.length-1)
 }
+const simplePigLatin=(s,n)=>{
+  return 
+}
