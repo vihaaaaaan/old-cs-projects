@@ -40,3 +40,30 @@ const swapFrontAndBack = (s) => {
 const simplePigLatin=(s,n)=>{
   return s.slice(n,s.length)+s.slice(0,n)+"ay"
 }
+const isAllUpperCase = (s) => {
+  return s.toUpperCase() === s
+}
+const capitalize = (s) => {
+  return s[0].toUpperCase()+s.slice(1).toLowerCase()
+}
+const capitalizeFirstThree = (s) => {
+  return s.slice(0,3).toUpperCase()+s.slice(3).toLowerCase()	
+}
+const concatenate =(s1,s2) => {
+  return s1+s2
+}
+const firstName = (s) => {
+  return s.slice(0, s.indexOf(" "))
+}
+const lastName = (s) => {
+  return s.slice((s.indexOf(" "))+1)
+}
+const sameIgnoringCase = (s,i) => {
+  return s.toUpperCase()===i.toUpperCase()
+}
+const upDown = (s) => {
+  return s.toUpperCase()+s
+}
+const upDownLastCharacter = (s) =>{
+  return (s.slice(-1)).toUpperCase()+s.slice(-1)
+}
