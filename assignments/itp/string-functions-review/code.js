@@ -11,5 +11,5 @@ const allButFirst=(s)=>{
   return s.slice(1,s.length)
 }
 const firstThree=(s)=>{
-  return s.slice(0,2)
+  return s.slice(0,3)
 }
