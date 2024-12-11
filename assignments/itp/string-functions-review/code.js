@@ -20,5 +20,5 @@ const allButFirstAndLast=(s)=>{
   return s.slice(1,s.length-1)
 }
 const simplePigLatin=(s,n)=>{
-  return 
+  return s.slice(n,s.length)+s.slice(0,n)+"ay"
 }
