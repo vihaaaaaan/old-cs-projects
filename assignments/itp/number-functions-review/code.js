@@ -33,3 +33,7 @@ const distance = (a,b) => {
 const manhattanDistance = (x1,y1,x2,y2) => {
   return Math.abs(x1-x2) + Math.abs(y1-y2)
 }
+
+const euclideanDistance = (x1,y1,x2,y2) => {
+  return Math.sqrt((x1-x2)**2+(y1-y2)**2)
+}
