@@ -2,5 +2,5 @@ const firstCharacter=(s)=>{
   return s[0]
 }
 const lastCharacter=(s)=>{
-  return s[s.lenght-1]
+  return s.slice(s.length-1,s.length)
 }
