@@ -31,3 +31,7 @@
 //
 // Feel free to play around in the REPL to make sure you understand how this
 // operator works.
+
+const pigLatin=(s)=>{
+  return s.slice(s.search(/[aeiou]/),s.length)+s.slice(0,s.search(/[aeiou]/))+"ay"
+}
