@@ -13,3 +13,6 @@ const allButFirst=(s)=>{
 const firstThree=(s)=>{
   return s.slice(0,3)
 }
+const lastThree=(s)=>{
+  return s.slice(s.length-3,s.length)
+}
