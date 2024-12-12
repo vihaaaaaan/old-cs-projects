@@ -22,5 +22,11 @@ const formatName = (f,m,l) => {
   return l+', '+f+' '+m[0]+'.'
 }
 const createInitials = (s) => {
-return s[0] + s[(s.indexOf(' '))+1]
+  let result = ''
+result +=s[0]
+for (let i=0; i<s.length;i++){
+if (i === s.indexOf(" ")){
+result += s[i+1]
+}
+}
 }
