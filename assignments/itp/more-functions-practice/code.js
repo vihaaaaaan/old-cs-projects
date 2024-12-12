@@ -21,3 +21,6 @@ return result
 const formatName = (f,m,l) => {
   return l+', '+f+' '+m[0]+'.'
 }
+const createInitials = (s) => {
+return s[0] + s[(s.indexOf' ')+1]
+}
