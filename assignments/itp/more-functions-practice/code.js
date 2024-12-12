@@ -4,7 +4,9 @@ return  (x*x)+(y*y)
 const cubicVolume = (x,y,z) => {
   return x*y*z
 }
-
+const isValidPassword = (l,n,s) => {
+  return (l>7&&n&&s)||(l>11&&(s||n))
+}
 const alternateCase = (s) => {
 let result = ''
 for (let i=0; i<s.length; i++){
