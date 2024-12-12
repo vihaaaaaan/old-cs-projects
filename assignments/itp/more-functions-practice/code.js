@@ -29,4 +29,5 @@ if (i === s.indexOf(" ")){
 result += s[i+1]
 }
 }
+return result
 }
