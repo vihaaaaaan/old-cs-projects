@@ -19,5 +19,5 @@ for (let i=0; i<s.length; i++){
 return result
 }
 const formatName = (f,m,l) => {
-  return l+', '+f+m[0]
+  return l+', '+f+' '+m[0]
 }
