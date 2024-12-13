@@ -37,8 +37,7 @@ const betweenBrackets = (s) => {
 const matchingAB = (s) => {
   let a = 0;
   let b = 0;
-  for (let i = 0; i > s.length; i++) {
-    console.log('sadfs')
+  for (let i = 0; i < s.length; i++) {
     if (s[i] === "a") {
       a++;
     } else if (s[i] === "b") {
@@ -50,3 +49,6 @@ const matchingAB = (s) => {
 const extraForQuarters = (p) => {
   return p % 25;
 };
+const matchingBrackets = (s) => {
+  
+}
