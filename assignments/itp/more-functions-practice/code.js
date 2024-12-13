@@ -25,7 +25,7 @@ const createInitials = (s) => {
   let result = ''
 result +=s[0]
 for (let i=0; i<s.length;i++){
-if (i === s.indexOf(" ")){
+if (s[i]===" "){
 result += s[i+1]
 }
 }
