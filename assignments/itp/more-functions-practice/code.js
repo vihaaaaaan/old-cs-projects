@@ -44,7 +44,7 @@ const matchingAB = (s) => {
       b+=b+1;
     }
   }
-  return b===a
+  return a+b
 };
 const extraForQuarters = (p) => {
   return p % 25;
