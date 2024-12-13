@@ -73,7 +73,7 @@ const maskCreditCard = (s) => {
 const snakeToKebab = (s) => {
 let result = ""
 for (let i=0; i<s.length;i++) {
-  if (s[i]===_){
+  if (s[i]==="_"){
     result +="-"
   }else{
     result +=s[i]
