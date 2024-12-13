@@ -37,4 +37,4 @@ const betweenBrackets = (s) => {
 
 const extraForQuarters = (p) => {
   return p%25
-}
+};
