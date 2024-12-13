@@ -34,7 +34,18 @@ const createInitials = (s) => {
 const betweenBrackets = (s) => {
   return s.slice(s.indexOf("[") + 1, s.indexOf("]"));
 };
-
+const matchingAB = (s) => {
+  const a = 0;
+  const b = 0;
+  for (let i = 0; i < s.lenght; i++) {
+    if (s[i] === "a") {
+      a++;
+    } else if (s[i] === "b") {
+      b++;
+    }
+  }
+  return b===a
+};
 const extraForQuarters = (p) => {
-  return p%25
+  return p % 25;
 };
