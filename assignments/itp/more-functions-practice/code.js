@@ -39,9 +39,9 @@ const matchingAB = (s) => {
   const b = 0;
   for (let i = 0; i < s.lenght; i++) {
     if (s[i] === "a") {
-      a++;
+      a+=a+1;
     } else if (s[i] === "b") {
-      b++;
+      b+=b+1;
     }
   }
   return b===a
