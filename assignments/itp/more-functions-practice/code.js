@@ -64,3 +64,9 @@ const matchingBrackets = (s) => {
   }
   return a === b;
 };
+const redactEmail = (s) => {
+  return 
+}
+const maskCreditCard = (s) => {
+  return ("x".repeat(10))+s.slice(s.length-4,s.length)
+}
