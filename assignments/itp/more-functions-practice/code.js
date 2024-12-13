@@ -35,8 +35,8 @@ const betweenBrackets = (s) => {
   return s.slice(s.indexOf("[") + 1, s.indexOf("]"));
 };
 const matchingAB = (s) => {
-  const a = 0;
-  const b = 0;
+  let a = 0;
+  let b = 0;
   for (let i = 0; i < s.lenght; i++) {
     if (s[i] === "a") {
       a+=a+1;
@@ -44,7 +44,7 @@ const matchingAB = (s) => {
       b+=b+1;
     }
   }
-  return a+b
+  return a===b
 };
 const extraForQuarters = (p) => {
   return p % 25;
