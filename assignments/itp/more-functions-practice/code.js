@@ -1,33 +1,33 @@
-const sumOfSquares = (x,y) => {
-return  (x*x)+(y*y)
-}
-const cubicVolume = (x,y,z) => {
-  return x*y*z
-}
-const isValidPassword = (l,n,s) => {
-  return (l>7&&n&&s)||(l>11&&(s||n))
-}
+const sumOfSquares = (x, y) => {
+  return x * x + y * y;
+};
+const cubicVolume = (x, y, z) => {
+  return x * y * z;
+};
+const isValidPassword = (l, n, s) => {
+  return (l > 7 && n && s) || (l > 11 && (s || n));
+};
 const alternateCase = (s) => {
-let result = ''
-for (let i=0; i<s.length; i++){
-  if(i%2===0) {
-  result +=  s[i].toUpperCase()
-  }else{
-  result +=  s[i].toLowerCase()
+  let result = "";
+  for (let i = 0; i < s.length; i++) {
+    if (i % 2 === 0) {
+      result += s[i].toUpperCase();
+    } else {
+      result += s[i].toLowerCase();
+    }
   }
-}
-return result
-}
-const formatName = (f,m,l) => {
-  return l+', '+f+' '+m[0]+'.'
-}
+  return result;
+};
+const formatName = (f, m, l) => {
+  return l + ", " + f + " " + m[0] + ".";
+};
 const createInitials = (s) => {
-  let result = ''
-result +=s[0]
-for (let i=0; i<s.length;i++){
-if (s[i]===" "){
-result += s[i+1]
-}
-}
-return result
-}
+  let result = "";
+  result += s[0];
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === " ") {
+      result += s[i + 1];
+    }
+  }
+  return result;
+};
