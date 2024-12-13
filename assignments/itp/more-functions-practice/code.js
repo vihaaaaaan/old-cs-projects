@@ -35,9 +35,10 @@ const betweenBrackets = (s) => {
   return s.slice(s.indexOf("[") + 1, s.indexOf("]"));
 };
 const matchingAB = (s) => {
-  let a = 0;
-  let b = 0;
+
   for (let i = 0; i < s.lenght; i++) {
+      let a = 0;
+  let b = 0;
     if (s[i] === "a") {
       a+=a+1;
     } else if (s[i] === "b") {
