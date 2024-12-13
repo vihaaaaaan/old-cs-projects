@@ -37,7 +37,7 @@ const betweenBrackets = (s) => {
 const matchingAB = (s) => {
   let a = 0;
   let b = 0;
-  for (let i = 0; i < s.length; i++) {
+  for (let i = 0; i < s.lenth; i++) {
     console.log('sadfs')
     if (s[i] === "a") {
       a++;
