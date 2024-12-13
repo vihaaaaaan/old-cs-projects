@@ -38,10 +38,11 @@ const matchingAB = (s) => {
   let a = 0;
   let b = 0;
   for (let i = 0; i < s.length; i++) {
+    console.log('sadfs')
     if (s[i] === "a") {
-      a += a + 1;
+      a++;
     } else if (s[i] === "b") {
-      b += b + 1;
+      b++;
     }
   }
   return a===b;
