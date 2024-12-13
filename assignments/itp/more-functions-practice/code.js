@@ -32,5 +32,5 @@ const createInitials = (s) => {
   return result;
 };
 const betweenBrackets = (s) => {
-  return s.slice(s.indexOf(("[") + 1),s.indexOf("]"));
+  return s.slice(s.indexOf("[") + 1, s.indexOf("]"));
 };
