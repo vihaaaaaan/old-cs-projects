@@ -65,8 +65,8 @@ const matchingBrackets = (s) => {
   return a === b;
 };
 const redactEmail = (s) => {
-  return 
-}
+  return "#".repeat(s.indexOf("@"))
+};
 const maskCreditCard = (s) => {
-  return ("#".repeat(s.length-4))+s.slice(s.length-4,s.length)
-}
+  return "#".repeat(s.length - 4) + s.slice(s.length - 4, s.length);
+};
