@@ -100,7 +100,7 @@ const repeatString = (s,n) => {
   return result
 }
 const countMatches = (s,n) => {
-  let result = ""
+  let result = 0
   for (let i=0;i<s.length;i++) {
     if (n===s.slice(i,n.length)) {
       result++
