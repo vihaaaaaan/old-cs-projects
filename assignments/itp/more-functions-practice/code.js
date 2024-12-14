@@ -116,7 +116,7 @@ const isPalindrome = (s) => {
   }
   return true;
 };
-const sunDigits = (x) => {
+const sumDigits = (x) => {
   let sum = 0;
   while (x !== 0) {
     sum += x%10
