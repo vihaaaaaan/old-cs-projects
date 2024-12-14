@@ -92,3 +92,9 @@ const camelToSnake = (s) => {
   }
   return result;
 };
+const repeatString = (s,n) => {
+  let result = ""
+  for (let i=0; i<n;i++){
+    result += s
+  }
+}
