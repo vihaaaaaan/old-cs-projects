@@ -65,20 +65,31 @@ const matchingBrackets = (s) => {
   return a === b;
 };
 const redactEmail = (s) => {
-  return "*".repeat(s.indexOf("@"))+s.slice(s.indexOf("@"),s.length);
+  return "*".repeat(s.indexOf("@")) + s.slice(s.indexOf("@"), s.length);
 };
 const maskCreditCard = (s) => {
   return "#".repeat(s.length - 4) + s.slice(s.length - 4, s.length);
 };
 const snakeToKebab = (s) => {
-let result = ""
-for (let i=0; i<s.length;i++) {
-  if (s[i]==="_"){
-    result +="-"
-  }else{
-    result +=s[i]
-
+  let result = "";
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === "_") {
+      result += "-";
+    } else {
+      result += s[i];
+    }
   }
-}
-return result
-}
+  return result;
+};
+const camelToSnake = (s) => {
+  let result = "";
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === s[i].toUpperCase) {
+      result += "_"
+      result += s[i].toLowerCase;
+    } else {
+      result += s[i];
+    }
+  }
+  return result;
+};
