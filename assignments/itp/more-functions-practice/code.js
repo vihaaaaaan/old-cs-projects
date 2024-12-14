@@ -105,7 +105,7 @@ const countMatches = (s,n) => {
     if (n===s.slice(i,n.length)) {
       result++
     }
-    }
+    
   }
   return result
 }
