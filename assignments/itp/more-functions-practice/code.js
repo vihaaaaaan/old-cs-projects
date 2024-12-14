@@ -110,7 +110,7 @@ const countMatches = (s, n) => {
 };
 const isPalindrome = (s) => {
   for(let i=0;i<s.length;i++){
-    if (s[i]!==s.length-1-i){
+    if (s[i]!==s[s.length-1-i]){
 return false
     }
   }
