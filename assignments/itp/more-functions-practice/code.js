@@ -84,8 +84,8 @@ const snakeToKebab = (s) => {
 const camelToSnake = (s) => {
   let result = "";
   for (let i = 0; i < s.length; i++) {
-    if (s[i] === s[i].toUpperCase) {
-      result += "_" + s[i].toLowerCase;
+    if (s[i] === s[i].toUpperCase()) {
+      result += "_" + s[i].toLowerCase();
     } else {
       result += s[i];
     }
