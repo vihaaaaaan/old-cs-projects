@@ -102,9 +102,17 @@ const repeatString = (s, n) => {
 const countMatches = (s, n) => {
   let result = 0;
   for (let i = 0; i < s.length; i++) {
-    if (n === s.slice(i, n.length+i)) {
+    if (n === s.slice(i, n.length + i)) {
       result++;
     }
   }
   return result;
+};
+const isPalindrome = (s) => {
+  for(let i=0;i<s.length;i++){
+    if (s[i]!==s.length-1-i){
+return false
+    }
+  }
+  return true
 };
