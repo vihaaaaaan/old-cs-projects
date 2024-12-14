@@ -109,10 +109,18 @@ const countMatches = (s, n) => {
   return result;
 };
 const isPalindrome = (s) => {
-  for(let i=0;i<s.length;i++){
-    if (s[i]!==s[s.length-1-i]){
-return false
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] !== s[s.length - 1 - i]) {
+      return false;
     }
   }
-  return true
+  return true;
+};
+const sunDigits = (x) => {
+  let sum = 0;
+  while (x !== 0) {
+    sum += x%10
+    x = Math.floor(x/10)
+  }
+  return sum
 };
