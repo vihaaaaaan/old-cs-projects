@@ -92,20 +92,19 @@ const camelToSnake = (s) => {
   }
   return result;
 };
-const repeatString = (s,n) => {
-  let result = ""
-  for (let i=0; i<n;i++){
-    result += s
+const repeatString = (s, n) => {
+  let result = "";
+  for (let i = 0; i < n; i++) {
+    result += s;
   }
-  return result
-}
-const countMatches = (s,n) => {
-  let result = 0
-  for (let i=0;i<s.length;i++) {
-    if (n===s.slice(i,n.length)) {
-      result++
+  return result;
+};
+const countMatches = (s, n) => {
+  let result = 0;
+  for (let i = 0; i < s.length; i++) {
+    if (n === s.slice(i, n.length+i)) {
+      result++;
     }
-    
   }
-  return result
-}
+  return result;
+};
