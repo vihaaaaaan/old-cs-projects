@@ -9,6 +9,7 @@ const indexOfCharacter = (s,n) => {
   for (let i=0; i<s.length;i++){
     if (s[i] === n){
       return i
+    } 
     }
+    return -1
   }
-}
