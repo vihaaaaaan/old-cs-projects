@@ -127,3 +127,6 @@ const sumDigits = (x) => {
 const isDigit = (x) => {
   return x>=0&&x<=9
 }
+const isValidNumber = (s)=> {
+  
+}
