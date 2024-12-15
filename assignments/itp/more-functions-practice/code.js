@@ -128,5 +128,9 @@ const isDigit = (x) => {
   return x>=0&&x<=9
 }
 const isValidNumber = (s)=> {
-  
+  for (let i=0;i<s.length;i++){
+  if (s[i]===s.search(/[qwertyuiopasdfghjklzxcvbnm]/)){
+    return false
+  }
+  }
 }
