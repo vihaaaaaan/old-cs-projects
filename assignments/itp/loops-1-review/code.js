@@ -15,7 +15,7 @@ const indexOfCharacter = (s,n) => {
   }
 const isPrime = (x) => {
   for(let i=2; i<Math.sqrt(x);i++) {
-    if ((x%10)===0){
+    if ((x%10)>=0){
       return true
     }
   }
