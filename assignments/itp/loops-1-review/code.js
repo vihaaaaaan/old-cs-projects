@@ -13,3 +13,11 @@ const indexOfCharacter = (s,n) => {
     }
     return -1
   }
+const isPrime = (x) => {
+  for(let i=2; i<Math.sqrt(x);i++) {
+    if ((x%10)===0){
+      return true
+    }
+  }
+  return false
+}
