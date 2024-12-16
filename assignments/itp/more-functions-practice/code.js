@@ -125,7 +125,10 @@ const sumDigits = (x) => {
   return sum;
 };
 const isDigit = (x) => {
-  return x >= 0 && x <= 9;
+    if (x===" "){
+    return false
+  }
+  return x >= 0 && x <= 9
 };
 
 const isValidNumber = (s) => {
