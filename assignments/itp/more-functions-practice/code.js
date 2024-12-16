@@ -119,19 +119,27 @@ const isPalindrome = (s) => {
 const sumDigits = (x) => {
   let sum = 0;
   while (x !== 0) {
-    sum += x%10
-    x = Math.floor(x/10)
+    sum += x % 10;
+    x = Math.floor(x / 10);
   }
-  return sum
+  return sum;
 };
 const isDigit = (x) => {
-  return x>=0&&x<=9
-}
-const isValidNumber = (s)=> {
-  for (let i=0;i<s.length;i++){
-  if (s[i]===s.search(/[qwertyuiopasdfghjklzxcvbnm]/)){
-    return false
+  return x >= 0 && x <= 9;
+};
+
+const isValidNumber = (s) => {
+  let dot = 0;
+  for (let i = 0; i < s.length; i++) {
+    if (!isDigit(s[i])) {
+      if (s[i] === "-" && i != 0) {
+        return false;
+      } else if (s[i] === "." && dot >= 1) {
+        return false;
+      }
+    }
+    if (s[i] === ".") {
+      dot++;
+    }
   }
-  }
-  return true
-}
+};
