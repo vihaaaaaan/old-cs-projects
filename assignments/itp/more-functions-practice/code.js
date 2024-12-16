@@ -139,6 +139,8 @@ const isValidNumber = (s) => {
         return false;
       } else if (s[i] === "." && dot >= 1) {
         return false;
+      }else if(s[i]!="."&&s[i]!="-"){
+        return false
       }
     }
     if (s[i] === ".") {
