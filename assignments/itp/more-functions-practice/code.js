@@ -145,4 +145,5 @@ const isValidNumber = (s) => {
       dot++;
     }
   }
+  return true
 };
