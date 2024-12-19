@@ -13,6 +13,8 @@ const milesPerHour = (x,y) => {
 const bacteria = (x,y) => {
   if (y<13){
     return x
+  }else if (y===13){
+    return x*2
   }else{
   return (x*(Math.floor(y/13)**2))
   }
