@@ -7,3 +7,6 @@ const emoComedian = (x,y) => {
 const jock = (x,y) => {
   return !x&&y
 }
+const oneOrTheOther = (x,y) => {
+  return x&&!y||!x&&y
+}
