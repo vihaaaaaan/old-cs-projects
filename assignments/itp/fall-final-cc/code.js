@@ -69,8 +69,8 @@ const indexOf = (x, y) => {
 };
 const longer = (x,y) => {
   if(x.length>=y.length) {
-    return x.length
+    return x
   }else{
-    return y.length
+    return y
   }
 }
