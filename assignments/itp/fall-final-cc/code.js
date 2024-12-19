@@ -63,6 +63,8 @@ const indexOf = (x,y) => {
   for (let i=0;i<x.length;i++){
   if( x[i]===y[0]&&x[i+1]===y[1]){
     return i
+  }else{
+    return -1
   }
   }
 }
