@@ -59,11 +59,18 @@ const reverseDigits = (x) => {
   for (let i = 0; i < x.length; i++) {}
   //for this one I am not sure how to make a new number that doesnt just sum all the digits together but instead puts them in the order I want. My first thought was making a new string out of the old number but first of all the argument is not a string and I need to return a number not a string.
 };
-const indexOf = (x,y) => {
-  for (let i=0;i<x.length;i++){
-  if( x[i]===y[0]&&x[i+1]===y[1]){
-    return i
-
+const indexOf = (x, y) => {
+  for (let i = 0; i < x.length; i++) {
+    if (x[i] === y[0] && x[i + 1] === y[1]) {
+      return i;
+    }
   }
+  //I feel like I am pretty close on this one but I just can't figure out how to get it to return -1 when y is not present in x otherwise it is working.
+};
+const longer = (x,y) => {
+  if(x.length>=y.length) {
+    return x.length
+  }else{
+    return y.length
   }
 }
