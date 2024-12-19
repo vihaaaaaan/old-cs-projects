@@ -19,3 +19,6 @@ const bacteria = (x,y) => {
   return (x*(Math.floor(y/13)**2))
   }
 }
+const isEven = (x) => {
+  return x%2===0
+}
