@@ -13,3 +13,6 @@ const whisper = (s) => {
 const isAtLeastNCharactersLong = (s,n) => {
   return s.length>=n
 }
+const isPlural = (s) => {
+  return s[s.length]==="s"
+}
