@@ -20,5 +20,5 @@ const bothOrNeither = (x,y) => {
   return x&&y||!x&&!y
 }
 const amusingOrAtLeastClumsy = (x,y) => {
-  return x&&!y
+  return x&&!y||x&&y
 }
