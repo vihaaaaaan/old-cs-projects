@@ -8,11 +8,11 @@ const isLetter = (c) => {
 const letterGrade = (x) => {
 if(x>=0.9){
   return "A"
-}else if(0.9>x>=0.8){
+}if(0.9>x>=0.8){
   return "B"
-}else if(0.8>x>=0.7){
+}if(0.8>x>=0.7){
   return "C"
-}else if(0.7>x>=0.6){
+}if(0.7>x>=0.6){
   return "D"
 }else{
   return "F"
