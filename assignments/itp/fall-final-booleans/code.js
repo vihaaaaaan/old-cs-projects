@@ -16,3 +16,6 @@ const goodAtSomething = (x,y) => {
 const notGoodAtEither = (x,y) => {
   return !x&&!y
 }
+const bothOrNeither = (x,y) => {
+  return x&&y||!x&&!y
+}
