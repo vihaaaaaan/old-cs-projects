@@ -1,5 +1,5 @@
-const isVowel = (s) => {
-  return s.length === 1 && "aeiou".indexOf(s) !== -1;
+const isVowel = (c) => {
+  return c.length === 1 && "aeiou".indexOf(c) !== -1;
 }
 
 const isLetter = (s) => {
@@ -21,7 +21,7 @@ if(x>=0.9){
 const countVowelNeighbors = (s) => {
 let count = 0
 for (let i=0;i<s.length;i++){
-  if(s[i]===isVowel(s)&&s[i-1]===isVowel(s)){
+  if(s[i]===isVowel(s[i])&&s[i-1]===isVowel(s[i])){
 count++
   }
 }
