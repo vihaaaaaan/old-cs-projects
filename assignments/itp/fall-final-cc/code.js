@@ -74,3 +74,10 @@ const longer = (x,y) => {
     return y
   }
 }
+const whichCameFirst = (s) => {
+for (let i=0;i<s.length;i++){
+  if (s[i]==="c"&&s[i+1]==="h"){
+    return "chicken"
+  }
+}
+}
