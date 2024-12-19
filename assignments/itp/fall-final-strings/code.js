@@ -10,3 +10,6 @@ const shout = (s) => {
 const whisper = (s) => {
   return s.toLowerCase()
 }
+const isAtLeastNCharactersLong = (s,n) => {
+  return s.length>=n
+}
