@@ -27,4 +27,5 @@ count++
   }
 }
 }
+return count
 }
