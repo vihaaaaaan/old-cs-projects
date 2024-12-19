@@ -54,3 +54,8 @@ const sumDigits = (x) => {
   }
   return sum;
 };
+const reverseDigits = (x) => {
+  let result = "";
+  for (let i = 0; i < x.length; i++) {}
+  //for this one I am not sure how to make a new number that doesnt just sum all the digits together but instead puts them in the order I want. My first thought was making a new string out of the old number but first of all the argument is not a string and I need to return a number not a string.
+};
