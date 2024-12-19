@@ -7,3 +7,6 @@ const nameOfCity = () => {
 const shout = (s) => {
   return s.toUpperCase()
 }
+const whisper = (s) => {
+  return s.toLowerCase()
+}
