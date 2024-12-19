@@ -13,3 +13,6 @@ const oneOrTheOther = (x,y) => {
 const goodAtSomething = (x,y) => {
   return x||y
 }
+const notGoodAtEither = (x,y) => {
+  return !x&&!y
+}
