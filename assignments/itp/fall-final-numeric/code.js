@@ -4,3 +4,6 @@ const examsLeft = (x,y) => {
 const pencilsNeeded = (x,y) => {
   return x*y
 }
+const percentage = (x,y) => {
+  return x/y
+}
