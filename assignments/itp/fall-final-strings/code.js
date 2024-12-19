@@ -22,3 +22,6 @@ const combineToSame = (x,y,z,v) => {
 const email = (x,y,z) => {
   return (x[0]+y+"@"+z).toLowerCase()
 }
+const at = (x,y,n) => {
+  return x[n]===y[0]
+}
