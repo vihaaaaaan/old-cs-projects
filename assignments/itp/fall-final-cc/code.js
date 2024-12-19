@@ -43,5 +43,5 @@ const longestRun = (s) => {
   //for this function I know that it will only return the last consecutive run it finds but I don't know how to make it find its longest run without it adding different runs together.
 };
 const numDigits = (x) => {
-
+return x.length
 }
