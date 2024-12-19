@@ -16,3 +16,6 @@ const isAtLeastNCharactersLong = (s,n) => {
 const isPlural = (s) => {
   return s[s.length-1]==="s"
 }
+const combineToSame = (x,y,z,v) => {
+  return (x+y)===(z+v)
+}
