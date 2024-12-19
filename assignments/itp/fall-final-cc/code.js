@@ -25,9 +25,9 @@ for (let i=0;i<s.length;i++){
 count++
   }
 }
-}
 return count
 }
+
 const longestRun = (s) => {
 let count =0
 }
