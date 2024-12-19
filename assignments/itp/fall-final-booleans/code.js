@@ -10,3 +10,6 @@ const jock = (x,y) => {
 const oneOrTheOther = (x,y) => {
   return x&&!y||!x&&y
 }
+const goodAtSomething = (x,y) => {
+  return x||y
+}
