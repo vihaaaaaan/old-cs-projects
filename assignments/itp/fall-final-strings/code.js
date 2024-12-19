@@ -4,3 +4,6 @@ const isEmpty = (s) => {
 const nameOfCity = () => {
   return "Berkeley"
 }
+const shout = (s) => {
+  return s.toUpperCase()
+}
