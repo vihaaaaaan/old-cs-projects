@@ -1,9 +1,9 @@
-const isVowel = (c) => {
-  return c.length === 1 && "aeiou".indexOf(c) !== -1;
+const isVowel = (s) => {
+  return s.length === 1 && "aeiou".indexOf(s) !== -1;
 }
 
-const isLetter = (c) => {
-  return c.length === 1 && "abcdefghijklmnopqrstuvwxyz" !== -1;
+const isLetter = (s) => {
+  return s.length === 1 && "abcdefghijklmnopqrstuvwxyz" !== -1;
 }
 const letterGrade = (x) => {
 if(x>=0.9){
@@ -16,5 +16,11 @@ if(x>=0.9){
   return "D"
 }else{
   return "F"
+}
+}
+const countVowelNeighbors = (s) => {
+let count = 0
+for (let i=0;i<s.length;i++){
+  if s[i]===
 }
 }
