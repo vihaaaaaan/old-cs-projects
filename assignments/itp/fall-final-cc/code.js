@@ -1,43 +1,47 @@
 const isVowel = (c) => {
   return c.length === 1 && "aeiou".indexOf(c) !== -1;
-}
+};
 
 const isLetter = (s) => {
   return s.length === 1 && "abcdefghijklmnopqrstuvwxyz" !== -1;
-}
+};
 const letterGrade = (x) => {
-if(x>=0.9){
-  return "A"
-}else if(0.9>x&&x>=0.8){
-  return "B"
-}else if(0.8>x&&x>=0.7){
-  return "C"
-}else if(0.7>x&&x>=0.6){
-  return "D"
-}else{
-  return "F"
-}
-}
-const countVowelNeighbors = (s) => {
-let count = 0
-for (let i=0;i<s.length;i++){
-  if (i===0&&isVowel([s[0]])){
-    count +=0
-  } else if(isVowel(s[i])&&isVowel(s[i-1])){
-count++
+  if (x >= 0.9) {
+    return "A";
+  } else if (0.9 > x && x >= 0.8) {
+    return "B";
+  } else if (0.8 > x && x >= 0.7) {
+    return "C";
+  } else if (0.7 > x && x >= 0.6) {
+    return "D";
+  } else {
+    return "F";
   }
-}
-return count
-}
+};
+const countVowelNeighbors = (s) => {
+  let count = 0;
+  for (let i = 0; i < s.length; i++) {
+    if (i === 0 && isVowel([s[0]])) {
+      count += 0;
+    } else if (isVowel(s[i]) && isVowel(s[i - 1])) {
+      count++;
+    }
+  }
+  return count;
+};
 
 const longestRun = (s) => {
-let count = 0
-for (let i=0;i<s.length;i++){
-if(s[i]===s[i-1]){
-count++
-}else{
-  count=0
-}
-}
-return count
+  let count = 0;
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === s[i - 1]) {
+      count++;
+    } else {
+      count = 0;
+    }
+  }
+  return count;
+  //for this function I know that it will only return the last consecutive run it finds but I don't know how to make it find its longest run without it adding different runs together.
+};
+const numDigits = (x) => {
+
 }
