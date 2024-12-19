@@ -23,5 +23,5 @@ const isEven = (x) => {
   return x%2===0
 }
 const futureHour24 = (x,y) => {
-  return 
+  return y-x
 }
