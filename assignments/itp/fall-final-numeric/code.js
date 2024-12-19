@@ -8,5 +8,5 @@ const percentage = (x,y) => {
   return x/y
 }
 const milesPerHour = (x,y) => {
-  return x/(y)
+  return x*60/(y)
 }
