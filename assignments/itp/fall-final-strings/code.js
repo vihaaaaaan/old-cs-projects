@@ -14,5 +14,5 @@ const isAtLeastNCharactersLong = (s,n) => {
   return s.length>=n
 }
 const isPlural = (s) => {
-  return s[s.length]==="s"
+  return s[s.length-1]==="s"
 }
