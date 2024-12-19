@@ -19,3 +19,6 @@ const isPlural = (s) => {
 const combineToSame = (x,y,z,v) => {
   return (x+y)===(z+v)
 }
+const email = (z,y,z) => {
+  return (z[0]+y+"@"+z).toLowerCase()
+}
