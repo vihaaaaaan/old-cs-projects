@@ -3,5 +3,6 @@
   "parameter",
   "variables",
   "expression",
-  "literal value"
+  "literal value",
+  "type"
 ]
