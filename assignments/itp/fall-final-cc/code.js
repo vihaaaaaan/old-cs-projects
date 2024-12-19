@@ -21,7 +21,9 @@ if(x>=0.9){
 const countVowelNeighbors = (s) => {
 let count = 0
 for (let i=0;i<s.length;i++){
-  if(isVowel(s[i])&&isVowel(s[i-1])){
+  if (isVowel([s[i]])){
+    count +=0
+  } else if(isVowel(s[i])&&isVowel(s[i-1])){
 count++
   }
 }
