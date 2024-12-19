@@ -25,3 +25,6 @@ const amusingOrAtLeastClumsy = (x,y) => {
 const sportyOrSerious = (x,y) => {
   return !x||y
 }
+const missingSomething = (x,y) => {
+  return x&&y
+}
