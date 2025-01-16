@@ -1,12 +1,26 @@
+
+
 body {
-  width: 40em;
-  margin: 1in auto;
+  width: 100%;
+  margin: .5in auto;
 }
 
 h1 {
-  font-family: sans-serif;
+  font-family: copperplate;
+  font-size: 40px;
+  text-align: center;
 }
 
 p {
-  font-size: 18px;
+  font-size: 25px;
+}
+
+.manfacture {
+  display: flex;
+  justify-content: space-between; /* Optional, to add space between the items */
+}
+
+.manfacture h2 {
+  margin: 1; /* Remove default margin to align them properly */
+  color: red;
 }
