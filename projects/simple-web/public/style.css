@@ -1,26 +1,49 @@
-
-
 body {
   width: 100%;
   margin: .5in auto;
 }
 
 h1 {
-  font-family: copperplate;
+  font-family: impact;
+  letter-spacing: 3px;
+  color: rgb(55, 83, 74);
   font-size: 40px;
   text-align: center;
 }
 
-p {
-  font-size: 25px;
+h2 {
+  font-family: impact;
+  letter-spacing: 5px;
+  color: rgb(233, 111, 40);
+  text-align: center;
 }
 
-.manfacture {
+div.link {
+  font-family: impact;
+  color: rgb(255, 85, 0);
+  text-align: center;
+}
+
+
+div.manfacture {
   display: flex;
-  justify-content: space-between; /* Optional, to add space between the items */
+  justify-content: space-evenly;
+  /* Optional, to add space between the items */
 }
 
-.manfacture h2 {
-  margin: 1; /* Remove default margin to align them properly */
+div.manfacture h2 {
+  margin: 1vw 2vw;
+  /* Remove default margin to align them properly */
   color: red;
+  font-family: monospace;
+  font-size: 30px;
+}
+
+div.image {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+ul {  
+  margin: 0 auto;
 }
