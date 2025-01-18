@@ -3,6 +3,13 @@ body {
   margin: .5in auto;
 }
 
+body.narrow {
+  width: 40em;
+  margin: .5in auto;
+  font-family: monospace;
+  text-align: center;
+}
+
 h1 {
   font-family: impact;
   letter-spacing: 3px;
@@ -44,6 +51,6 @@ div.image {
   justify-content: space-evenly;
 }
 
-ul {  
+ul {
   margin: 0 auto;
 }
