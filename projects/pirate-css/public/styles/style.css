@@ -7,8 +7,8 @@
 
 html {
   background: #aac;
-  background-image: url(/images/Skull-And-Crossbones-Remix.svg);
-  background-size: 20%;
+  background-image: url(/images/1828f826-d4dc-4371-a470-62415ba91569.jpeg);
+  background-size: 100%;
 }
 
 p {
@@ -36,7 +36,7 @@ h1 {
 
 div.answer {
   padding: 0.5em 1.5em;
-  font-family: 'Rouge Script', serif;
+  font-family: 'Optima', sans-serif;
 }
 
 div.answer p {
