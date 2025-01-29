@@ -44,7 +44,7 @@ const tagName1 = '<html>';
 const tagDesc1 = `
   This is the root element of an HTML document, and it contains all of the other
   elements.`
-;
+  ;
 
 const tagName2 = '<head>';
 const tagDesc2 = `
@@ -132,9 +132,37 @@ const body = document.body;
 
 // Create an H1 element to represent the first H1 in the page
 const h1 = document.createElement('h1');
-
-// Append the text (which we get from the variables defined above.)
 h1.append(q1);
-
-// And append it to the body.
 body.append(h1);
+
+const p1 = document.createElement('p');
+p1.append(a1);
+body.append(p1);
+
+const h2 = document.createElement('h1');
+h2.append(q2);
+body.append(h2);
+
+const p2 = document.createElement('p');
+p2.append(a2);
+body.append(p2);
+
+const h3 = document.createElement('h1')
+h3.append(q3);
+body.append(h3);
+
+const p3 = document.createElement('p')
+p3.append(a3Start);
+body.append(p3);
+
+const code = document.createElement('ol')
+const code1 = document.createElement('li')
+body.append(code)
+code.append(code1)
+code1.append(tagName1)
+
+const code2 = document.createElement('ol')
+const code3 = document.createElement('li')
+body.append(code2)
+code2.append(code3)
+code3.append(tagDesc1)
