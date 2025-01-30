@@ -41,51 +41,51 @@ const q3 = 'What are some of the main elements of HTML?';
 const a3Start = 'Some of the main elements of HTML include:'
 
 const tagName1 = '<html>';
-const tagDesc1 = `
+const tagDesc1 = `:
   This is the root element of an HTML document, and it contains all of the other
   elements.`
   ;
 
 const tagName2 = '<head>';
-const tagDesc2 = `
+const tagDesc2 = `:
   This element contains information about the document, such as the title of the
   page, which is displayed in the browser's title bar or tab.
 `;
 
 const tagName3 = '<body>';
-const tagDesc3 = `
+const tagDesc3 = `:
   This element contains the content of the document that is displayed in the
   browser window.
 `;
 
 const tagName4 = '<h1> to <h6>';
-const tagDesc4 = `
+const tagDesc4 = `:
   These elements are used for headings and subheadings. <h1> is the highest
   level heading, while <h6> is the lowest.
 `;
 
 const tagName5 = '<p>';
-const tagDesc5 = `This element is used for paragraphs of text.`;
+const tagDesc5 = `: This element is used for paragraphs of text.`;
 
 const tagName6 = '<a>';
-const tagDesc6 = `
+const tagDesc6 = `:
   This element is used for hyperlinks, which allow users to navigate between
   pages on the web.
 `;
 
 const tagName7 = '<img>';
-const tagDesc7 = `This element is used to embed images in a web page.`;
+const tagDesc7 = `: This element is used to embed images in a web page.`;
 
 const tagName8 = '<ul> and <ol>';
-const tagDesc8 = `
+const tagDesc8 = `:
   These elements are used for unordered and ordered lists, respectively.
 `;
 
 const tagName9 = '<li>';
-const tagDesc9 = `This element is used for list items.`;
+const tagDesc9 = `: This element is used for list items.`;
 
 const tagName10 = '<div> and <span>';
-const tagDesc10 = `
+const tagDesc10 = `:
   These elements are used for grouping and applying styles to elements on a web
   page.
 `;
@@ -156,13 +156,83 @@ p3.append(a3Start);
 body.append(p3);
 
 const code = document.createElement('ol')
+
 const code1 = document.createElement('li')
+const code2 = document.createElement('code')
 body.append(code)
 code.append(code1)
-code1.append(tagName1)
+code1.append(code2)
+code2.append(tagName1)
+code1.append(tagDesc1)
 
-const code2 = document.createElement('ol')
 const code3 = document.createElement('li')
-body.append(code2)
-code2.append(code3)
-code3.append(tagDesc1)
+const code4 = document.createElement('code')
+body.append(code)
+code.append(code3)
+code3.append(code4)
+code4.append(tagName2)
+code3.append(tagDesc2)
+
+const code5 = document.createElement('li')
+const code6 = document.createElement('code')
+body.append(code)
+code.append(code5)
+code5.append(code6)
+code6.append(tagName3)
+code5.append(tagDesc3)
+
+const code7 = document.createElement('li')
+const code8 = document.createElement('code')
+body.append(code)
+code.append(code7)
+code7.append(code8)
+code8.append(tagName4)
+code7.append(tagDesc4)
+
+const code9 = document.createElement('li')
+const code10 = document.createElement('code')
+body.append(code)
+code.append(code9)
+code9.append(code10)
+code10.append(tagName5)
+code9.append(tagDesc5)
+
+const code11 = document.createElement('li')
+const code12 = document.createElement('code')
+body.append(code)
+code.append(code11)
+code11.append(code12)
+code12.append(tagName6)
+code11.append(tagDesc6)
+
+const code13 = document.createElement('li')
+const code14 = document.createElement('code')
+body.append(code)
+code.append(code13)
+code13.append(code14)
+code14.append(tagName7)
+code13.append(tagDesc7)
+
+const code15 = document.createElement('li')
+const code16 = document.createElement('code')
+body.append(code)
+code.append(code15)
+code15.append(code16)
+code16.append(tagName8)
+code15.append(tagDesc8)
+
+const code17 = document.createElement('li')
+const code18 = document.createElement('code')
+body.append(code)
+code.append(code17)
+code17.append(code18)
+code18.append(tagName9)
+code17.append(tagDesc9)
+
+const code19 = document.createElement('li')
+const code20 = document.createElement('code')
+body.append(code)
+code.append(code19)
+code19.append(code20)
+code20.append(tagName10)
+code19.append(tagDesc10)
