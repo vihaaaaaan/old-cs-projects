@@ -112,15 +112,15 @@ const a4 = `
 const imgSrc = '/images/tim-berners-lee.jpg';
 const imgAlt = 'A young Tim Berner-Lee';
 
-const gptCreditsStart = 'Text from';
+const gptCreditsStart = 'Text from ';
 const gptLinkHref = 'https://chatgpt.com/share/678d570a-484c-800e-9963-ea2b5db2d13f';
 const gptLinkText = '2023-01-14 conversation';
-const gptCredtsEnd = 'with ChatGPT.';
+const gptCredtsEnd = ' with ChatGPT.';
 
-const photoCreditsStart = 'Photo of a young Tim Berners-Lee from';
+const photoCreditsStart = 'Photo of a young Tim Berners-Lee from ';
 const photoCreditsLinkHref = 'https://www.flickr.com/photos/itupictures/16662336315';
 const photoCreditsLinkText = 'Flickr';
-const photoCreditsEnd = ' no thanks to ChatGPT. ';
+const photoCreditsEnd = ' no thanks to ChatGPT.';
 
 const licenseLinkHref = 'https://creativecommons.org/licenses/by/2.0/';
 const licenseLinkText = 'CC BY 2.0';
@@ -236,3 +236,46 @@ code.append(code19)
 code19.append(code20)
 code20.append(tagName10)
 code19.append(tagDesc10)
+
+const pen = document.createElement('p');
+pen.append(a3End);
+body.append(pen);
+
+const bot = document.createElement('h1');
+bot.append(q4);
+body.append(bot);
+
+const image = document.createElement("img");
+image.setAttribute("src", "/images/tim-berners-lee.jpg");
+image.setAttribute("alt", "A young Tin Berner-Lee");
+body.append(image);
+
+const pen1 = document.createElement('p');
+pen1.append(a4);
+body.append(pen1);
+
+
+const d1 = document.createElement("div");
+d1.classList.add("credits");
+
+const bob1 = document.createElement("a")
+bob1.setAttribute("href", gptLinkHref)
+bob1.append(gptLinkText)
+
+const bob = document.createElement("p");
+bob.append(gptCreditsStart, bob1, gptCredtsEnd)
+
+const bob3 = document.createElement("a")
+bob3.setAttribute("href", photoCreditsLinkHref)
+bob3.append(photoCreditsLinkText)
+
+const bob4 = document.createElement("a")
+bob4.setAttribute("href", licenseLinkHref)
+bob4.append(licenseLinkText)
+
+const bob2 = document.createElement("p")
+bob2.append(photoCreditsStart, bob3, photoCreditsEnd, " (", bob4, ").")
+
+d1.append(bob, bob2);
+
+body.append(d1);
