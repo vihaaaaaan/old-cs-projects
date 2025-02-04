@@ -10,3 +10,4 @@
 // the message paragraph which you can then use to set its text.
 
 const msg = document.querySelector('#message');
+const redButton = document.querySelector('#red');
