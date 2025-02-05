@@ -9,5 +9,17 @@
 // For example, the line of code below gets a reference to the node representing
 // the message paragraph which you can then use to set its text.
 
-const msg = document.querySelector('#message');
+const clickCounter = (e) => {
+    message.innerText = e.currentTarget.innerText;
+    message.style.color = e.currentTarget.id;
+}
+
+
 const redButton = document.querySelector('#red');
+document.querySelector('#red').onclick = clickCounter;
+
+const greenButton = document.querySelector('#green');
+document.querySelector('#green').onclick = clickCounter;
+
+const blueButton = document.querySelector('#blue');
+document.querySelector('#blue').onclick = clickCounter;
