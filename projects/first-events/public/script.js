@@ -14,6 +14,7 @@ const clickCounter = (e) => {
     message.style.color = e.currentTarget.id;
 }
 
+const message = document.querySelector('#message')
 
 const redButton = document.querySelector('#red');
 document.querySelector('#red').onclick = clickCounter;
