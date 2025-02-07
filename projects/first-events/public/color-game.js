@@ -8,7 +8,7 @@
 
 // For example, the line of code below gets a reference to the node representing
 // the message paragraph which you can then use to set its text.
-
+const msg = document.querySelector('#message')
 const colors = ['Red', 'Green', 'Blue'];
    
 const randomColor = () => {
@@ -16,13 +16,11 @@ const randomColor = () => {
 };
 
 const clickCounter = (e) => {
-    message.innerText = randomColor();
-    message.style.color = randomColor()
+    msg.innerText = randomColor();
+    msg.style.color = randomColor()
 }
 
 clickCounter()
-
-
 
 const redButton = document.querySelector('#red');
 document.querySelector('#red').onclick = clickCounter;
