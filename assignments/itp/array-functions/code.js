@@ -18,3 +18,7 @@ const setFirstElement = (x,y) => {
 const setLastElement = (x,y) => {
   return x[x.length-1]=y
 }
+
+const addElement = (x,y) => {
+  return x.push(y)
+}
