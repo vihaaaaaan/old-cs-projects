@@ -14,3 +14,7 @@ const lastElement = (y) => {
 const setFirstElement = (x,y) => {
   return x[0]=y
 }
+
+const setLastElement = (x,y) => {
+  return x[x.length-1]=y
+}
