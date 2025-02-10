@@ -6,3 +6,7 @@ const makeArray = (y,z,m) => {
 const firstElement = (y) => {
   return y[0]
 }
+
+const lastElement = (y) => {
+  return y[y.length-1]
+}
