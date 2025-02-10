@@ -3,7 +3,6 @@ const makeArray = (y,z,m) => {
   return xs
 }
 
-const firstElement = (y,z) => {
-  const xs=[y,z]
-  return xs[0]
+const firstElement = (y) => {
+  return y[0]
 }
