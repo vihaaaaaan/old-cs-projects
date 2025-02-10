@@ -10,3 +10,7 @@ const firstElement = (y) => {
 const lastElement = (y) => {
   return y[y.length-1]
 }
+
+const setFirstElement = (x,y) => {
+  return x[0]=y
+}
