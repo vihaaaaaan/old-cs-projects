@@ -35,11 +35,11 @@ const anyOverOneHundred = (x) => {
 };
 
 const pyramid = (x) => {
-  const result = [];
-  for (let i = 1; i < x+1; i++) {
-    for (let j = 0; j < i; j++) {
-      result.push(i)
-    }
+  const result = []
+  for (let i =0; i<x; i++){
+for (let j=0; j<i;j++){
+  result.push(i+1)
+}
   }
   return result
-};
+}
