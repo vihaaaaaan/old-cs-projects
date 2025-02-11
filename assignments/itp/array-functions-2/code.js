@@ -25,3 +25,12 @@ const evens = (x) => {
   }
   return result
 }
+
+const anyOverOneHundred = (x) => {
+  let (i=0;i<x.length;i++){
+    if (x[i]>100){
+      return true
+    }
+  }
+  return false
+}
