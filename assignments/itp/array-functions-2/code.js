@@ -34,3 +34,7 @@ const anyOverOneHundred = (x) => {
   }
   return false
 }
+
+const pyramid = (x) => {
+  
+}
