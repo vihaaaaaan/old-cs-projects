@@ -8,3 +8,11 @@ const countTens = (x) => {
   }
 return count
 }
+
+const sum = (x) => {
+  let count =0
+  for (let i=0; i<x.length;i++){
+  count += x[i]
+  }
+  return count
+}
