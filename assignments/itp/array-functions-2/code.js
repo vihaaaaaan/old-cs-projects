@@ -27,7 +27,7 @@ const evens = (x) => {
 }
 
 const anyOverOneHundred = (x) => {
-  let (i=0;i<x.length;i++){
+  for (let i=0;i<x.length;i++){
     if (x[i]>100){
       return true
     }
