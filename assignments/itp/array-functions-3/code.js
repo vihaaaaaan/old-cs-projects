@@ -23,13 +23,20 @@ const totalOddNumbers = (a) => {
 };
 
 const countOddNeighbors = (a) => {
-  let count = 0
-  for (let i=0;i<a.length-1;i++){
-
-    if(a[i]%2!==0&&a[i+1]%2!==0){
-  
-      count++
+  let count = 0;
+  for (let i = 0; i < a.length - 1; i++) {
+    if (a[i] % 2 !== 0 && a[i + 1] % 2 !== 0) {
+      count++;
     }
   }
-  return count
+  return count;
+};
+
+const firstLetters = (a) => {
+  const result = ''
+  for (let i =0;i<a.length;i++){
+    let b = a[i].slice[0]
+    result += b
+  }
+  return result
 }
