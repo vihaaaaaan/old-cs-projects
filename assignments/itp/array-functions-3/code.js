@@ -1,23 +1,23 @@
-const swap = (a,y,z) => {
-  const b = a[y]
-  a[y]=a[z]
-  a[z]=b
-  return a
-}
+const swap = (a, y, z) => {
+  const b = a[y];
+  a[y] = a[z];
+  a[z] = b;
+  return a;
+};
 
-const fill = (a,z) => {
-for (let i=0;i<a.length;i++){
-  a[i]=z
-}
-return a
-}
+const fill = (a, z) => {
+  for (let i = 0; i < a.length; i++) {
+    a[i] = z;
+  }
+  return a;
+};
 
 const totalOddNumbers = (a) => {
-  let count = 0
-  for (let i=0; i>a.length; i++){
-    if (a[i]%2!==0){
-      count=count+a[i]
+  let count = 0;
+  for (let i = 0; i > a.length; i++) {
+    if (a[i] % 2 !== 0) {
+      count = count + a[i];
     }
   }
-return count
-}
+  return count;
+};
