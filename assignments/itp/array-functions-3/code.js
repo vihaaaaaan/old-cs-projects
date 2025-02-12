@@ -31,3 +31,11 @@ const countOddNeighbors = (a) => {
   }
   return count;
 };
+
+const firstLetters = (a) => {
+ 
+  for (let i =0;i<a.length;i++){
+    let b = a[i].slice(0,1)
+    result += b
+  }
+}
