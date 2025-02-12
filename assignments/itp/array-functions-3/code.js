@@ -6,5 +6,8 @@ const swap = (a,y,z) => {
 }
 
 const fill = (a,z) => {
-
+for (let i=0;i<a.length;i++){
+  a[i]=z
+}
+return a
 }
