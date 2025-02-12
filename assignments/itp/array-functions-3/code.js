@@ -11,3 +11,13 @@ for (let i=0;i<a.length;i++){
 }
 return a
 }
+
+const totalOddNumbers = (a) => {
+  let count = 0
+  for (let i=0; i>a.length; i++){
+    if (a[i]%2!==0){
+      count+=a[i]
+    }
+  }
+return count
+}
