@@ -1,7 +1,6 @@
 const swap = (a,y,z) => {
-  const b = y
-  const d = z
-  a[b]=a[d]
-  a[d]=a[b]
+  const b = a[y]
+  a[y]=a[z]
+  a[z]=b
   return a
 }
