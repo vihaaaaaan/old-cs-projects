@@ -33,7 +33,7 @@ const countOddNeighbors = (a) => {
 };
 
 const firstLetters = (a) => {
-  const result = ''
+  let result = ''
   for (let i =0;i<a.length;i++){
     let b = a[i].slice(0,1)
     result += b
