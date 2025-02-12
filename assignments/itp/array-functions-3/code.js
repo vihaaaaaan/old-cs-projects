@@ -15,7 +15,7 @@ const fill = (a, z) => {
 const totalOddNumbers = (a) => {
   let count = 0;
   for (let i = 0; i > a.length; i++) {
-    if (a[i] % 2 !== 0) {
+    if (a[i] % 2 != 0) {
       count = count + a[i];
     }
   }
