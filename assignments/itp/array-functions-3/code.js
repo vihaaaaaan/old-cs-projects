@@ -1,5 +1,7 @@
-const swap = (x,y,z) => {
-  for (let i=0;i<x.length;i++){
-    
+const swap = (a,y,z) => {
+  for (let i=0;i<a.length;i++){
+    if(a[i]===y){
+      a[i]=y
+    }
   }
 }
