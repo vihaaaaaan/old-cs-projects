@@ -4,3 +4,7 @@ const swap = (a,y,z) => {
   a[z]=b
   return a
 }
+
+const fill = (a,z) => {
+
+}
