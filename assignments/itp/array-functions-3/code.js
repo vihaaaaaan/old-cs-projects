@@ -19,5 +19,5 @@ const totalOddNumbers = (a) => {
       count += a[i];
     }
   }
-  
+  return count
 };
