@@ -21,3 +21,5 @@ const totalOddNumbers = (a) => {
   }
   return count
 };
+
+const countOddNeighbors
