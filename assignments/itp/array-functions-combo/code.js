@@ -76,3 +76,10 @@ const pyramid = (x) => {
   }
   return result;
 };
+
+const swap = (a,x,y) => {
+  const b=x
+  a[x]=y
+  a[y]=b
+  return a
+}
