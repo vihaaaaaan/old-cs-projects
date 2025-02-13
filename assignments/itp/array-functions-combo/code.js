@@ -9,3 +9,7 @@ const makeArray = (x,y,z) => {
 const firstElement = (a) => {
   return a[0]
 }
+
+const lastElement = (a) => {
+  return a[a.length-1]
+}
