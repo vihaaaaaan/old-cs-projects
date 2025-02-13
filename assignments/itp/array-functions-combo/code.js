@@ -1,48 +1,58 @@
-const makeArray = (x,y,z) => {
-  let a = []
-  a.push(x)
-  a.push(y)
-  a.push(z)
-  return a
-}
+const makeArray = (x, y, z) => {
+  let a = [];
+  a.push(x);
+  a.push(y);
+  a.push(z);
+  return a;
+};
 
 const firstElement = (a) => {
-  return a[0]
-}
+  return a[0];
+};
 
 const lastElement = (a) => {
-  return a[a.length-1]
-}
+  return a[a.length - 1];
+};
 
-const setFirstElement = (a,x) => {
-a[0]=x
-return a
-}
+const setFirstElement = (a, x) => {
+  a[0] = x;
+  return a;
+};
 
-const setLastElement = (a,x) => {
-  a[a.length-1]=x
-  return a
-}
+const setLastElement = (a, x) => {
+  a[a.length - 1] = x;
+  return a;
+};
 
-const addElement = (a,x) => {
-  a.push(x)
-  return a
-}
+const addElement = (a, x) => {
+  a.push(x);
+  return a;
+};
 
 const countTens = (a) => {
-  let count=0
-  for (let i=0;i<a.length;i++){
-if (a[i]===10){
-  count++
-}
+  let count = 0;
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] === 10) {
+      count++;
+    }
   }
-  return count
-}
+  return count;
+};
 
 const sum = (a) => {
-  let count =0
-  for (let i=0;i<a.length;i++){
-    count+=a[i]
+  let count = 0;
+  for (let i = 0; i < a.length; i++) {
+    count += a[i];
   }
-  return count
-}
+  return count;
+};
+
+const evens = (a) => {
+  let s = [];
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] % 2 === 0) {
+      s.push(a[i]);
+    }
+  }
+  return s;
+};
