@@ -79,7 +79,7 @@ const pyramid = (x) => {
 
 const swap = (a,x,y) => {
   const b=a[x]
-  a[x]=y
+  a[x]=a[y]
   a[y]=b
   return a
 }
