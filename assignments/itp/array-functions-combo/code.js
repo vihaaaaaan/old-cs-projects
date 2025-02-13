@@ -23,3 +23,8 @@ const setLastElement = (a,x) => {
   a[a.length-1]=x
   return a
 }
+
+const addElement = (a,x) => {
+  a.push(x)
+  return a
+}
