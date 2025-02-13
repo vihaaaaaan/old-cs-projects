@@ -66,12 +66,13 @@ const anyOverOneHundred = (a) => {
   return false;
 };
 
+
 const pyramid = (x) => {
-  let a = [];
-  for (let i = 0; i < x; i++) {
+  const result = [];
+  for (let i = 1; i < x + 1; i++) {
     for (let j = 0; j < i; j++) {
-      a[i+1] = j;
+      result.push(i);
     }
   }
-  return a;
+  return result;
 };
