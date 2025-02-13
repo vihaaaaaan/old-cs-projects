@@ -70,7 +70,7 @@ const pyramid = (x) => {
   let a = [];
   for (let i = 0; i < x; i++) {
     for (let j = 0; j < i; j++) {
-      a[i] = j+1;
+      a[i+1] = j;
     }
   }
   return a;
