@@ -30,3 +30,8 @@ document.querySelector('#green').onclick = clickCounter;
 
 const blueButton = document.querySelector('#blue');
 document.querySelector('#blue').onclick = clickCounter;
+
+const counter = document.querySelector('counter')
+
+
+
