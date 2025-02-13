@@ -28,3 +28,13 @@ const addElement = (a,x) => {
   a.push(x)
   return a
 }
+
+const countTens = (a) => {
+  let count=0
+  for (let i=0;i<a.length;i++){
+if (a[i]===10){
+  count++
+}
+  }
+  return count
+}
