@@ -65,3 +65,12 @@ const anyOverOneHundred = (a) => {
   }
   return false
 }
+
+const pyramid = (x) => {
+  let a=[]
+  for (let i=0;i<x;i++){
+    for (let j=0;j<i;i++){
+      a.push(j)
+    }
+  }
+}
