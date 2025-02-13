@@ -83,3 +83,10 @@ const swap = (a,x,y) => {
   a[y]=b
   return a
 }
+
+const fill = (a,x) => {
+  for (let i = 0;i<a.length;i++){
+    a[i]=x
+  }
+  return a
+}
