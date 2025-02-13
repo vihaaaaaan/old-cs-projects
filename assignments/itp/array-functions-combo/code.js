@@ -58,20 +58,20 @@ const evens = (a) => {
 };
 
 const anyOverOneHundred = (a) => {
-  for (let i = 0;i<a.length;i++){
-    if (a[i]>100){
-      return true
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] > 100) {
+      return true;
     }
   }
-  return false
-}
+  return false;
+};
 
 const pyramid = (x) => {
-  let a=[]
-  for (let i=0;i<x;i++){
-    for (let j=0;j<i;j++){
-      a.push(j)
+  let a = [];
+  for (let i = 0; i < x; i++) {
+    for (let j = 0; j < i; j++) {
+      a[i] = j;
     }
   }
-  return a
-}
+  return a;
+};
