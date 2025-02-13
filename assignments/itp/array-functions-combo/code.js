@@ -18,3 +18,8 @@ const setFirstElement = (a,x) => {
 a[0]=x
 return a
 }
+
+const setLastElement = (a,x) => {
+  a[a.length-1]=x
+  return a
+}
