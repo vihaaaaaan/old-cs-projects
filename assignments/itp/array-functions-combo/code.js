@@ -110,3 +110,11 @@ const countOddNeighbors = (a) => {
   }
   return count
 }
+
+const firstLetters = (a) => {
+  let result=''
+  for (let i=0;i<a.length;i++){
+result+=a[i].slice(0,1)
+  }
+  return result
+}
