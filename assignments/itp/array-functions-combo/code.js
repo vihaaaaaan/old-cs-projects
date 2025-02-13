@@ -38,3 +38,11 @@ if (a[i]===10){
   }
   return count
 }
+
+const sum = (a) => {
+  let count =0
+  for (let i=0;i<a.length;i++){
+    count+=a[i]
+  }
+  return count
+}
