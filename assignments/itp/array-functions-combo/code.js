@@ -100,3 +100,13 @@ const totalOddNumbers = (a) => {
   }
   return count
 }
+
+const countOddNeighbors = (a) => {
+  let count =0
+  for (let i = 0;i<a.length;i++){
+    if(a[i]%2!==0&&a[i+1]%2!==0){
+      count++
+    }
+  }
+  return count
+}
