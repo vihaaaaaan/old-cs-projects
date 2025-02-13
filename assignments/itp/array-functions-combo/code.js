@@ -73,4 +73,5 @@ const pyramid = (x) => {
       a.push(j)
     }
   }
+  return a
 }
