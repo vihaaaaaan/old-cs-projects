@@ -56,3 +56,12 @@ const evens = (a) => {
   }
   return s;
 };
+
+const anyOverOneHundred = (a) => {
+  for (let i = 0;i<a.length;i++){
+    if (a[i]>100){
+      return true
+    }
+  }
+  return false
+}
