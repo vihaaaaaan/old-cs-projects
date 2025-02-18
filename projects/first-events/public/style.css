@@ -28,6 +28,21 @@ p {
   color: #999;
 }
 
+#counters {
+  display: flex;
+  width: 100%;
+  gap: 10em;
+  justify-content: center;
+}
+
+#counter {
+  display: flex;
+  width: 100%;
+  gap: 16em;
+  justify-content: center;
+}
+
+
 #colors {
   display: flex;
   width: 100%;
