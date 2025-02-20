@@ -1,0 +1,10 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "doctype-style": ["error", { "style": "lowercase" }],
+    "missing-doctype": "error",
+    "no-style-tag": "error",
+    "no-trailing-whitespace": "off",
+    "no-unknown-elements": "error"
+  }
+}
