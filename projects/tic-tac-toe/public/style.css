@@ -37,7 +37,7 @@ h1 {
   /* Likewise for the rows. */
   grid-template-rows: repeat(3, 1fr);
 
-  background: blue;
+  background: rgb(229, 168, 36);
 }
 
 #board > div {
@@ -46,5 +46,4 @@ h1 {
   font-size: 96px;
   justify-content: center;
   align-items: center;
-
 }

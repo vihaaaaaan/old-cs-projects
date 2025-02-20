@@ -5,8 +5,23 @@ const board = document.querySelector('#board');
 // to make it easy to get back to them.
 for (let i = 0; i < 9; i++) {
   const cell = document.createElement('div');
+  if(i%2===0){
+  const assignX = () => {
+    cell.innerText = "x"
+  
+  }
+  cell.onclick = assignX
+}else{
+  const assignO = () => {
+    cell.innerText = "o"
+  
+  }
+  cell.onclick = assignO
+}
   board.append(cell);
 }
+
+
 
 // Now implement a tic tac toe game where you can click on the squares in the
 // board to play.
