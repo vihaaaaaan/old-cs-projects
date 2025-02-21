@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+proj="${1:-$(git branch --show-current)}"
+
+if [[ ! -e "$proj/index.js" ]]; then
+    echo "No index.js in $proj"
+    exit 1
+fi
+
+cd "$proj"
+npm i > /dev/null
+node index.js
