@@ -1,0 +1,73 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  width: 40em;
+  margin: 1in auto;
+  justify-content: center;
+  font-size: 18px;
+}
+
+body > * {
+  flex: 1;
+}
+
+p {
+  text-align: center;
+}
+
+#message {
+  line-height: 1.5em;
+  font-size: 64px;
+  border: 1px solid #999;
+  color: #999;
+}
+
+#counters {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  justify-content: center;
+}
+
+
+
+#colors {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  justify-content: center;
+}
+
+#colors > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  width: 100px;
+  height: 100px;
+  color: white;
+  user-select: none;
+}
+
+#red {
+  background: red;
+}
+
+#green {
+  background: green;
+}
+
+#blue {
+  background: blue;
+}
+
+
+#instructions p {
+  margin-bottom: .75em;
+}
