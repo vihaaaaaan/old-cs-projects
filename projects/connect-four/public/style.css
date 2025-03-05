@@ -1,10 +1,46 @@
 body {
   width: 40em;
   margin: 1in auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
 }
 
 h1 {
-  font-family: sans-serif;
+  font-size: 48px;
+  text-align: center;
+  margin: 1em 0;
+}
+
+#board {
+  /* Use display: grid to get the grid layout */
+  display: grid;
+
+  /* Give the width a particular size */
+  width: min(600px, 80vmin);
+
+  /* And a particular height so it will be square. */
+  height: min(600px, 80vmin);
+
+  /* Gap between the grid cells. */
+  gap: 8px;
+
+  /* Three columns each taking up an even fraction of the space. */
+  grid-template-columns: repeat(7, 1fr);
+
+  /* Likewise for the rows. */
+  grid-template-rows: repeat(6, 1fr);
+
+  background: rgb(229, 168, 36);
+}
+
+#board > div {
+  background: white;
+  display: flex;
+  font-size: 96px;
+  justify-content: center;
+  align-items: center;
 }
 
 p {
