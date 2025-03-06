@@ -11,6 +11,7 @@ h1 {
   font-size: 48px;
   text-align: center;
   margin: 1em 0;
+  color: rgb(0, 0, 0);
 }
 
 #board {
@@ -18,7 +19,7 @@ h1 {
   display: grid;
 
   /* Give the width a particular size */
-  width: min(600px, 80vmin);
+  width: min(700px, 80vmin);
 
   /* And a particular height so it will be square. */
   height: min(600px, 80vmin);
@@ -32,11 +33,14 @@ h1 {
   /* Likewise for the rows. */
   grid-template-rows: repeat(6, 1fr);
 
-  background: rgb(229, 168, 36);
+  background: rgb(22, 108, 222);
+
+  
 }
 
 #board > div {
-  background: white;
+  border: 4mm ridge rgba(36, 124, 225);
+  background: rgb(255, 255, 255);
   display: flex;
   font-size: 96px;
   justify-content: center;
