@@ -1,23 +1,31 @@
 // Write your code here.
 
-const connect = [
-    ['', '', '', '', '', '', ''],
-    ['', '', '', '', '', '', ''],
-    ['', '', '', '', '', '', ''],
-    ['', '', '', '', '', '', ''],
-    ['', '', '', '', '', '', ''],
-    ['', '', '', '', '', '', ''],
+const connect = [ // making the array
+  ['', '', '', '', '', '', ''],
+  ['', '', '', '', '', '', ''],
+  ['', '', '', '', '', '', ''],
+  ['', '', '', '', '', '', ''],
+  ['', '', '', '', '', '', ''],
+  ['', '', '', '', '', '', ''],
 ];
-console.log(connect)
 
-const colors = ['Red', 'Green', 'Blue'];
-const randomColor = () => {
-  return colors[Math.floor(Math.random() * colors.length)];
-};
-
-const board = document.querySelector("#board");
-for (let i = 0; i < 42; i++) {
-    const cell = document.createElement('div');
-    board.append(cell);
-    cell.style.color = randomColor()
+let turn = 0 // making the turn variable
+const board = document.querySelector("#board"); //bringing the board element into js from the html
+for (let r = 0; r < 6; r++) { // goes through each row
+  for (let c = 0; c < 7; c++) { // goes through each collom in that row
+    const cell = document.createElement('div'); // making the cells in js using div in html
+    cell.onclick = (e) => { // making a function that is called when you click a cell
+      if (cell.textContent === "") { // checking that there is not already a token in that space
+        if (turn % 2 === 0) { // Checking if it is a even or odd tern
+          cell.textContent = "🔴" // putting in a red token in that cell
+        } else {
+          cell.textContent = "🟡" // putting in a yellow token in that cell
+        }
+        turn++ // adding one to the tern variable because you just completed a turn
+        connect[r][c] = cell.textContent; // appending the spot in the array that corrisponds with the cell you just changed
+        console.log(connect) // logging the array for the inspect
+      }
+    }
+    board.append(cell); // creating all these cells in the board
+  }
 }

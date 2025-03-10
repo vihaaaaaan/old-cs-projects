@@ -42,7 +42,7 @@ h1 {
   border: 4mm ridge rgba(36, 124, 225);
   background: rgb(255, 255, 255);
   display: flex;
-  font-size: 96px;
+  font-size: 45px;
   justify-content: center;
   align-items: center;
 }
