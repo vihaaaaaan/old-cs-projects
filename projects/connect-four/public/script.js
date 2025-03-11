@@ -9,6 +9,8 @@ const connect = [ // making the array
   ['', '', '', '', '', '', ''],
 ];
 
+let cells = []
+
 let turn = 0 // making the turn variable
 const board = document.querySelector("#board"); //bringing the board element into js from the html
 for (let r = 0; r < 6; r++) { // goes through each row
@@ -29,3 +31,4 @@ for (let r = 0; r < 6; r++) { // goes through each row
     board.append(cell); // creating all these cells in the board
   }
 }
+
