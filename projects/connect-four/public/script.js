@@ -14,21 +14,31 @@ let cells = []
 let turn = 0 // making the turn variable
 const board = document.querySelector("#board"); //bringing the board element into js from the html
 for (let r = 0; r < 6; r++) { // goes through each row
+  let row = []
+  cells.push(row)
   for (let c = 0; c < 7; c++) { // goes through each collom in that row
     const cell = document.createElement('div'); // making the cells in js using div in html
+    row.push(cell)
     cell.onclick = (e) => { // making a function that is called when you click a cell
       if (cell.textContent === "") { // checking that there is not already a token in that space
-        if (turn % 2 === 0) { // Checking if it is a even or odd tern
-          cell.textContent = "🔴" // putting in a red token in that cell
-        } else {
-          cell.textContent = "🟡" // putting in a yellow token in that cell
+        for(i=0;i<6;i++){
+          if()
         }
+        // if (turn % 2 === 0) { // Checking if it is a even or odd tern
+        //   cell.textContent = "🔴" // putting in a red token in that cell
+        // } else {
+        //   cell.textContent = "🟡" // putting in a yellow token in that cell
+        // }
         turn++ // adding one to the tern variable because you just completed a turn
         connect[r][c] = cell.textContent; // appending the spot in the array that corrisponds with the cell you just changed
         console.log(connect) // logging the array for the inspect
+        console.log(cells[r][c])
+        console.log(cells)
+
       }
     }
     board.append(cell); // creating all these cells in the board
   }
 }
+
 
