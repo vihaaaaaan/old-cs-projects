@@ -20,20 +20,23 @@ for (let r = 0; r < 6; r++) { // goes through each row
     const cell = document.createElement('div'); // making the cells in js using div in html
     row.push(cell)
     cell.onclick = (e) => { // making a function that is called when you click a cell
-      if (cell.textContent === "") { // checking that there is not already a token in that space
-        for(i=0;i<6;i++){
-          if()
+      if (cell.innerText === "") {
+        let biggest = 0
+        for (let i = 0; i < 6; i++) {
+          if (connect[i][c] === "") {
+            biggest = i
+          }
         }
-        // if (turn % 2 === 0) { // Checking if it is a even or odd tern
-        //   cell.textContent = "🔴" // putting in a red token in that cell
-        // } else {
-        //   cell.textContent = "🟡" // putting in a yellow token in that cell
-        // }
+        console.log(biggest)//logging the biggest row that is empty in that collum
+        if (turn % 2 === 0) { // Checking if it is a even or odd tern
+          cells[biggest][c].innerText = "🔴" // putting in a red token in that cell
+        } else {
+          cells[biggest][c].innerText = "🟡" // putting in a yellow token in that cell
+        }
         turn++ // adding one to the tern variable because you just completed a turn
-        connect[r][c] = cell.textContent; // appending the spot in the array that corrisponds with the cell you just changed
-        console.log(connect) // logging the array for the inspect
-        console.log(cells[r][c])
-        console.log(cells)
+        connect[biggest][c] = cells[biggest][c].innerText; // appending the spot in the array that corrisponds with the cell you just changed
+        console.log(connect) // logging the array of text values in the cells to the console
+        console.log(cells) // logging the array of cells to the console
 
       }
     }
