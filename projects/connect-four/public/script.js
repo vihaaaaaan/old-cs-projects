@@ -21,7 +21,7 @@ for (let r = 0; r < 6; r++) { // goes through each row
     row.push(cell)
     cell.onclick = (e) => { // making a function that is called when you click a cell
       if (cell.innerText === "") {
-        let biggest = 0
+        let biggest = 0//lowest open cell
         for (let i = 0; i < 6; i++) {
           if (connect[i][c] === "") {
             biggest = i
