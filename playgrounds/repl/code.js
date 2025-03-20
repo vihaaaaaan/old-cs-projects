@@ -1,0 +1,4 @@
+// This area is the editor where you can write code that will be saved each time
+// you press the blue arrow above. This text you are reading right now is a
+// "comment" which is text meant for readers of the code, not for the computer.
+// In Javascript, anything after two slashes is treated as a comment.
