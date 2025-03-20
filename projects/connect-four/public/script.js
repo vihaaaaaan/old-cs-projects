@@ -43,4 +43,4 @@ for (let r = 0; r < 6; r++) { // goes through each row
     board.append(cell); // creating all these cells in the board
   }
 }
-const winner = document.querySelector(#'winner')
+const winner = document.querySelector("#winner")
