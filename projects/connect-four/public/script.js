@@ -30,6 +30,7 @@ for (let r = 0; r < 6; r++) { // goes through each row
         console.log(biggest)//logging the biggest row that is empty in that collum
         if (turn % 2 === 0) { // Checking if it is a even or odd tern
           cells[biggest][c].innerText = "🔴" // putting in a red token in that cell
+          winning()
         } else {
           cells[biggest][c].innerText = "🟡" // putting in a yellow token in that cell
         }
@@ -43,4 +44,14 @@ for (let r = 0; r < 6; r++) { // goes through each row
     board.append(cell); // creating all these cells in the board
   }
 }
-const winner = document.querySelector("#winner")
+const win = document.querySelector("#winner")
+
+
+
+const winning = () => {
+  for(let i=0;i<6;i++){
+    if (connect[i][0]==="🔴"&&connect[i][1]==="🔴"&&connect[i][2]==="🔴"&&connect[i][3]==="🔴"){
+      win.innerText = "red wins"
+    }
+  }
+}
