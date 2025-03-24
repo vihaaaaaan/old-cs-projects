@@ -30,7 +30,6 @@ for (let r = 0; r < 6; r++) { // goes through each row
         console.log(biggest)//logging the biggest row that is empty in that collum
         if (turn % 2 === 0) { // Checking if it is a even or odd tern
           cells[biggest][c].innerText = "🔴" // putting in a red token in that cell
-          winning()
         } else {
           cells[biggest][c].innerText = "🟡" // putting in a yellow token in that cell
         }
@@ -38,7 +37,14 @@ for (let r = 0; r < 6; r++) { // goes through each row
         connect[biggest][c] = cells[biggest][c].innerText; // appending the spot in the array that corrisponds with the cell you just changed
         console.log(connect) // logging the array of text values in the cells to the console
         console.log(cells) // logging the array of cells to the console
-
+        redWin()
+        redWin1()
+        redWin2()
+        redWin3()
+        yelWin()
+        yelWin1()
+        yelWin2()
+        yelWin3()
       }
     }
     board.append(cell); // creating all these cells in the board
@@ -46,12 +52,84 @@ for (let r = 0; r < 6; r++) { // goes through each row
 }
 const win = document.querySelector("#winner")
 
+const redWin = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][0] === "🔴" &&
+      connect[i][1] === "🔴" &&
+      connect[i][2] === "🔴" &&
+      connect[i][3] === "🔴") {
+      win.innerText = "red wins";
+    }
+  }
+}
+const redWin1 = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][1] === "🔴" &&
+      connect[i][2] === "🔴" &&
+      connect[i][3] === "🔴" &&
+      connect[i][4] === "🔴") {
+      win.innerText = "red wins";
+    }
+  }
+}
+const redWin2 = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][2] === "🔴" &&
+      connect[i][3] === "🔴" &&
+      connect[i][4] === "🔴" &&
+      connect[i][5] === "🔴") {
+      win.innerText = "red wins";
+    }
+  }
+}
+const redWin3 = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][3] === "🔴" &&
+      connect[i][4] === "🔴" &&
+      connect[i][5] === "🔴" &&
+      connect[i][6] === "🔴") {
+      win.innerText = "red wins";
+    }
+  }
+}
 
-
-const winning = () => {
-  for(let i=0;i<6;i++){
-    if (connect[i][0]==="🔴"&&connect[i][1]==="🔴"&&connect[i][2]==="🔴"&&connect[i][3]==="🔴"){
-      win.innerText = "red wins"
+const yelWin = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][0] === "🟡" &&
+      connect[i][1] === "🟡" &&
+      connect[i][2] === "🟡" &&
+      connect[i][3] === "🟡") {
+      win.innerText = "yellow wins";
+    }
+  }
+}
+const yelWin1 = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][1] === "🔴" &&
+      connect[i][2] === "🔴" &&
+      connect[i][3] === "🔴" &&
+      connect[i][4] === "🔴") {
+      win.innerText = "red wins";
+    }
+  }
+}
+const yelWin2 = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][2] === "🔴" &&
+      connect[i][3] === "🔴" &&
+      connect[i][4] === "🔴" &&
+      connect[i][5] === "🔴") {
+      win.innerText = "red wins";
+    }
+  }
+}
+const yelWin3 = () => {
+  for (let i = 0; i < 6; i++) {
+    if (connect[i][3] === "🔴" &&
+      connect[i][4] === "🔴" &&
+      connect[i][5] === "🔴" &&
+      connect[i][6] === "🔴") {
+      win.innerText = "red wins";
     }
   }
 }
