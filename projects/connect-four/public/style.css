@@ -50,3 +50,13 @@ h1 {
 p {
   font-size: 18px;
 }
+
+#winner {
+  border: 4mm ridge rgba(36, 124, 225);
+  background: rgb(255, 255, 255);
+  display: flex;
+  font-size: 45px;
+  justify-content: center;
+  align-items: center;
+
+}

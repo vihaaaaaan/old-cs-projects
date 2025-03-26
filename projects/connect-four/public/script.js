@@ -80,8 +80,8 @@ const winv = (piece, msg) => {
 }
 
 const wind = (piece, msg) => {
-  for (let r = 0; r < 2; r++) {
-    for (let c = 0; c < 3; c++) {
+  for (let r = 0; r < 3; r++) {
+    for (let c = 0; c < 4; c++) {
       if (connect[r + 0][c + 0] === piece &&
         connect[r + 1][c + 1] === piece &&
         connect[r + 2][c + 2] === piece &&
@@ -93,12 +93,12 @@ const wind = (piece, msg) => {
 }
 
 const wind1 = (piece, msg) => {
-  for (let r = 0; r < 2; r++) {
-    for (let c = 0; c < 3; c++) {
-      if (connect[r + 0][c + 0] === piece &&
-        connect[r + 1][c + 1] === piece &&
-        connect[r + 2][c + 2] === piece &&
-        connect[r + 3][c + 3] === piece) {
+  for (let r = 5; r > 2; r--) {
+    for (let c = 0; c < 4; c++) {
+      if (connect[r - 0][c + 0] === piece &&
+        connect[r - 1][c + 1] === piece &&
+        connect[r - 2][c + 2] === piece &&
+        connect[r - 3][c + 3] === piece) {
         win.innerText = msg;
       }
     }
