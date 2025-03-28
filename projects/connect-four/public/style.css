@@ -1,3 +1,8 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
 body {
   width: 40em;
   margin: 1in auto;
@@ -8,10 +13,13 @@ body {
 }
 
 h1 {
+
+  border: 4mm ridge rgb(66, 227, 69);
+  padding: 0.10em;
   font-size: 48px;
   text-align: center;
-  margin: 1em 0;
   color: rgb(0, 0, 0);
+  font-family: 'Courier New', Courier, monospace;
 }
 
 #board {
@@ -35,16 +43,17 @@ h1 {
 
   background: rgb(22, 108, 222);
 
-  
+
 }
 
-#board > div {
+#board>div {
   border: 4mm ridge rgba(36, 124, 225);
   background: rgb(255, 255, 255);
   display: flex;
   font-size: 45px;
   justify-content: center;
   align-items: center;
+  border-radius: 50%;
 }
 
 p {
@@ -52,11 +61,13 @@ p {
 }
 
 #winner {
-  border: 4mm ridge rgba(36, 124, 225);
+  border: 4mm ridge rgb(225, 127, 36);
   background: rgb(255, 255, 255);
   display: flex;
   font-size: 45px;
   justify-content: center;
   align-items: center;
-
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0.5em 0;
+  padding: 0.1em;
 }
