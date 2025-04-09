@@ -34,38 +34,26 @@ h1 {
   gap: 8px;
 
   /* Three columns each taking up an even fraction of the space. */
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(8, 1fr);
 
   /* Likewise for the rows. */
-  grid-template-rows: repeat(6, 1fr);
+  grid-template-rows: repeat(8, 1fr);
 
-  background: rgb(22, 108, 222);
-
-
+  background: rgb(0, 0, 0);
+  border: solid 5mm rgb(0, 0, 0)
 }
 
 #board>div {
 
-  background: rgb(255, 255, 255);
+  background: rgb(45, 133, 13);
   display: flex;
   font-size: 45px;
   justify-content: center;
   align-items: center;
-
+border: 2mm ridge rgb(21, 92, 14)
 }
 
 p {
   font-size: 18px;
 }
 
-#winner {
-  border: 4mm ridge rgb(225, 127, 36);
-  background: rgb(255, 255, 255);
-  display: flex;
-  font-size: 45px;
-  justify-content: center;
-  align-items: center;
-  font-family: 'Courier New', Courier, monospace;
-  margin: 0.5em 0;
-  padding: 0.1em;
-}
