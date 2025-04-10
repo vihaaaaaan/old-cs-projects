@@ -28,7 +28,7 @@ h1 {
   width: min(700px, 80vmin);
 
   /* And a particular height so it will be square. */
-  height: min(600px, 80vmin);
+  height: min(700px, 80vmin);
 
   /* Gap between the grid cells. */
   gap: 8px;
