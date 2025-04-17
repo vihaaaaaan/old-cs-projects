@@ -91,15 +91,18 @@ const flipU = (tile, mark, tiles) => {
     } else if (othelo[i][tile.c].mark === mark) {
       return;
     } else if (othelo[i][tile.c].mark !== mark) {
+      console.log("got here")
       for (let j = tile.r - 1; inBounds(j, tile.c); j--) {
         if (othelo[j][tile.c].mark === "") {
           return;
-        } else if (othelo[tile.c][j].mark === mark) {
+        } else if (othelo[j][tile.c].mark === mark) {
+
           for (let a = 0; a < toFlip.length; a++) {
             tiles.push(toFlip[a]);
           }
         } else {
           toFlip.push(othelo[j][tile.c]);
+          console.log(toFlip)
         }
       }
     }
@@ -122,11 +125,17 @@ for (let r = 0; r < 8; r++) {
     tile.cell.onclick = (e) => {
       const mark = turn % 2 === 0 ? "⚪️" : "⚫️";
       const tiles = [];
+      console.log("about to check")
       flipR(tile, mark, tiles);
+      console.log(tiles.length)
       flipL(tile, mark, tiles);
+      console.log(tiles.length)
       flipD(tile, mark, tiles);
+      console.log(tiles.length)
       flipU(tile, mark, tiles);
+      console.log(tiles.length)
       if (tile.cell.innerText === "" && tiles.length > 0) {
+        console.log(tiles)
         flipTiles(tiles, mark);
         setMark(tile, mark);
         turn++;
