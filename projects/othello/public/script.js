@@ -4,30 +4,30 @@ const setMark = (tile, mark) => {
 };
 
 const inBounds = (r, c) => {
-  return r < othelo.length && r >= 0 && c < othelo.length && c >= 0;
+  return r < othello.length && r >= 0 && c < othello.length && c >= 0;
 };
 
-const othelo = [];
+const othello = [];
 let turn = 0;
 const board = document.querySelector("#board");
 
 const flipL = (tile, mark, tiles) => {
   const toFlip = [];
   for (let i = tile.c - 1; inBounds(tile.r, i); i--) {
-    if (othelo[tile.r][i].mark === "") {
+    if (othello[tile.r][i].mark === "") {
       return;
-    } else if (othelo[tile.r][i].mark === mark) {
+    } else if (othello[tile.r][i].mark === mark) {
       return;
-    } else if (othelo[tile.r][i].mark !== mark) {
+    } else if (othello[tile.r][i].mark !== mark) {
       for (let j = tile.c - 1; inBounds(tile.r, j); j--) {
-        if (othelo[tile.r][j].mark === "") {
+        if (othello[tile.r][j].mark === "") {
           return;
-        } else if (othelo[tile.r][j].mark === mark) {
+        } else if (othello[tile.r][j].mark === mark) {
           for (let a = 0; a < toFlip.length; a++) {
             tiles.push(toFlip[a]);
           }
         } else {
-          toFlip.push(othelo[tile.r][j]);
+          toFlip.push(othello[tile.r][j]);
         }
       }
     }
@@ -38,20 +38,20 @@ const flipL = (tile, mark, tiles) => {
 const flipR = (tile, mark, tiles) => {
   const toFlip = [];
   for (let i = tile.c + 1; inBounds(tile.r, i); i++) {
-    if (othelo[tile.r][i].mark === "") {
+    if (othello[tile.r][i].mark === "") {
       return;
-    } else if (othelo[tile.r][i].mark === mark) {
+    } else if (othello[tile.r][i].mark === mark) {
       return;
-    } else if (othelo[tile.r][i].mark !== mark) {
+    } else if (othello[tile.r][i].mark !== mark) {
       for (let j = tile.c + 1; inBounds(tile.r, j); j++) {
-        if (othelo[tile.r][j].mark === "") {
+        if (othello[tile.r][j].mark === "") {
           return;
-        } else if (othelo[tile.r][j].mark === mark) {
+        } else if (othello[tile.r][j].mark === mark) {
           for (let a = 0; a < toFlip.length; a++) {
             tiles.push(toFlip[a]);
           }
         } else {
-          toFlip.push(othelo[tile.r][j]);
+          toFlip.push(othello[tile.r][j]);
         }
       }
     }
@@ -62,20 +62,20 @@ const flipR = (tile, mark, tiles) => {
 const flipD = (tile, mark, tiles) => {
   const toFlip = [];
   for (let i = tile.r + 1; inBounds(i, tile.c); i++) {
-    if (othelo[i][tile.c].mark === "") {
+    if (othello[i][tile.c].mark === "") {
       return;
-    } else if (othelo[i][tile.c].mark === mark) {
+    } else if (othello[i][tile.c].mark === mark) {
       return;
-    } else if (othelo[i][tile.c].mark !== mark) {
+    } else if (othello[i][tile.c].mark !== mark) {
       for (let j = tile.r + 1; inBounds(j, tile.c); j++) {
-        if (othelo[j][tile.c].mark === "") {
+        if (othello[j][tile.c].mark === "") {
           return;
-        } else if (othelo[j][tile.c].mark === mark) {
+        } else if (othello[j][tile.c].mark === mark) {
           for (let a = 0; a < toFlip.length; a++) {
             tiles.push(toFlip[a]);
           }
         } else {
-          toFlip.push(othelo[j][tile.c]);
+          toFlip.push(othello[j][tile.c]);
         }
       }
     }
@@ -86,22 +86,22 @@ const flipD = (tile, mark, tiles) => {
 const flipU = (tile, mark, tiles) => {
   const toFlip = [];
   for (let i = tile.r - 1; inBounds(i, tile.c); i--) {
-    if (othelo[i][tile.c].mark === "") {
+    if (othello[i][tile.c].mark === "") {
       return;
-    } else if (othelo[i][tile.c].mark === mark) {
+    } else if (othello[i][tile.c].mark === mark) {
       return;
-    } else if (othelo[i][tile.c].mark !== mark) {
+    } else if (othello[i][tile.c].mark !== mark) {
       console.log("got here")
       for (let j = tile.r - 1; inBounds(j, tile.c); j--) {
-        if (othelo[j][tile.c].mark === "") {
+        if (othello[j][tile.c].mark === "") {
           return;
-        } else if (othelo[j][tile.c].mark === mark) {
+        } else if (othello[j][tile.c].mark === mark) {
 
           for (let a = 0; a < toFlip.length; a++) {
             tiles.push(toFlip[a]);
           }
         } else {
-          toFlip.push(othelo[j][tile.c]);
+          toFlip.push(othello[j][tile.c]);
           console.log(toFlip)
         }
       }
@@ -117,10 +117,10 @@ const flipTiles = (tiles, mark) => {
 };
 
 for (let r = 0; r < 8; r++) {
-  othelo.push([]);
+  othello.push([]);
   for (let c = 0; c < 8; c++) {
     const tile = { cell: document.createElement("div"), mark: "", r, c };
-    othelo[r].push(tile);
+    othello[r].push(tile);
     board.append(tile.cell);
     tile.cell.onclick = (e) => {
       const mark = turn % 2 === 0 ? "⚪️" : "⚫️";
@@ -144,7 +144,7 @@ for (let r = 0; r < 8; r++) {
   }
 }
 
-setMark(othelo[3][3], "⚪️");
-setMark(othelo[3][4], "⚫️");
-setMark(othelo[4][3], "⚫️");
-setMark(othelo[4][4], "⚪️");
+setMark(othello[3][3], "⚪️");
+setMark(othello[3][4], "⚫️");
+setMark(othello[4][3], "⚫️");
+setMark(othello[4][4], "⚪️");
