@@ -57,3 +57,22 @@ p {
   font-size: 18px;
 }
 
+#counters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  width: 100px;
+  height: 100px;
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0.5em 0;
+  font-weight: bold;
+}
+
+#whitec {
+padding:6em
+}
+
+#blackc {
+  padding:6em
+  }
