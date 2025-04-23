@@ -1,3 +1,6 @@
+const whiteCounter = document.querySelector("#scoreCounter1");
+const blackCounter = document.querySelector("#scoreCounter2");
+
 const setMark = (tile, mark) => {
   tile.mark = mark;
   tile.cell.innerText = mark;
@@ -10,6 +13,24 @@ const inBounds = (r, c) => {
 const othello = [];
 let turn = 0;
 const board = document.querySelector("#board");
+
+const getScore = (grid) => {
+  const score = { white: 0, black: 0 };
+  for (let r = 0; r < grid.length; r++) {
+    for (let c = 0; c < grid[0].length; c++) {
+      if (grid[r][c].mark === "⚪️" || grid[r][c].mark === "⚫️") {
+        if (grid[r][c].mark === "⚪️") {
+          score.white++;
+        } else if (grid[r][c].mark === "⚫️") {
+          score.black++;
+        }
+      }
+    }
+  }
+  console.log(score)
+  whiteCounter.innerText = score.white;
+  blackCounter.innerText = score.black;
+};
 
 const flipL = (tile, mark, tiles) => {
   const toFlip = [];
@@ -248,6 +269,7 @@ for (let r = 0; r < 8; r++) {
         flipTiles(tiles, mark);
         setMark(tile, mark);
         turn++;
+        getScore(othello);
       }
     };
   }

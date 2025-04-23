@@ -4,20 +4,19 @@
 }
 
 body {
-  width: 40em;
-  margin: 1in auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   font-family: sans-serif;
+  height: 100vh;
+  width: 100vw;
 }
 
 h1 {
-  padding: 0.10em;
   font-size: 48px;
   text-align: center;
   color: rgb(0, 0, 0);
-  font-family: 'Courier New', Courier, monospace;
+  font-family: "Courier New", Courier, monospace;
 }
 
 #board {
@@ -40,17 +39,16 @@ h1 {
   grid-template-rows: repeat(8, 1fr);
 
   background: rgb(0, 0, 0);
-  border: solid 5mm rgb(0, 0, 0)
+  border: solid 5mm rgb(0, 0, 0);
 }
 
-#board>div {
-
+#board > div {
   background: rgb(45, 133, 13);
   display: flex;
   font-size: 45px;
   justify-content: center;
   align-items: center;
-border: 2mm ridge rgb(21, 92, 14)
+  border: 2mm ridge rgb(21, 92, 14);
 }
 
 p {
@@ -64,15 +62,15 @@ p {
   font-size: 32px;
   width: 100px;
   height: 100px;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: "Courier New", Courier, monospace;
   margin: 0.5em 0;
   font-weight: bold;
 }
 
 #whitec {
-padding:6em
+  padding-right: 6em;
 }
 
 #blackc {
-  padding:6em
-  }
+  padding-left: 6em;
+}
