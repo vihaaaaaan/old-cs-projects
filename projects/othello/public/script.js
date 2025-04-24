@@ -1,5 +1,17 @@
 const whiteCounter = document.querySelector("#scoreCounter1");
 const blackCounter = document.querySelector("#scoreCounter2");
+const whiteTurn = document.querySelector("#whiteArrow");
+const blackTurn = document.querySelector("#blackArrow");
+
+const whosTurn = (turn) => {
+  if (turn === "⚪️") {
+    whiteTurn.hidden = true;
+    blackTurn.hidden = false;
+  } else {
+    whiteTurn.hidden = false;
+    blackTurn.hidden = true;
+  }
+};
 
 const setMark = (tile, mark) => {
   tile.mark = mark;
@@ -27,7 +39,7 @@ const getScore = (grid) => {
       }
     }
   }
-  console.log(score)
+  console.log(score);
   whiteCounter.innerText = score.white;
   blackCounter.innerText = score.black;
 };
@@ -268,6 +280,7 @@ for (let r = 0; r < 8; r++) {
         console.log(tiles);
         flipTiles(tiles, mark);
         setMark(tile, mark);
+        whosTurn(mark);
         turn++;
         getScore(othello);
       }

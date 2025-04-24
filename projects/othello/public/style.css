@@ -63,7 +63,6 @@ p {
   width: 100px;
   height: 100px;
   font-family: "Courier New", Courier, monospace;
-  margin: 0.5em 0;
   font-weight: bold;
 }
 
@@ -73,4 +72,16 @@ p {
 
 #blackc {
   padding-left: 6em;
+}
+
+#arrows{
+  font-size: 32px;
+}
+
+#whiteArrow {
+  padding-right: 15em;
+}
+
+#blackArrow {
+  padding-left: 15em;
 }
