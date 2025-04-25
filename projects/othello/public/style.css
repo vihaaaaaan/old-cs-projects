@@ -67,11 +67,11 @@ p {
 }
 
 #whitec {
-  padding-right: 6em;
+  padding-right: 5em;
 }
 
 #blackc {
-  padding-left: 6em;
+  padding-left: 5em;
 }
 
 #arrows{
@@ -85,3 +85,4 @@ p {
 #blackArrow {
   padding-left: 15em;
 }
+

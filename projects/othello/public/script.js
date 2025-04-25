@@ -2,6 +2,9 @@ const whiteCounter = document.querySelector("#scoreCounter1");
 const blackCounter = document.querySelector("#scoreCounter2");
 const whiteTurn = document.querySelector("#whiteArrow");
 const blackTurn = document.querySelector("#blackArrow");
+const gameOn = document.querySelector("#game");
+let blackScore = 0;
+let whiteScore = 0;
 
 const whosTurn = (turn) => {
   if (turn === "⚪️") {
@@ -20,6 +23,18 @@ const setMark = (tile, mark) => {
 
 const inBounds = (r, c) => {
   return r < othello.length && r >= 0 && c < othello.length && c >= 0;
+};
+
+const won = (othello) => {
+  if (whiteScore + blackScore === 63) {
+    if (whiteScore > blackScore) {
+      gameOn.innerText = "White Wins!!";
+    } else if (whiteScore === blackScore) {
+      gameOn.innerText = "Tie Game!!";
+    } else {
+      gameOn.innerText = "Black Wins!!";
+    }
+  }
 };
 
 const othello = [];
@@ -41,7 +56,9 @@ const getScore = (grid) => {
   }
   console.log(score);
   whiteCounter.innerText = score.white;
+  whiteScore = score.white;
   blackCounter.innerText = score.black;
+  blackScore = score.black;
 };
 
 const flipL = (tile, mark, tiles) => {
@@ -282,6 +299,7 @@ for (let r = 0; r < 8; r++) {
         setMark(tile, mark);
         whosTurn(mark);
         turn++;
+        won(othello);
         getScore(othello);
       }
     };
