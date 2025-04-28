@@ -5,7 +5,7 @@ const drawBackground = (horizon) => {
   drawFilledRect(0, horizon, width, height, 'white');
   drawLine(0, horizon, width, horizon, '#bbb');
 }
-drawBackground(horizon)
+
 
   // Draw the snowman
   const x = width / 2;
@@ -75,3 +75,4 @@ drawBackground(horizon)
 };
 
 drawPicture(height * 1, height * 0.9, height * 0.7);
+drawBackground(horizon)
