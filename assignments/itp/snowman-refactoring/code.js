@@ -1,10 +1,13 @@
-const drawPicture = (horizon, base, size) => {
-
 const drawBackground = (horizon) => {
   drawFilledRect(0, 0, width, horizon, '#ddeeff');
   drawFilledRect(0, horizon, width, height, 'white');
   drawLine(0, horizon, width, horizon, '#bbb');
 }
+
+const drawPicture = (horizon, base, size) => {
+
+
+drawBackground(horizon)
 
 
   // Draw the snowman
@@ -75,4 +78,3 @@ const drawBackground = (horizon) => {
 };
 
 drawPicture(height * 1, height * 0.9, height * 0.7);
-drawBackground(horizon)
