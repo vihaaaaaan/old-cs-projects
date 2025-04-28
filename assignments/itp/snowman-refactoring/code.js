@@ -21,7 +21,6 @@ const drawPicture = (horizon, base, size) => {
   const torsoY = headY + headSize / 2 + torsoSize / 2;
   const buttY = torsoY + torsoSize / 2 + buttSize / 2;
 
-
   // Draw the head
   const headRadius = headSize / 2;
   drawCircle(x, headY, headRadius + 2, "black", 3);
@@ -113,4 +112,4 @@ const drawPicture = (horizon, base, size) => {
   drawFilledCircle(x, buttY, buttRadius, "white", 3);
 };
 
-drawPicture(height * 1, height * 0.9, height * 0.7);
+drawPicture(height * 0.7, height * 0.9, height * 0.7);
