@@ -1,11 +1,9 @@
-const drawBackground = (horizon) => {
+const drawPicture = (horizon, base, size) => {
+
+  // Draw the background
   drawFilledRect(0, 0, width, horizon, '#ddeeff');
   drawFilledRect(0, horizon, width, height, 'white');
   drawLine(0, horizon, width, horizon, '#bbb');
-}
-
-const drawPicture = (horizon, base, size) => {
-drawBackground(horizon)
 
   // Draw the snowman
   const x = width / 2;
@@ -74,4 +72,4 @@ drawBackground(horizon)
   drawFilledCircle(x, buttY, buttRadius, 'white', 3);
 };
 
-drawPicture(height * 1, height * 0.9, height * 0.7);
+drawPicture(height * 0.7, height * 0.9, height * 0.7);
