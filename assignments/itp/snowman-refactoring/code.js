@@ -11,7 +11,6 @@ drawHead = (x, headY, headRadius) => {
 
 const drawPicture = (horizon, base, size) => {
   drawBackground(horizon);
-  drawHead(x, headY, headRadius);
 
   const x = width / 2;
   const proportions = [3, 4, 5];
@@ -26,6 +25,8 @@ const drawPicture = (horizon, base, size) => {
   const torsoY = headY + headSize / 2 + torsoSize / 2;
   const buttY = torsoY + torsoSize / 2 + buttSize / 2;
   const headRadius = headSize / 2;
+
+  drawHead(x, headY, headRadius);
 
   // Draw the eyes
   const eyeSpacing = headRadius * 0.25;
