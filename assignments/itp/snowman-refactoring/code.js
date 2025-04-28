@@ -1,7 +1,7 @@
 const drawPicture = (horizon, base, size) => {
 
   // Draw the background
-  drawFilledRect(0, 0, width, horizon, '#ddeeff');
+  drawFilledRect(0, 0, width, horizon, '#0000ff');
   drawFilledRect(0, horizon, width, height, 'white');
   drawLine(0, horizon, width, horizon, '#bbb');
 
