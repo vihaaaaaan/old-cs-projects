@@ -1,5 +1,4 @@
-
-
+const drawPicture = (horizon, base, size) => {
 
 const drawBackground = (horizon) => {
   drawFilledRect(0, 0, width, horizon, '#ddeeff');
