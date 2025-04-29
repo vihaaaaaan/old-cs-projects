@@ -94,8 +94,9 @@ const drawButt = (x, buttY, buttRadius) => {
 };
 
 const beachSign = (x) => {
-  drawFilledRect(x/2, x/2-10, torsoY, torsoY+10)
+  drawFilledRect(x/2, x/2-10, torsoY, torsoY+10, "black")
 }
+
 
 const drawPicture = (horizon, base, size) => {
   const x = width / 2;
@@ -119,6 +120,7 @@ const drawPicture = (horizon, base, size) => {
   const torsoRadius = torsoSize / 2;
   const buttRadius = buttSize / 2;
 
+
   drawBackground(horizon);
   drawHead(x, headY, headRadius);
   drawEyes(eyeSpacing, headY, x);
@@ -129,6 +131,7 @@ const drawPicture = (horizon, base, size) => {
   drawArms(torsoRadius, x, torsoY);
   drawButtons(x, torsoY, torsoRadius);
   drawButt(x, buttY, buttRadius);
+  beachSign(x)
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
