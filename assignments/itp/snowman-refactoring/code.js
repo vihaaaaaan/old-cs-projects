@@ -15,7 +15,7 @@ const drawEyes = (eyeSpacing, headY, x) => {
 };
 
 const drawNose = (x, noseLength, headY) => {
-    drawFilledTriangle(
+  drawFilledTriangle(
     x,
     headY,
     x + noseLength,
@@ -24,10 +24,10 @@ const drawNose = (x, noseLength, headY) => {
     headY + noseLength * 0.3,
     "orange",
   );
-}
+};
 
-const drawMouth = (headY, headRadius,x) => {
-    for (let i = 0; i < 5; i++) {
+const drawMouth = (headY, headRadius, x) => {
+  for (let i = 0; i < 5; i++) {
     const dy = -2 * 2.1 ** Math.abs(i - 2);
     drawFilledCircle(
       x - (i - 2.3) * headRadius * 0.21,
@@ -36,6 +36,17 @@ const drawMouth = (headY, headRadius,x) => {
       "black",
     );
   }
+};
+
+const drawHat = (brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x) => {
+ drawFilledRect(x - brimWidth / 2, brimTop, brimWidth, brimHeight, "black");
+  drawFilledRect(
+    x - hatWidth / 2,
+    brimTop - hatHeight,
+    hatWidth,
+    hatHeight,
+    "black",
+  );
 }
 
 const drawPicture = (horizon, base, size) => {
@@ -55,28 +66,19 @@ const drawPicture = (horizon, base, size) => {
   const eyeSpacing = headRadius * 0.25;
   const noseLength = headRadius * 0.8;
 
-  drawBackground(horizon);
-  drawHead(x, headY, headRadius);
-  drawEyes(eyeSpacing, headY, x);
-drawNose(x, noseLength, headY)
-drawMouth(headY, headRadius,x)
-
-
-
-  // Draw the hat
   const brimTop = headY - headRadius * 0.9;
   const brimWidth = headRadius * 2.25;
   const brimHeight = brimWidth * 0.08;
   const hatWidth = brimWidth * 0.7;
   const hatHeight = headRadius * 1.25;
-  drawFilledRect(x - brimWidth / 2, brimTop, brimWidth, brimHeight, "black");
-  drawFilledRect(
-    x - hatWidth / 2,
-    brimTop - hatHeight,
-    hatWidth,
-    hatHeight,
-    "black",
-  );
+
+  drawBackground(horizon);
+  drawHead(x, headY, headRadius);
+  drawEyes(eyeSpacing, headY, x);
+  drawNose(x, noseLength, headY);
+  drawMouth(headY, headRadius, x);
+drawHat(brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x)
+
 
   // Draw the torso
   const torsoRadius = torsoSize / 2;
