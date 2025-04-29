@@ -1,6 +1,6 @@
 const drawBackground = (horizon) => {
   drawFilledRect(0, 0, width, horizon, "#9fcefc");
-  drawFilledRect(0, horizon, width, height, "white");
+  drawFilledRect(0, horizon, width, height, "#fcba03");
   drawLine(0, horizon, width, horizon, "#fcba03");
 };
 
