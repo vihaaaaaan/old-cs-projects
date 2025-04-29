@@ -77,6 +77,17 @@ const drawArms = (torsoRadius, x, torsoY) => {
   );
 }
 
+const drawButtons = (x, torsoY, torsoRadius) => {
+    for (let i = 0; i < 3; i++) {
+    drawFilledCircle(
+      x,
+      torsoY - torsoRadius * 0.5 + i * torsoRadius * 0.5,
+      4,
+      "black",
+    );
+  }
+}
+
 const drawPicture = (horizon, base, size) => {
   const x = width / 2;
   const proportions = [3, 4, 5];
@@ -106,20 +117,12 @@ const drawPicture = (horizon, base, size) => {
 drawHat(brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x)
 drawTorso(x, torsoY, torsoRadius)
 drawArms(torsoRadius, x, torsoY)
+drawButtons(x, torsoY, torsoRadius)
 
 
-  // Draw the arms
 
 
-  // Draw the buttons
-  for (let i = 0; i < 3; i++) {
-    drawFilledCircle(
-      x,
-      torsoY - torsoRadius * 0.5 + i * torsoRadius * 0.5,
-      4,
-      "black",
-    );
-  }
+
 
   // Draw the butt
   const buttRadius = buttSize / 2;
