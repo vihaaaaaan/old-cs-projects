@@ -54,6 +54,29 @@ const drawTorso = (x, torsoY, torsoRadius) => {
   drawFilledCircle(x, torsoY, torsoRadius, "white", 3);
 }
 
+const drawArms = (torsoRadius, x, torsoY) => {
+    let x1 = x + torsoRadius * 0.6;
+  let x2 = x + torsoRadius * 2.35;
+  drawLine(
+    x1,
+    torsoY - torsoRadius * 0.25,
+    x2,
+    torsoY - torsoRadius * 0.85,
+    "black",
+    3,
+  );
+  x1 = x + torsoRadius * 0.6 * -1;
+  x2 = x + torsoRadius * 2.35 * -1;
+  drawLine(
+    x1,
+    torsoY - torsoRadius * 0.25,
+    x2,
+    torsoY - torsoRadius * 0.85,
+    "black",
+    3,
+  );
+}
+
 const drawPicture = (horizon, base, size) => {
   const x = width / 2;
   const proportions = [3, 4, 5];
@@ -82,30 +105,11 @@ const drawPicture = (horizon, base, size) => {
   drawMouth(headY, headRadius, x);
 drawHat(brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x)
 drawTorso(x, torsoY, torsoRadius)
-
+drawArms(torsoRadius, x, torsoY)
 
 
   // Draw the arms
-  let x1 = x + torsoRadius * 0.6;
-  let x2 = x + torsoRadius * 2.35;
-  drawLine(
-    x1,
-    torsoY - torsoRadius * 0.25,
-    x2,
-    torsoY - torsoRadius * 0.85,
-    "black",
-    3,
-  );
-  x1 = x + torsoRadius * 0.6 * -1;
-  x2 = x + torsoRadius * 2.35 * -1;
-  drawLine(
-    x1,
-    torsoY - torsoRadius * 0.25,
-    x2,
-    torsoY - torsoRadius * 0.85,
-    "black",
-    3,
-  );
+
 
   // Draw the buttons
   for (let i = 0; i < 3; i++) {
