@@ -51,7 +51,7 @@ const drawHat = (brimTop, brimWidth, brimHeight, hatWidth, hatHeight, x) => {
 
 const drawTorso = (x, torsoY, torsoRadius) => {
   drawCircle(x, torsoY, torsoRadius + 2, "black", 3);
-  drawFilledCircle(x, torsoY, torsoRadius, "white", 3);
+  drawFilledCircle(x, torsoY, torsoRadius, "#09ba24", 3);
 };
 
 const drawArms = (torsoRadius, x, torsoY) => {
