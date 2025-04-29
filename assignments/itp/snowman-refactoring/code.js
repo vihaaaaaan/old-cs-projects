@@ -90,7 +90,7 @@ const drawButtons = (x, torsoY, torsoRadius) => {
 
 const drawButt = (x, buttY, buttRadius) => {
   drawCircle(x, buttY, buttRadius + 2, "black", 3);
-  drawFilledCircle(x, buttY, buttRadius, "blue", 3);
+  drawFilledCircle(x, buttY, buttRadius, "white", 3);
 };
 
 const drawPicture = (horizon, base, size) => {
@@ -124,7 +124,7 @@ const drawPicture = (horizon, base, size) => {
   drawTorso(x, torsoY, torsoRadius);
   drawArms(torsoRadius, x, torsoY);
   drawButtons(x, torsoY, torsoRadius);
-  drawButt = (x, buttY, buttRadius);
+  drawButt(x, buttY, buttRadius);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
