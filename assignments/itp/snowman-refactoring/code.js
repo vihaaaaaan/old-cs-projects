@@ -6,7 +6,7 @@ const drawBackground = (horizon) => {
 
 const drawHead = (x, headY, headRadius) => {
   drawCircle(x, headY, headRadius + 2, "black", 3);
-  drawFilledCircle(x, headY, headRadius, "white", 3);
+  drawFilledCircle(x, headY, headRadius, "#09ba24", 3);
 };
 
 const drawEyes = (eyeSpacing, headY, x) => {
