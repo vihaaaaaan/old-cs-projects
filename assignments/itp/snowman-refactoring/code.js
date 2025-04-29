@@ -126,38 +126,6 @@ const drawSnowman = (size, base,x) => {
   drawButt(x, buttY, buttRadius);
 };
 
-const drawSnowman2 = (size, base,x) => {
-
-  const proportions = [3, 4, 5];
-  const [headP, torsoP, buttP] = proportions;
-  const total = proportions.reduce((tot, p) => tot + p, 0);
-  const headSize = size * (headP / total);
-  const torsoSize = size * (torsoP / total);
-  const buttSize = size * (buttP / total);
-  const headY = base - size + headSize / 2;
-  const torsoY = headY + headSize / 2 + torsoSize / 2;
-  const buttY = torsoY + torsoSize / 2 + buttSize / 2;
-  const headRadius = headSize / 2;
-  const eyeSpacing = headRadius * 0.25;
-  const noseLength = headRadius * 0.8;
-  const brimTop = headY - headRadius * 0.9;
-  const brimWidth = headRadius * 2.25;
-  const brimHeight = brimWidth * 0.08;
-  const hatWidth = brimWidth * 0.7;
-  const hatHeight = headRadius * 1.25;
-  const torsoRadius = torsoSize / 2;
-  const buttRadius = buttSize / 2;
-
-  drawHead(x, headY, headRadius);
-  drawEyes(eyeSpacing, headY, x);
-  drawNose(x, noseLength, headY);
-  drawMouth(headY, headRadius, x);
-  drawHat(brimTop, brimWidth, brimHeight, hatWidth, hatHeight, x);
-  drawTorso(x, torsoY, torsoRadius);
-  drawArms(torsoRadius, x, torsoY);
-  drawButtons(x, torsoY, torsoRadius);
-  drawButt(x, buttY, buttRadius);
-};
 
 const drawPicture = (horizon, base, size) => {
   const x=width/2
