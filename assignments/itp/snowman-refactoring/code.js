@@ -38,8 +38,8 @@ const drawMouth = (headY, headRadius, x) => {
   }
 };
 
-const drawHat = (brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x) => {
- drawFilledRect(x - brimWidth / 2, brimTop, brimWidth, brimHeight, "black");
+const drawHat = (brimTop, brimWidth, brimHeight, hatWidth, hatHeight, x) => {
+  drawFilledRect(x - brimWidth / 2, brimTop, brimWidth, brimHeight, "black");
   drawFilledRect(
     x - hatWidth / 2,
     brimTop - hatHeight,
@@ -47,15 +47,15 @@ const drawHat = (brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x) => {
     hatHeight,
     "black",
   );
-}
+};
 
 const drawTorso = (x, torsoY, torsoRadius) => {
   drawCircle(x, torsoY, torsoRadius + 2, "black", 3);
   drawFilledCircle(x, torsoY, torsoRadius, "white", 3);
-}
+};
 
 const drawArms = (torsoRadius, x, torsoY) => {
-    let x1 = x + torsoRadius * 0.6;
+  let x1 = x + torsoRadius * 0.6;
   let x2 = x + torsoRadius * 2.35;
   drawLine(
     x1,
@@ -75,10 +75,10 @@ const drawArms = (torsoRadius, x, torsoY) => {
     "black",
     3,
   );
-}
+};
 
 const drawButtons = (x, torsoY, torsoRadius) => {
-    for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < 3; i++) {
     drawFilledCircle(
       x,
       torsoY - torsoRadius * 0.5 + i * torsoRadius * 0.5,
@@ -86,7 +86,12 @@ const drawButtons = (x, torsoY, torsoRadius) => {
       "black",
     );
   }
-}
+};
+
+const drawButt = (x, buttY, buttRadius) => {
+  drawCircle(x, buttY, buttRadius + 2, "black", 3);
+  drawFilledCircle(x, buttY, buttRadius, "white", 3);
+};
 
 const drawPicture = (horizon, base, size) => {
   const x = width / 2;
@@ -108,26 +113,18 @@ const drawPicture = (horizon, base, size) => {
   const hatWidth = brimWidth * 0.7;
   const hatHeight = headRadius * 1.25;
   const torsoRadius = torsoSize / 2;
+  const buttRadius = buttSize / 2;
 
   drawBackground(horizon);
   drawHead(x, headY, headRadius);
   drawEyes(eyeSpacing, headY, x);
   drawNose(x, noseLength, headY);
   drawMouth(headY, headRadius, x);
-drawHat(brimTop, brimWidth, brimHeight, hatWidth, hatHeight,x)
-drawTorso(x, torsoY, torsoRadius)
-drawArms(torsoRadius, x, torsoY)
-drawButtons(x, torsoY, torsoRadius)
-
-
-
-
-
-
-  // Draw the butt
-  const buttRadius = buttSize / 2;
-  drawCircle(x, buttY, buttRadius + 2, "black", 3);
-  drawFilledCircle(x, buttY, buttRadius, "white", 3);
+  drawHat(brimTop, brimWidth, brimHeight, hatWidth, hatHeight, x);
+  drawTorso(x, torsoY, torsoRadius);
+  drawArms(torsoRadius, x, torsoY);
+  drawButtons(x, torsoY, torsoRadius);
+  drawButt = (x, buttY, buttRadius);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
