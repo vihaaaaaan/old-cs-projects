@@ -92,13 +92,7 @@ const drawButt = (x, buttY, buttRadius) => {
   drawCircle(x, buttY, buttRadius + 2, "black", 3);
   drawFilledCircle(x, buttY, buttRadius, "#09ba24", 3);
 };
-
-const beachSign = (x) => {
-  drawFilledRect(x/2, x/2-10, torsoY, torsoY+10, "black")
-}
-
-
-const drawPicture = (horizon, base, size) => {
+const drawSnowman = (size) => {
   const x = width / 2;
   const proportions = [3, 4, 5];
   const [headP, torsoP, buttP] = proportions;
@@ -120,8 +114,6 @@ const drawPicture = (horizon, base, size) => {
   const torsoRadius = torsoSize / 2;
   const buttRadius = buttSize / 2;
 
-
-  drawBackground(horizon);
   drawHead(x, headY, headRadius);
   drawEyes(eyeSpacing, headY, x);
   drawNose(x, noseLength, headY);
@@ -131,7 +123,11 @@ const drawPicture = (horizon, base, size) => {
   drawArms(torsoRadius, x, torsoY);
   drawButtons(x, torsoY, torsoRadius);
   drawButt(x, buttY, buttRadius);
-  beachSign(x)
+};
+
+const drawPicture = (horizon, base, size) => {
+  drawBackground(horizon);
+  drawSnowman(size);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
