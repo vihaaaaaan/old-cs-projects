@@ -9,8 +9,13 @@ const drawHead = (x, headY, headRadius) => {
   drawFilledCircle(x, headY, headRadius, "white", 3);
 };
 
+const drawEyes = (eyeSpacing, headY, x) => {
+    drawFilledCircle(x - eyeSpacing, headY - eyeSpacing, 4, "black");
+  drawFilledCircle(x + eyeSpacing, headY - eyeSpacing, 4, "black");
+}
+
 const drawPicture = (horizon, base, size) => {
-  drawBackground(horizon);
+
 
   const x = width / 2;
   const proportions = [3, 4, 5];
@@ -25,13 +30,14 @@ const drawPicture = (horizon, base, size) => {
   const torsoY = headY + headSize / 2 + torsoSize / 2;
   const buttY = torsoY + torsoSize / 2 + buttSize / 2;
   const headRadius = headSize / 2;
-
-  drawHead(x, headY, headRadius);
-
-  // Draw the eyes
   const eyeSpacing = headRadius * 0.25;
-  drawFilledCircle(x - eyeSpacing, headY - eyeSpacing, 4, "black");
-  drawFilledCircle(x + eyeSpacing, headY - eyeSpacing, 4, "black");
+
+  drawBackground(horizon);
+  drawHead(x, headY, headRadius);
+drawEyes(eyeSpacing, headY, x)
+  // Draw the eyes
+
+
 
   // Draw the nose
   const noseLength = headRadius * 0.8;
