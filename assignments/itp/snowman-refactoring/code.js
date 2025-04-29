@@ -26,18 +26,6 @@ const drawNose = (x, noseLength, headY) => {
   );
 }
 
-const drawMouth = (headY, headRadius) => {
-    for (let i = 0; i < 5; i++) {
-    const dy = -2 * 2.1 ** Math.abs(i - 2);
-    drawFilledCircle(
-      x - (i - 2.3) * headRadius * 0.21,
-      headY + headRadius * 0.65 + dy,
-      4,
-      "black",
-    );
-  }
-}
-
 const drawPicture = (horizon, base, size) => {
   const x = width / 2;
   const proportions = [3, 4, 5];
@@ -59,9 +47,27 @@ const drawPicture = (horizon, base, size) => {
   drawHead(x, headY, headRadius);
   drawEyes(eyeSpacing, headY, x);
 drawNose(x, noseLength, headY)
-drawMouth(headY, headRadius)
 
+  drawFilledTriangle(
+    x,
+    headY,
+    x + noseLength,
+    headY + noseLength * 0.2,
+    x,
+    headY + noseLength * 0.3,
+    "orange",
+  );
 
+  // Draw the mouth
+  for (let i = 0; i < 5; i++) {
+    const dy = -2 * 2.1 ** Math.abs(i - 2);
+    drawFilledCircle(
+      x - (i - 2.3) * headRadius * 0.21,
+      headY + headRadius * 0.65 + dy,
+      4,
+      "black",
+    );
+  }
 
   // Draw the hat
   const brimTop = headY - headRadius * 0.9;
