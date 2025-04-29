@@ -126,7 +126,7 @@ const drawSnowman = (size, base,x) => {
   drawButt(x, buttY, buttRadius);
 };
 
-const drawSnowman = (size, base,x) => {
+const drawSnowman2 = (size, base,x) => {
 
   const proportions = [3, 4, 5];
   const [headP, torsoP, buttP] = proportions;
