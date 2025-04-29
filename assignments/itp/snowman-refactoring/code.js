@@ -93,6 +93,10 @@ const drawButt = (x, buttY, buttRadius) => {
   drawFilledCircle(x, buttY, buttRadius, "#09ba24", 3);
 };
 
+const beachSign = (x) => {
+  drawFilledRect(x/2, x/2-10, torsoY, torsoY+10)
+}
+
 const drawPicture = (horizon, base, size) => {
   const x = width / 2;
   const proportions = [3, 4, 5];
