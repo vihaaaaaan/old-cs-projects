@@ -4,7 +4,7 @@ const drawBackground = (horizon) => {
   drawLine(0, horizon, width, horizon, "#bbb");
 };
 
-drawHead = (x, headY, headRadius) => {
+const drawHead = (x, headY, headRadius) => {
   drawCircle(x, headY, headRadius + 2, "black", 3);
   drawFilledCircle(x, headY, headRadius, "white", 3);
 };
