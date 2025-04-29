@@ -48,15 +48,7 @@ const drawPicture = (horizon, base, size) => {
   drawEyes(eyeSpacing, headY, x);
 drawNose(x, noseLength, headY)
 
-  drawFilledTriangle(
-    x,
-    headY,
-    x + noseLength,
-    headY + noseLength * 0.2,
-    x,
-    headY + noseLength * 0.3,
-    "orange",
-  );
+
 
   // Draw the mouth
   for (let i = 0; i < 5; i++) {
