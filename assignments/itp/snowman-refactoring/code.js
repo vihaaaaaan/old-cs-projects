@@ -129,7 +129,7 @@ const drawPicture = (horizon, base, size) => {
   drawBackground(horizon);
   drawSnowman(size, base, width * 0.75);
   drawSnowman(size, base, width * 0.25);
-  drawSnowman(size/1.25, base, width * 0.5);
+  drawSnowman(size/0.9, base, width * 0.5);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
