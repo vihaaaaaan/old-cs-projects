@@ -93,8 +93,7 @@ const drawButt = (x, buttY, buttRadius) => {
   drawFilledCircle(x, buttY, buttRadius, "#09ba24", 3);
 };
 
-const drawSnowman = (size, base,x) => {
-
+const drawSnowman = (size, base, x) => {
   const proportions = [3, 4, 5];
   const [headP, torsoP, buttP] = proportions;
   const total = proportions.reduce((tot, p) => tot + p, 0);
@@ -126,12 +125,11 @@ const drawSnowman = (size, base,x) => {
   drawButt(x, buttY, buttRadius);
 };
 
-
 const drawPicture = (horizon, base, size) => {
   drawBackground(horizon);
-  drawSnowman(size, base,width*0.75);
-  drawSnowman(size, base,width*0.25)
-    drawSnowman(size, base,width*0.5)
+  drawSnowman(size, base, width * 0.75);
+  drawSnowman(size, base, width * 0.25);
+  drawSnowman(size/2, base, width * 0.5);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
