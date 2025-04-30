@@ -94,7 +94,7 @@ const drawButt = (x, buttY, buttRadius) => {
 };
 
 const drawSnowman = (size, base, x) => {
-  const proportions = [3, 4, 5];
+  const proportions = [, 4, 5];
   const [headP, torsoP, buttP] = proportions;
   const total = proportions.reduce((tot, p) => tot + p, 0);
   const headSize = size * (headP / total);
@@ -127,10 +127,10 @@ const drawSnowman = (size, base, x) => {
 
 const drawPicture = (horizon, base, size) => {
   drawBackground(horizon);
-  drawSnowman(size/0.9, base, width * 0.8);
-  drawSnowman(size/1, base, width * 0.6);
-  drawSnowman(size/1.1, base, width * 0.4);
-    drawSnowman(size/1.2, base, width * 0.2);
+  drawSnowman(size / 0.9, base, width * 0.8);
+  drawSnowman(size / 1, base, width * 0.6);
+  drawSnowman(size / 1.1, base, width * 0.4);
+  drawSnowman(size / 1.2, base, width * 0.2);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
