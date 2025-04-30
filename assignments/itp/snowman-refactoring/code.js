@@ -130,7 +130,6 @@ const drawPicture = (horizon, base, size) => {
   drawSnowman(size, base, width * 0.75);
   drawSnowman(size, base, width * 0.25);
   drawSnowman(size/1.25, base, width * 0.5);
-    drawSnowman(size/3, base, width * 0.67);
 };
 
 drawPicture(height * 0.7, height * 0.9, height * 0.7);
