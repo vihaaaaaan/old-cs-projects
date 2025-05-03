@@ -82,41 +82,16 @@ const drawBigCloud = (x, y, bigCloudSize) => {
   );
 };
 
-const drawPicture = (horizon) => {
-  const sunSize = 100;
-  const sunRays = 6;
-  const sunRayProportion = 2;
-  const sunRayWidth = 7;
-  const smallCloudSize = 25;
-  const bigCloudSize = 35;
-  const numTrees = 5;
-  const trunkWidth = 20;
-  const trunkHeight = 55;
-  const leavesRadius = 40;
-  const minApples = 5;
-  const maxApples = 8;
-  const appleRadius = 6;
-  const startAngle = (Math.PI / 2) * 0.023;
-  const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
-  let x = width * 0.1;
-  let y = height * 0.2;
-  const gap = width / (numTrees + 1);
-  const treeBaseY = horizon * 1.1;
-  
-  drawSky(horizon);
-
-  drawGround(horizon);
-
-  drawSun(sunSize);
-
-  drawSunRays(sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion);
-
-  drawSmallCloud(x, y, smallCloudSize);
-
-  drawBigCloud(x, y, bigCloudSize);
-
-  // Draw trees
-
+const drawTrees = (
+  trunkWidth,
+  trunkHeight,
+  leavesRadius,
+  minApples,
+  maxApples,
+  appleRadius,
+  gap,
+  treeBaseY,
+) => {
   for (let i = 0; i < numTrees; i++) {
     // Draw one tree
     const treeBaseX = (i + 1) * gap;
@@ -159,6 +134,51 @@ const drawPicture = (horizon) => {
       );
     }
   }
+};
+
+const drawPicture = (horizon) => {
+  const sunSize = 100;
+  const sunRays = 6;
+  const sunRayProportion = 2;
+  const sunRayWidth = 7;
+  const smallCloudSize = 25;
+  const bigCloudSize = 35;
+  const numTrees = 5;
+  const trunkWidth = 20;
+  const trunkHeight = 55;
+  const leavesRadius = 40;
+  const minApples = 5;
+  const maxApples = 8;
+  const appleRadius = 6;
+  const startAngle = (Math.PI / 2) * 0.023;
+  const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
+  let x = width * 0.1;
+  let y = height * 0.2;
+  const gap = width / (numTrees + 1);
+  const treeBaseY = horizon * 1.1;
+
+  drawSky(horizon);
+
+  drawGround(horizon);
+
+  drawSun(sunSize);
+
+  drawSunRays(sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion);
+
+  drawSmallCloud(x, y, smallCloudSize);
+
+  drawBigCloud(x, y, bigCloudSize);
+
+  drawTrees(
+    trunkWidth,
+    trunkHeight,
+    leavesRadius,
+    minApples,
+    maxApples,
+    appleRadius,
+    gap,
+    treeBaseY,
+  );
 };
 
 drawPicture(height * 0.78);
