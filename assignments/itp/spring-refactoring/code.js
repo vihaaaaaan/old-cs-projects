@@ -56,7 +56,6 @@ const drawSmallCloud = (x, y, smallCloudSize) => {
     smallCloudSize,
     "white",
   );
-
   drawFilledCircle(
     x + smallCloudSize * 1.25,
     y + smallCloudSize * 0.5,
@@ -115,8 +114,7 @@ const drawPicture = (horizon) => {
   drawBigCloud(x, y, bigCloudSize);
 
   // Draw trees
-  const gap = width / (numTrees + 1);
-  const treeBaseY = horizon * 1.1;
+
   for (let i = 0; i < numTrees; i++) {
     // Draw one tree
     const treeBaseX = (i + 1) * gap;
