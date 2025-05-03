@@ -112,7 +112,7 @@ const drawPicture = (horizon) => {
 
   drawSmallCloud(x, y, smallCloudSize);
 
-  drawBigCloud = (x, y, bigCloudSize);
+  drawBigCloud(x, y, bigCloudSize);
 
   // Draw trees
   const gap = width / (numTrees + 1);
