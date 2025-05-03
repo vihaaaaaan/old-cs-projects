@@ -29,8 +29,11 @@ const drawSun = (sunSize) => {
   drawFilledCircle(width, 0, sunSize, "yellow");
 };
 
-const drawSunRays = (sunRays, x2, y2, sunRayWidth) => {
+const drawSunRays = (sunRays, sunRayWidth) => {
   for (let i = 0; i < sunRays; i++) {
+    const angle = startAngle + Math.PI + i * r;
+    const x2 = width + sunSize * sunRayProportion * Math.cos(angle);
+    const y2 = 0 - sunSize * sunRayProportion * Math.sin(angle);
     drawLine(width, 0, x2, y2, "yellow", sunRayWidth);
   }
 };
@@ -51,9 +54,6 @@ const drawPicture = (horizon) => {
   const appleRadius = 6;
   const startAngle = (Math.PI / 2) * 0.023;
   const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
-  const angle = startAngle + Math.PI + i * r;
-  const x2 = width + sunSize * sunRayProportion * Math.cos(angle);
-  const y2 = 0 - sunSize * sunRayProportion * Math.sin(angle);
 
   drawSky(horizon);
 
@@ -61,7 +61,7 @@ const drawPicture = (horizon) => {
 
   drawSun(sunSize);
 
-  drawSunRays(sunRays, x2, y2, sunRayWidth)
+  drawSunRays(sunRays, sunRayWidth);
 
   // Draw small cloud
   let x = width * 0.1;
