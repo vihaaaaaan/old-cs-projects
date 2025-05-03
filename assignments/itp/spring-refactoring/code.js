@@ -22,6 +22,10 @@ const drawSky = (horizon) => {
   drawFilledRect(0, 0, width, horizon, "skyblue");
 }
 
+const drawGround = (horizon) => {
+  drawFilledRect(0, horizon, width, horizon, "green");
+}
+
 const drawPicture = (horizon) => {
   const sunSize = 100;
   const sunRays = 6;
@@ -37,10 +41,9 @@ const drawPicture = (horizon) => {
   const maxApples = 8;
   const appleRadius = 6;
 
-drawSky(horizon)
+  drawSky(horizon)
 
-  // Draw ground
-  drawFilledRect(0, horizon, width, horizon, "green");
+  drawGround(horizon)
 
   // Draw the sun. The sun is always at top right and the way we draw the rays
   // depends on that.
