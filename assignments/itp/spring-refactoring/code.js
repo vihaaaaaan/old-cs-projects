@@ -100,7 +100,9 @@ const drawPicture = (horizon) => {
   const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
   let x = width * 0.1;
   let y = height * 0.2;
-
+  const gap = width / (numTrees + 1);
+  const treeBaseY = horizon * 1.1;
+  
   drawSky(horizon);
 
   drawGround(horizon);
