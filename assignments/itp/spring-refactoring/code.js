@@ -26,6 +26,10 @@ const drawGround = (horizon) => {
   drawFilledRect(0, horizon, width, horizon, "green");
 }
 
+const drawSun = (sunSize) => {
+  drawFilledCircle(width, 0, sunSize, "yellow");
+}
+
 const drawPicture = (horizon) => {
   const sunSize = 100;
   const sunRays = 6;
@@ -45,9 +49,7 @@ const drawPicture = (horizon) => {
 
   drawGround(horizon)
 
-  // Draw the sun. The sun is always at top right and the way we draw the rays
-  // depends on that.
-  drawFilledCircle(width, 0, sunSize, "yellow");
+  drawSun(sunSize)
 
   // Draw the sun's rays.
   const startAngle = (Math.PI / 2) * 0.023;
