@@ -17,6 +17,11 @@
 //    defined.
 //
 
+
+const drawSky = (horizon) => {
+  drawFilledRect(0, 0, width, horizon, "skyblue");
+}
+
 const drawPicture = (horizon) => {
   const sunSize = 100;
   const sunRays = 6;
@@ -32,8 +37,7 @@ const drawPicture = (horizon) => {
   const maxApples = 8;
   const appleRadius = 6;
 
-  // Draw sky
-  drawFilledRect(0, 0, width, horizon, "skyblue");
+drawSky(horizon)
 
   // Draw ground
   drawFilledRect(0, horizon, width, horizon, "green");
