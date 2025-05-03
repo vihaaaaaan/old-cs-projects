@@ -91,6 +91,7 @@ const drawTrees = (
   appleRadius,
   gap,
   treeBaseY,
+  numTrees
 ) => {
   for (let i = 0; i < numTrees; i++) {
     // Draw one tree
@@ -178,6 +179,7 @@ const drawPicture = (horizon) => {
     appleRadius,
     gap,
     treeBaseY,
+    numTrees
   );
 };
 
