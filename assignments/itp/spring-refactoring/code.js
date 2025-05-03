@@ -17,26 +17,10 @@
 //    defined.
 //
 
+
 const drawSky = (horizon) => {
   drawFilledRect(0, 0, width, horizon, "skyblue");
-};
-
-const drawGround = (horizon) => {
-  drawFilledRect(0, horizon, width, horizon, "green");
-};
-
-const drawSun = (sunSize) => {
-  drawFilledCircle(width, 0, sunSize, "yellow");
-};
-
-const drawSunRays = (sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion) => {
-  for (let i = 0; i < sunRays; i++) {
-    const angle = startAngle + Math.PI + i * r;
-    const x2 = width + sunSize * sunRayProportion * Math.cos(angle);
-    const y2 = 0 - sunSize * sunRayProportion * Math.sin(angle);
-    drawLine(width, 0, x2, y2, "yellow", sunRayWidth);
-  }
-};
+}
 
 const drawPicture = (horizon) => {
   const sunSize = 100;
@@ -52,16 +36,25 @@ const drawPicture = (horizon) => {
   const minApples = 5;
   const maxApples = 8;
   const appleRadius = 6;
+
+drawSky(horizon)
+
+  // Draw ground
+  drawFilledRect(0, horizon, width, horizon, "green");
+
+  // Draw the sun. The sun is always at top right and the way we draw the rays
+  // depends on that.
+  drawFilledCircle(width, 0, sunSize, "yellow");
+
+  // Draw the sun's rays.
   const startAngle = (Math.PI / 2) * 0.023;
   const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
-
-  drawSky(horizon);
-
-  drawGround(horizon);
-
-  drawSun(sunSize);
-
-  drawSunRays(sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion);
+  for (let i = 0; i < sunRays; i++) {
+    const angle = startAngle + Math.PI + i * r;
+    const x2 = width + sunSize * sunRayProportion * Math.cos(angle);
+    const y2 = 0 - sunSize * sunRayProportion * Math.sin(angle);
+    drawLine(width, 0, x2, y2, "yellow", sunRayWidth);
+  }
 
   // Draw small cloud
   let x = width * 0.1;
