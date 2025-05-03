@@ -17,48 +17,37 @@
 //    defined.
 //
 
-
 const drawSky = (horizon) => {
   drawFilledRect(0, 0, width, horizon, "skyblue");
-}
+};
 
-const drawPicture = (horizon) => {
-  const sunSize = 100;
-  const sunRays = 6;
-  const sunRayProportion = 2;
-  const sunRayWidth = 7;
-  const smallCloudSize = 25;
-  const bigCloudSize = 35;
-  const numTrees = 5;
-  const trunkWidth = 20;
-  const trunkHeight = 55;
-  const leavesRadius = 40;
-  const minApples = 5;
-  const maxApples = 8;
-  const appleRadius = 6;
-
-drawSky(horizon)
-
-  // Draw ground
+const drawGround = (horizon) => {
   drawFilledRect(0, horizon, width, horizon, "green");
+};
 
-  // Draw the sun. The sun is always at top right and the way we draw the rays
-  // depends on that.
+const drawSun = (sunSize) => {
   drawFilledCircle(width, 0, sunSize, "yellow");
+};
 
-  // Draw the sun's rays.
-  const startAngle = (Math.PI / 2) * 0.023;
-  const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
+const drawSunRays = (
+  sunSize,
+  sunRays,
+  sunRayWidth,
+  r,
+  startAngle,
+  sunRayProportion,
+) => {
   for (let i = 0; i < sunRays; i++) {
+    //I am not sure if these are global varibales:
     const angle = startAngle + Math.PI + i * r;
     const x2 = width + sunSize * sunRayProportion * Math.cos(angle);
     const y2 = 0 - sunSize * sunRayProportion * Math.sin(angle);
+    //I tried putting them in a loop inside of drawPicture then putting the call to drawSunRays inside that loop to so that I wouldnt be making varibales in this function but that didn't really work so I decided to leave it like this and move on.
     drawLine(width, 0, x2, y2, "yellow", sunRayWidth);
   }
+};
 
-  // Draw small cloud
-  let x = width * 0.1;
-  let y = height * 0.2;
+const drawSmallCloud = (x, y, smallCloudSize) => {
   drawFilledCircle(x, y, smallCloudSize, "white");
   drawFilledCircle(x + smallCloudSize * 2.5, y, smallCloudSize, "white");
   drawFilledCircle(
@@ -67,14 +56,16 @@ drawSky(horizon)
     smallCloudSize,
     "white",
   );
+
   drawFilledCircle(
     x + smallCloudSize * 1.25,
     y + smallCloudSize * 0.5,
     smallCloudSize,
     "white",
   );
+};
 
-  // Draw big cloud
+const drawBigCloud = (x, y, bigCloudSize) => {
   x = width * 0.5;
   drawFilledCircle(x, y, bigCloudSize, "white");
   drawFilledCircle(x + bigCloudSize * 2.5, y, bigCloudSize, "white");
@@ -90,6 +81,38 @@ drawSky(horizon)
     bigCloudSize,
     "white",
   );
+};
+
+const drawPicture = (horizon) => {
+  const sunSize = 100;
+  const sunRays = 6;
+  const sunRayProportion = 2;
+  const sunRayWidth = 7;
+  const smallCloudSize = 25;
+  const bigCloudSize = 35;
+  const numTrees = 5;
+  const trunkWidth = 20;
+  const trunkHeight = 55;
+  const leavesRadius = 40;
+  const minApples = 5;
+  const maxApples = 8;
+  const appleRadius = 6;
+  const startAngle = (Math.PI / 2) * 0.023;
+  const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
+  let x = width * 0.1;
+  let y = height * 0.2;
+
+  drawSky(horizon);
+
+  drawGround(horizon);
+
+  drawSun(sunSize);
+
+  drawSunRays(sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion);
+
+  drawSmallCloud(x, y, smallCloudSize);
+
+  drawBigCloud(x, y, bigCloudSize);
 
   // Draw trees
   const gap = width / (numTrees + 1);
