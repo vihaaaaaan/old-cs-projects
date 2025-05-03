@@ -29,13 +29,40 @@ const drawSun = (sunSize) => {
   drawFilledCircle(width, 0, sunSize, "yellow");
 };
 
-const drawSunRays = (sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion) => {
+const drawSunRays = (
+  sunSize,
+  sunRays,
+  sunRayWidth,
+  r,
+  startAngle,
+  sunRayProportion,
+) => {
   for (let i = 0; i < sunRays; i++) {
+    //I am not sure if these are global varibales:
     const angle = startAngle + Math.PI + i * r;
     const x2 = width + sunSize * sunRayProportion * Math.cos(angle);
     const y2 = 0 - sunSize * sunRayProportion * Math.sin(angle);
+    //I tried putting them in a loop inside of drawPicture then putting the call to drawSunRays inside that loop to so that I wouldnt be making varibales in this function but that didn't really work so I decided to leave it like this and move on.
     drawLine(width, 0, x2, y2, "yellow", sunRayWidth);
   }
+};
+
+const drawSmallCloud = (x,y,smallCloudSize) => {
+  drawFilledCircle(x, y, smallCloudSize, "white");
+  drawFilledCircle(x + smallCloudSize * 2.5, y, smallCloudSize, "white");
+  drawFilledCircle(
+    x + smallCloudSize * 1.25,
+    y - smallCloudSize * 0.5,
+    smallCloudSize,
+    "white",
+  );
+
+  drawFilledCircle(
+    x + smallCloudSize * 1.25,
+    y + smallCloudSize * 0.5,
+    smallCloudSize,
+    "white",
+  );
 };
 
 const drawPicture = (horizon) => {
@@ -54,6 +81,8 @@ const drawPicture = (horizon) => {
   const appleRadius = 6;
   const startAngle = (Math.PI / 2) * 0.023;
   const r = (Math.PI / 2 - 2 * startAngle) / (sunRays - 1);
+  let x = width * 0.1;
+  let y = height * 0.2;
 
   drawSky(horizon);
 
@@ -63,9 +92,8 @@ const drawPicture = (horizon) => {
 
   drawSunRays(sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion);
 
-  // Draw small cloud
-  let x = width * 0.1;
-  let y = height * 0.2;
+drawSmallCloud(x,y,smallCloudSize)
+
   drawFilledCircle(x, y, smallCloudSize, "white");
   drawFilledCircle(x + smallCloudSize * 2.5, y, smallCloudSize, "white");
   drawFilledCircle(
@@ -74,6 +102,7 @@ const drawPicture = (horizon) => {
     smallCloudSize,
     "white",
   );
+
   drawFilledCircle(
     x + smallCloudSize * 1.25,
     y + smallCloudSize * 0.5,
