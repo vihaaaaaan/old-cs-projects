@@ -118,7 +118,7 @@ const drawTree = (
 ) => {
   let r = appleRadius;
 
-  drawTrunk(treeBaseX, treeBaseY, trunkHeight, trunkWidth);]
+  drawTrunk(treeBaseX, treeBaseY, trunkHeight, trunkWidth);
 
   drawLeaves(leavesX, leavesY, leavesRadius);
 
