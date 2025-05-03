@@ -82,6 +82,16 @@ const drawBigCloud = (x, y, bigCloudSize) => {
   );
 };
 
+const drawTrunk = (treeBaseX, treeBaseY, trunkHeight, trunkWidth) => {
+  drawFilledRect(
+    treeBaseX,
+    treeBaseY - trunkHeight,
+    trunkWidth,
+    trunkHeight,
+    "sienna",
+  );
+};
+
 const drawTree = (
   trunkWidth,
   trunkHeight,
@@ -93,15 +103,7 @@ const drawTree = (
   leavesY,
   numApples,
 ) => {
-  // Draw trunk
-  drawFilledRect(
-    treeBaseX,
-    treeBaseY - trunkHeight,
-    trunkWidth,
-    trunkHeight,
-    "sienna",
-  );
-
+  drawTrunk(treeBaseX, treeBaseY, trunkHeight, trunkWidth);
   // Draw leaves
   drawFilledCircle(leavesX, leavesY, leavesRadius, "forestgreen");
 
