@@ -92,6 +92,10 @@ const drawTrunk = (treeBaseX, treeBaseY, trunkHeight, trunkWidth) => {
   );
 };
 
+const drawLeaves = (leavesX, leavesY, leavesRadius) => {
+  drawFilledCircle(leavesX, leavesY, leavesRadius, "forestgreen");
+};
+
 const drawTree = (
   trunkWidth,
   trunkHeight,
@@ -104,8 +108,7 @@ const drawTree = (
   numApples,
 ) => {
   drawTrunk(treeBaseX, treeBaseY, trunkHeight, trunkWidth);
-  // Draw leaves
-  drawFilledCircle(leavesX, leavesY, leavesRadius, "forestgreen");
+  drawLeaves(leavesX, leavesY, leavesRadius);
 
   // Draw apples
   let r = appleRadius;
