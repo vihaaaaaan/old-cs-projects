@@ -82,7 +82,7 @@ const drawBigCloud = (x, y, bigCloudSize) => {
   );
 };
 
-const drawApples = (r) => {
+const drawApples = (r, leavesX, leavesY, numApples, leavesRadius, appleRadius) => {
   drawFilledCircle(
     leavesX + -r / 2 + Math.random() * r,
     leavesY + -r / 2 + Math.random() * r,
@@ -135,7 +135,7 @@ const drawTree = (
 
   drawLeaves(leavesX, leavesY, leavesRadius);
 
-  drawApples(r);
+  drawApples(r, leavesX, leavesY, numApples, leavesRadius, appleRadius)
 };
 
 const drawTrees = (
