@@ -82,6 +82,54 @@ const drawBigCloud = (x, y, bigCloudSize) => {
   );
 };
 
+const drawTree = (
+  trunkWidth,
+  trunkHeight,
+  leavesRadius,
+  minApples,
+  maxApples,
+  appleRadius,
+  treeBaseY,
+  treeBaseX,
+  leavesX,
+  leavesY,
+  numApples,
+) => {
+  // Draw trunk
+  drawFilledRect(
+    treeBaseX,
+    treeBaseY - trunkHeight,
+    trunkWidth,
+    trunkHeight,
+    "sienna",
+  );
+
+  // Draw leaves
+  drawFilledCircle(leavesX, leavesY, leavesRadius, "forestgreen");
+
+  // Draw apples
+  let r = appleRadius;
+  drawFilledCircle(
+    leavesX + -r / 2 + Math.random() * r,
+    leavesY + -r / 2 + Math.random() * r,
+    r,
+    "crimson",
+  );
+  for (let i = 0; i < numApples; i++) {
+    const angle = i * ((Math.PI * 2) / numApples);
+    const d =
+      leavesRadius - appleRadius * 1.25 - Math.random() * appleRadius * 2;
+    const ax = leavesX + d * Math.cos(angle);
+    const ay = leavesY + d * Math.sin(angle);
+    drawFilledCircle(
+      ax + -r / 2 + Math.random() * r,
+      ay + -r / 2 + Math.random() * r,
+      r,
+      "crimson",
+    );
+  }
+};
+
 const drawTrees = (
   trunkWidth,
   trunkHeight,
@@ -91,49 +139,27 @@ const drawTrees = (
   appleRadius,
   gap,
   treeBaseY,
-  numTrees
+  numTrees,
 ) => {
   for (let i = 0; i < numTrees; i++) {
-    // Draw one tree
     const treeBaseX = (i + 1) * gap;
     const leavesX = treeBaseX + trunkWidth / 2;
     const leavesY = treeBaseY - trunkHeight - (leavesRadius - 2);
     const numApples =
       minApples + Math.floor(Math.random() * (maxApples - minApples));
-
-    // Draw trunk
-    drawFilledRect(
-      treeBaseX,
-      treeBaseY - trunkHeight,
+    drawTree(
       trunkWidth,
       trunkHeight,
-      "sienna",
+      leavesRadius,
+      minApples,
+      maxApples,
+      appleRadius,
+      treeBaseY,
+      treeBaseX,
+      leavesX,
+      leavesY,
+      numApples,
     );
-
-    // Draw leaves
-    drawFilledCircle(leavesX, leavesY, leavesRadius, "forestgreen");
-
-    // Draw apples
-    let r = appleRadius;
-    drawFilledCircle(
-      leavesX + -r / 2 + Math.random() * r,
-      leavesY + -r / 2 + Math.random() * r,
-      r,
-      "crimson",
-    );
-    for (let i = 0; i < numApples; i++) {
-      const angle = i * ((Math.PI * 2) / numApples);
-      const d =
-        leavesRadius - appleRadius * 1.25 - Math.random() * appleRadius * 2;
-      const ax = leavesX + d * Math.cos(angle);
-      const ay = leavesY + d * Math.sin(angle);
-      drawFilledCircle(
-        ax + -r / 2 + Math.random() * r,
-        ay + -r / 2 + Math.random() * r,
-        r,
-        "crimson",
-      );
-    }
   }
 };
 
@@ -179,7 +205,7 @@ const drawPicture = (horizon) => {
     appleRadius,
     gap,
     treeBaseY,
-    numTrees
+    numTrees,
   );
 };
 
