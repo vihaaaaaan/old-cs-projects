@@ -47,7 +47,7 @@ const drawSunRays = (
   }
 };
 
-const drawSmallCloud = (x,y,smallCloudSize) => {
+const drawSmallCloud = (x, y, smallCloudSize) => {
   drawFilledCircle(x, y, smallCloudSize, "white");
   drawFilledCircle(x + smallCloudSize * 2.5, y, smallCloudSize, "white");
   drawFilledCircle(
@@ -61,6 +61,24 @@ const drawSmallCloud = (x,y,smallCloudSize) => {
     x + smallCloudSize * 1.25,
     y + smallCloudSize * 0.5,
     smallCloudSize,
+    "white",
+  );
+};
+
+const drawBigCloud = (x, y, bigCloudSize) => {
+  x = width * 0.5;
+  drawFilledCircle(x, y, bigCloudSize, "white");
+  drawFilledCircle(x + bigCloudSize * 2.5, y, bigCloudSize, "white");
+  drawFilledCircle(
+    x + bigCloudSize * 1.25,
+    y - bigCloudSize * 0.5,
+    bigCloudSize,
+    "white",
+  );
+  drawFilledCircle(
+    x + bigCloudSize * 1.25,
+    y + bigCloudSize * 0.5,
+    bigCloudSize,
     "white",
   );
 };
@@ -92,40 +110,9 @@ const drawPicture = (horizon) => {
 
   drawSunRays(sunSize, sunRays, sunRayWidth, r, startAngle, sunRayProportion);
 
-drawSmallCloud(x,y,smallCloudSize)
+  drawSmallCloud(x, y, smallCloudSize);
 
-  drawFilledCircle(x, y, smallCloudSize, "white");
-  drawFilledCircle(x + smallCloudSize * 2.5, y, smallCloudSize, "white");
-  drawFilledCircle(
-    x + smallCloudSize * 1.25,
-    y - smallCloudSize * 0.5,
-    smallCloudSize,
-    "white",
-  );
-
-  drawFilledCircle(
-    x + smallCloudSize * 1.25,
-    y + smallCloudSize * 0.5,
-    smallCloudSize,
-    "white",
-  );
-
-  // Draw big cloud
-  x = width * 0.5;
-  drawFilledCircle(x, y, bigCloudSize, "white");
-  drawFilledCircle(x + bigCloudSize * 2.5, y, bigCloudSize, "white");
-  drawFilledCircle(
-    x + bigCloudSize * 1.25,
-    y - bigCloudSize * 0.5,
-    bigCloudSize,
-    "white",
-  );
-  drawFilledCircle(
-    x + bigCloudSize * 1.25,
-    y + bigCloudSize * 0.5,
-    bigCloudSize,
-    "white",
-  );
+  drawBigCloud = (x, y, bigCloudSize);
 
   // Draw trees
   const gap = width / (numTrees + 1);
