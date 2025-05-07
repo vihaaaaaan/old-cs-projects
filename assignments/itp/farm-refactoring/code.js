@@ -69,17 +69,16 @@ const drawFarmScene = (horizon) => {
 
   sun(horizon, sunY, sunRadius, sunX);
   barn(
-    barnX,
-    barnY,
-    barnHeight,
-    barnWidth,
-    barnHeight,
-    roofPeakX,
-    roofPeakY,
-    doorX,
-    doorY,
-    doorHeight,
-    doorWidth,
+  barnX,
+  barnY,
+  barnHeight,
+  barnWidth,
+  roofPeakX,
+  roofPeakY,
+  doorX,
+  doorY,
+  doorHeight,
+  doorWidth,
   );
 
   for (let x = 0; x < width; x += postWidth + gap) {
