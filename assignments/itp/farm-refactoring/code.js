@@ -94,10 +94,7 @@ const drawFarmScene = (horizon) => {
       "white",
     );
   }
-  for (let i = 0; i < 3; i++) {
-    const h = fenceY - (i * postHeight) / 3 - 10;
-    drawLine(0, h, width, h, "white", 4);
-  }
+
 };
 
 drawFarmScene(height * 0.68);
