@@ -27,7 +27,7 @@ const barn = (
   doorX,
   doorY,
   doorHeight,
-  doorWidth
+  doorWidth,
 ) => {
   drawFilledRect(barnX, barnY - barnHeight, barnWidth, barnHeight, "firebrick");
   drawFilledTriangle(
@@ -79,7 +79,7 @@ const drawFarmScene = (horizon) => {
     doorX,
     doorY,
     doorHeight,
-    doorWidth
+    doorWidth,
   );
 
   for (let x = 0; x < width; x += postWidth + gap) {
