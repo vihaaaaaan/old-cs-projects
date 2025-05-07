@@ -17,9 +17,10 @@ const sun = (horizon, sunY, sunRadius, sunX) => {
   }
 };
 
-const barnWall = (barnX, barnY, barnHeight, barnWidth, barnHeight) => {
-    drawFilledRect(barnX, barnY - barnHeight, barnWidth, barnHeight, "firebrick");
-}
+const barnWall = (barnX, barnY, barnHeight, barnWidth) => {
+  drawFilledRect(barnX, barnY - barnHeight, barnWidth, barnHeight, "firebrick");
+};
+
 const drawFarmScene = (horizon) => {
   const sunX = 80;
   const sunY = 80;
@@ -40,7 +41,7 @@ const drawFarmScene = (horizon) => {
   const gap = 20;
 
   sun(horizon, sunY, sunRadius, sunX);
-  barnWall(barnX, barnY, barnHeight, barnWidth, barnHeight)
+  barnWall(barnX, barnY, barnHeight, barnWidth, barnHeight);
 
   drawFilledTriangle(
     barnX,
