@@ -26,18 +26,17 @@ const sun = () => {
   }
 };
 
-const barn = (
-  barnX,
-  barnY,
-  barnHeight,
-  barnWidth,
-  roofPeakX,
-  roofPeakY,
-  doorX,
-  doorY,
-  doorHeight,
-  doorWidth,
-) => {
+const barn = (horizon) => {
+  const barnX = width * 0.6;
+  const barnY = horizon;
+  const barnWidth = 120;
+  const barnHeight = 100;
+  const roofPeakX = barnX + barnWidth / 2;
+  const roofPeakY = barnY - barnHeight - 40;
+  const doorWidth = 40;
+  const doorHeight = 60;
+  const doorX = barnX + (barnWidth - doorWidth) / 2;
+  const doorY = barnY;
   drawFilledRect(barnX, barnY - barnHeight, barnWidth, barnHeight, "firebrick");
   drawFilledTriangle(
     barnX,
@@ -76,40 +75,15 @@ const drawFenceSlats = (h) => {
 };
 
 const drawFarmScene = (horizon) => {
-  const barnX = width * 0.6;
-  const barnY = horizon;
-  const barnWidth = 120;
-  const barnHeight = 100;
-  const roofPeakX = barnX + barnWidth / 2;
-  const roofPeakY = barnY - barnHeight - 40;
-  const doorWidth = 40;
-  const doorHeight = 60;
-  const doorX = barnX + (barnWidth - doorWidth) / 2;
-  const doorY = barnY;
   const fenceY = horizon + 40;
   const postWidth = 10;
   const postHeight = 66;
   const gap = 20;
 
-drawSky(horizon)
-drawGround(horizon)
-
+  drawSky(horizon);
+  drawGround(horizon);
   sun();
-
-
-
-  barn(
-    barnX,
-    barnY,
-    barnHeight,
-    barnWidth,
-    roofPeakX,
-    roofPeakY,
-    doorX,
-    doorY,
-    doorHeight,
-    doorWidth,
-  );
+  barn(horizon);
 
   for (let x = 0; x < width; x += postWidth + gap) {
     drawFencePosts(x, fenceY, postHeight, postWidth);
