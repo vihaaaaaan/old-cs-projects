@@ -5,7 +5,10 @@ const sunRays = (sunX, sunY, x2, y2) => {
   drawLine(sunX, sunY, x2, y2, "yellow", 4);
 };
 
-const sun = (horizon, sunY, sunRadius, sunX) => {
+const sun = (horizon) => {
+    const sunX = 80;
+  const sunY = 80;
+  const sunRadius = 40;
   drawFilledRect(0, 0, width, horizon, "skyblue");
   drawFilledRect(0, horizon, width, height * 0.4, "green");
   drawFilledCircle(sunX, sunY, sunRadius, "yellow");
@@ -65,10 +68,9 @@ const drawFencePosts = (x, fenceY, postHeight, postWidth) => {
 const drawFenceSlats = (h) => {
       drawLine(0, h, width, h, "white", 4);
 }
+
 const drawFarmScene = (horizon) => {
-  const sunX = 80;
-  const sunY = 80;
-  const sunRadius = 40;
+
   const barnX = width * 0.6;
   const barnY = horizon;
   const barnWidth = 120;
@@ -84,7 +86,7 @@ const drawFarmScene = (horizon) => {
   const postHeight = 66;
   const gap = 20;
 
-  sun(horizon, sunY, sunRadius, sunX);
+  sun(horizon);
   barn(
   barnX,
   barnY,
