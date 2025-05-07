@@ -17,8 +17,33 @@ const sun = (horizon, sunY, sunRadius, sunX) => {
   }
 };
 
-const barnWall = (barnX, barnY, barnHeight, barnWidth) => {
+const barn = (
+  barnX,
+  barnY,
+  barnHeight,
+  barnWidth,
+  roofPeakX,
+  roofPeakY,
+  doorX,
+  doorY,
+) => {
   drawFilledRect(barnX, barnY - barnHeight, barnWidth, barnHeight, "firebrick");
+  drawFilledTriangle(
+    barnX,
+    barnY - barnHeight,
+    barnX + barnWidth,
+    barnY - barnHeight,
+    roofPeakX,
+    roofPeakY,
+    "darkred",
+  );
+  drawFilledRect(
+    doorX,
+    doorY - doorHeight,
+    doorWidth,
+    doorHeight,
+    "saddlebrown",
+  );
 };
 
 const drawFarmScene = (horizon) => {
@@ -41,24 +66,18 @@ const drawFarmScene = (horizon) => {
   const gap = 20;
 
   sun(horizon, sunY, sunRadius, sunX);
-  barnWall(barnX, barnY, barnHeight, barnWidth, barnHeight);
-
-  drawFilledTriangle(
+  barn(
     barnX,
-    barnY - barnHeight,
-    barnX + barnWidth,
-    barnY - barnHeight,
+    barnY,
+    barnHeight,
+    barnWidth,
+    barnHeight,
     roofPeakX,
     roofPeakY,
-    "darkred",
-  );
-  drawFilledRect(
     doorX,
-    doorY - doorHeight,
-    doorWidth,
-    doorHeight,
-    "saddlebrown",
+    doorY,
   );
+
   for (let x = 0; x < width; x += postWidth + gap) {
     drawFilledRect(x, fenceY - postHeight, postWidth, postHeight, "white");
     drawLine(x, fenceY - postHeight, x, fenceY, "gray", 1);
