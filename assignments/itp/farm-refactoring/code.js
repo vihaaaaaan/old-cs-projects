@@ -61,7 +61,7 @@ const drawFence = (horizon) => {
   const postWidth = 10;
   const postHeight = 66;
   const gap = 20;
-for (let x = 0; x < width; x += postWidth + gap) {
+  for (let x = 0; x < width; x += postWidth + gap) {
     drawFilledRect(x, fenceY - postHeight, postWidth, postHeight, "white");
     drawLine(x, fenceY - postHeight, x, fenceY, "gray", 1);
     drawFilledTriangle(
@@ -75,14 +75,12 @@ for (let x = 0; x < width; x += postWidth + gap) {
     );
   }
   for (let i = 0; i < 3; i++) {
-    const h = fenceY - i * postHeight / 3 - 10;
+    const h = fenceY - (i * postHeight) / 3 - 10;
     drawLine(0, h, width, h, "white", 4);
   }
 };
 
-
 const drawFarmScene = (horizon) => {
-
   drawSky(horizon);
   drawGround(horizon);
   sun();
