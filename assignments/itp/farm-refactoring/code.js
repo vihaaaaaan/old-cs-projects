@@ -56,42 +56,22 @@ const barn = (horizon) => {
   );
 };
 
-const drawFencePosts = (x, fenceY, postHeight, postWidth) => {
-  drawFilledRect(x, fenceY - postHeight, postWidth, postHeight, "white");
-  drawLine(x, fenceY - postHeight, x, fenceY, "gray", 1);
-  drawFilledTriangle(
-    x,
-    fenceY - postHeight,
-    x + postWidth,
-    fenceY - postHeight,
-    x + postWidth / 2,
-    fenceY - postHeight - 10,
-    "white",
-  );
-};
-
-const drawFenceSlats = (h) => {
-  drawLine(0, h, width, h, "white", 4);
-};
-
-const drawFarmScene = (horizon) => {
+const drawFence = (horizon) => {
   const fenceY = horizon + 40;
   const postWidth = 10;
   const postHeight = 66;
   const gap = 20;
 
+};
+
+
+const drawFarmScene = (horizon) => {
+
   drawSky(horizon);
   drawGround(horizon);
   sun();
   barn(horizon);
-
-  for (let x = 0; x < width; x += postWidth + gap) {
-    drawFencePosts(x, fenceY, postHeight, postWidth);
-  }
-  for (let i = 0; i < 3; i++) {
-    const h = fenceY - (i * postHeight) / 3 - 10;
-    drawFenceSlats(h);
-  }
+  drawFence(horizon);
 };
 
 drawFarmScene(height * 0.68);
