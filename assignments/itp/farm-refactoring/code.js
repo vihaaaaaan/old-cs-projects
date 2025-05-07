@@ -62,6 +62,9 @@ const drawFencePosts = (x, fenceY, postHeight, postWidth) => {
     );
 }
 
+const drawFenceSlats = (h) => {
+      drawLine(0, h, width, h, "white", 4);
+}
 const drawFarmScene = (horizon) => {
   const sunX = 80;
   const sunY = 80;
@@ -100,7 +103,7 @@ const drawFarmScene = (horizon) => {
   }
   for (let i = 0; i < 3; i++) {
     const h = fenceY - (i * postHeight) / 3 - 10;
-    drawLine(0, h, width, h, "white", 4);
+    drawFenceSlats(h)
   }
 };
 
