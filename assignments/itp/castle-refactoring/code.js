@@ -106,7 +106,16 @@ const drawGate = (
   drawLine(midX, gateY - gateW / 2, midX, castleY + castleH, "black", 1);
 };
 
-const drawLeftFlag = (leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, flagPoleH, flagW, flagH) => {
+const drawLeftFlag = (
+  leftTowerX,
+  towerW,
+  towerY,
+  towerBlockH,
+  extraFlagPole,
+  flagPoleH,
+  flagW,
+  flagH,
+) => {
   drawLine(
     leftTowerX + towerW / 2,
     towerY - towerBlockH,
@@ -115,14 +124,14 @@ const drawLeftFlag = (leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, fl
     "black",
     2,
   );
- drawFilledRect(
+  drawFilledRect(
     leftTowerX + towerW / 2,
     towerY - towerBlockH - flagPoleH,
     flagW,
     flagH,
     "red",
   );
-}
+};
 
 const drawCastleScene = () => {
   const horizon = height * 0.6;
@@ -200,8 +209,16 @@ const drawCastleScene = () => {
 
   drawGate(midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH);
 
-drawLeftFlag(leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, flagPoleH, flagW, flagH)
-
+  drawLeftFlag(
+    leftTowerX,
+    towerW,
+    towerY,
+    towerBlockH,
+    extraFlagPole,
+    flagPoleH,
+    flagW,
+    flagH,
+  );
 
   drawLine(
     rightTowerX + towerW / 2,
@@ -211,7 +228,6 @@ drawLeftFlag(leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, flagPoleH, 
     "black",
     2,
   );
- 
   drawFilledRect(
     rightTowerX + towerW / 2,
     towerY - towerBlockH - flagPoleH,
@@ -219,7 +235,7 @@ drawLeftFlag(leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, flagPoleH, 
     flagH,
     "blue",
   );
-  drawFilledRect(pathTopX, pathTopY, pathW, height - pathTopY, "tan");
+
 };
 
 drawCastleScene();
