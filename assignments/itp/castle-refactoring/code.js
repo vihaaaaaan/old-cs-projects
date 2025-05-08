@@ -87,7 +87,7 @@ const drawDoor = (midX, gateY, gateW, gateX, gateH) => {
 }
 
 const drawGate = (midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH) => {
-drawDoor(midx, gateY, gateW, gateX, gateH)
+drawDoor(midX, gateY, gateW, gateX, gateH)
   drawFilledCircle(gateX + gateW / 2 - 10, knobY, 3, "gold"); // knob
   drawFilledCircle(gateX + gateW / 2 + 10, knobY, 3, "gold"); // knob
   drawLine(midX, gateY - gateW / 2, midX, castleY + castleH, "black", 1);
