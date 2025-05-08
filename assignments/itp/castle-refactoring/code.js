@@ -97,10 +97,10 @@ const drawGate = (
   gateW,
   gateX,
   gateH,
-  knobY,
   castleY,
   castleH,
 ) => {
+  const knobY = gateY + gateH * 0.25;
   drawDoor(midX, gateY, gateW, gateX, gateH);
   drawDoorKnobs(gateX, gateW, knobY);
   drawLine(midX, gateY - gateW / 2, midX, castleY + castleH, "black", 1);
@@ -190,7 +190,6 @@ const drawCastleScene = () => {
   const gateH = gateW * 0.45;
   const gateX = castleX + castleW / 2 - gateW / 2;
   const gateY = castleY + castleH - gateH;
-  const knobY = gateY + gateH * 0.25;
   const midX = gateX + gateW / 2;
   const flagW = towerBlockW * 2;
   const flagPoleH = towerH * 0.2;
@@ -238,7 +237,7 @@ const drawCastleScene = () => {
     castleBlockH,
   );
 
-  drawGate(midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH);
+  drawGate(midX, gateY, gateW, gateX, gateH, castleY, castleH);
 
   drawLeftFlag(
     leftTowerX,
