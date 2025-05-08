@@ -235,7 +235,7 @@ const drawCastleScene = () => {
     flagH,
     "blue",
   );
-
+  drawFilledRect(pathTopX, pathTopY, pathW, height - pathTopY, "tan");
 };
 
 drawCastleScene();
