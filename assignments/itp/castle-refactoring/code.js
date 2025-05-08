@@ -81,6 +81,10 @@ const drawCastleBlocks = (
   }
 };
 
+const drawGate = () => {
+  
+}
+
 const drawCastleScene = () => {
   const horizon = height * 0.6;
   const castleBase = height * 0.8;
@@ -155,7 +159,7 @@ const drawCastleScene = () => {
     castleBlockH,
   );
 
-
+  drawFilledCircle(midX, gateY, gateW / 2, "saddlebrown");
   drawFilledRect(gateX, gateY, gateW, gateH, "saddlebrown");
   drawFilledCircle(gateX + gateW / 2 - 10, knobY, 3, "gold"); // knob
   drawFilledCircle(gateX + gateW / 2 + 10, knobY, 3, "gold"); // knob
