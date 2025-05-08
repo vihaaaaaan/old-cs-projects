@@ -33,7 +33,18 @@ const drawLeftTowerBlocks = (towerBlocks, leftTowerX, towerBlockW, towerGap, tow
   }
 }
 
-
+const drawRightTowerBlocks = (towerBlocks, rightTowerX, towerBlockW, towerGap, towerY, towerBlockH) => {
+    for (let i = 0; i < towerBlocks; i++) {
+    const x = rightTowerX + i * (towerBlockW + towerGap);
+    drawFilledRect(
+      x,
+      towerY - towerBlockH,
+      towerBlockW,
+      towerBlockH,
+      "dimgray",
+    );
+  }
+}
 
 const drawCastleScene = () => {
   const horizon = height * 0.6;
@@ -83,7 +94,7 @@ drawRigthTower(rightTowerX, towerY, towerW, towerH)
 
 drawLeftTowerBlocks(towerBlocks, leftTowerX, towerBlockW, towerGap, towerY, towerBlockH)
 
-
+drawRightTowerBlocks(towerBlocks, rightTowerX, towerBlockW, towerGap, towerY, towerBlockH)
 
   for (let i = 0; i < castleBlocks; i++) {
     const bx = castleX + extraGap + i * (castleBlockW + castleGap);
