@@ -82,19 +82,46 @@ const drawCastleBlocks = (
 };
 
 const drawDoor = (midX, gateY, gateW, gateX, gateH) => {
-    drawFilledCircle(midX, gateY, gateW / 2, "saddlebrown");
+  drawFilledCircle(midX, gateY, gateW / 2, "saddlebrown");
   drawFilledRect(gateX, gateY, gateW, gateH, "saddlebrown");
-}
+};
 
 const drawDoorKnobs = (gateX, gateW, knobY) => {
   drawFilledCircle(gateX + gateW / 2 - 10, knobY, 3, "gold"); // knob
   drawFilledCircle(gateX + gateW / 2 + 10, knobY, 3, "gold"); // knob
-}
+};
 
-const drawGate = (midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH) => {
-drawDoor(midX, gateY, gateW, gateX, gateH)
-drawDoorKnobs(gateX, gateW, knobY)
-drawLine(midX, gateY - gateW / 2, midX, castleY + castleH, "black", 1);
+const drawGate = (
+  midX,
+  gateY,
+  gateW,
+  gateX,
+  gateH,
+  knobY,
+  castleY,
+  castleH,
+) => {
+  drawDoor(midX, gateY, gateW, gateX, gateH);
+  drawDoorKnobs(gateX, gateW, knobY);
+  drawLine(midX, gateY - gateW / 2, midX, castleY + castleH, "black", 1);
+};
+
+const drawLeftFlag = (leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, flagPoleH, flagW, flagH) => {
+  drawLine(
+    leftTowerX + towerW / 2,
+    towerY - towerBlockH,
+    leftTowerX + towerW / 2,
+    towerY - extraFlagPole - flagPoleH,
+    "black",
+    2,
+  );
+ drawFilledRect(
+    leftTowerX + towerW / 2,
+    towerY - towerBlockH - flagPoleH,
+    flagW,
+    flagH,
+    "red",
+  );
 }
 
 const drawCastleScene = () => {
@@ -171,17 +198,12 @@ const drawCastleScene = () => {
     castleBlockH,
   );
 
-drawGate(midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH)
+  drawGate(midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH);
+
+drawLeftFlag(leftTowerX, towerW, towerY, towerBlockH, extraFlagPole, flagPoleH, flagW, flagH)
+
 
   drawLine(
-    leftTowerX + towerW / 2,
-    towerY - towerBlockH,
-    leftTowerX + towerW / 2,
-    towerY - extraFlagPole - flagPoleH,
-    "black",
-    2,
-  );
-  drawLine(
     rightTowerX + towerW / 2,
     towerY - towerBlockH,
     rightTowerX + towerW / 2,
@@ -189,13 +211,7 @@ drawGate(midX, gateY, gateW, gateX, gateH, knobY, castleY, castleH)
     "black",
     2,
   );
-  drawFilledRect(
-    leftTowerX + towerW / 2,
-    towerY - towerBlockH - flagPoleH,
-    flagW,
-    flagH,
-    "red",
-  );
+ 
   drawFilledRect(
     rightTowerX + towerW / 2,
     towerY - towerBlockH - flagPoleH,
