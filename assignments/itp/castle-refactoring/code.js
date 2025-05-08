@@ -48,7 +48,7 @@ drawSky(horizon)
 
 drawGround(horizon)
 
-  drawFilledRect(castleX, castleY, castleW, castleH, "lightgray");
+
   drawFilledRect(leftTowerX, towerY, towerW, towerH, "gray");
   drawFilledRect(rightTowerX, towerY, towerW, towerH, "gray");
   for (let i = 0; i < towerBlocks; i++) {
