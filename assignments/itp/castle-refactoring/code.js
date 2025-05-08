@@ -133,6 +133,33 @@ const drawLeftFlag = (
   );
 };
 
+const drawRightFlag = (
+  rightTowerX,
+  towerW,
+  towerY,
+  towerBlockH,
+  extraFlagPole,
+  flagPoleH,
+  flagH,
+  flagW,
+) => {
+  drawLine(
+    rightTowerX + towerW / 2,
+    towerY - towerBlockH,
+    rightTowerX + towerW / 2,
+    towerY - extraFlagPole - flagPoleH,
+    "black",
+    2,
+  );
+  drawFilledRect(
+    rightTowerX + towerW / 2,
+    towerY - towerBlockH - flagPoleH,
+    flagW,
+    flagH,
+    "blue",
+  );
+};
+
 const drawCastleScene = () => {
   const horizon = height * 0.6;
   const castleBase = height * 0.8;
@@ -220,21 +247,17 @@ const drawCastleScene = () => {
     flagH,
   );
 
-  drawLine(
-    rightTowerX + towerW / 2,
-    towerY - towerBlockH,
-    rightTowerX + towerW / 2,
-    towerY - extraFlagPole - flagPoleH,
-    "black",
-    2,
-  );
-  drawFilledRect(
-    rightTowerX + towerW / 2,
-    towerY - towerBlockH - flagPoleH,
-    flagW,
+  drawRightFlag(
+    rightTowerX,
+    towerW,
+    towerY,
+    towerBlockH,
+    extraFlagPole,
+    flagPoleH,
     flagH,
-    "blue",
+    flagW,
   );
+
   drawFilledRect(pathTopX, pathTopY, pathW, height - pathTopY, "tan");
 };
 
