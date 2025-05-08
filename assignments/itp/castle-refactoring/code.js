@@ -12,6 +12,14 @@ const drawMainWall = (castleX, castleY, castleW, castleH) => {
   drawFilledRect(castleX, castleY, castleW, castleH, "lightgray");
 }
 
+const drawLeftTower = (leftTowerX, towerY, towerW, towerH) => {
+  drawFilledRect(leftTowerX, towerY, towerW, towerH, "gray");
+}
+
+const drawRigthTower = (rightTowerX, towerY, towerW, towerH) => {
+  drawFilledRect(rightTowerX, towerY, towerW, towerH, "gray");
+}
+
 const drawCastleScene = () => {
   const horizon = height * 0.6;
   const castleBase = height * 0.8;
@@ -54,7 +62,10 @@ drawGround(horizon)
 
 drawMainWall(castleX, castleY, castleW, castleH)
 
-  drawFilledRect(rightTowerX, towerY, towerW, towerH, "gray");
+drawLeftTower(leftTowerX, towerY, towerW, towerH)
+
+drawRigthTower(rightTowerX, towerY, towerW, towerH)
+
   for (let i = 0; i < towerBlocks; i++) {
     const x = leftTowerX + i * (towerBlockW + towerGap);
     drawFilledRect(
