@@ -2,25 +2,32 @@
 
 const drawSky = (horizon) => {
   drawFilledRect(0, 0, width, horizon, "skyblue");
-}
+};
 
 const drawGround = (horizon) => {
   drawFilledRect(0, horizon, width, height - horizon, "darkseagreen");
-}
+};
 
 const drawMainWall = (castleX, castleY, castleW, castleH) => {
   drawFilledRect(castleX, castleY, castleW, castleH, "lightgray");
-}
+};
 
 const drawLeftTower = (leftTowerX, towerY, towerW, towerH) => {
   drawFilledRect(leftTowerX, towerY, towerW, towerH, "gray");
-}
+};
 
 const drawRigthTower = (rightTowerX, towerY, towerW, towerH) => {
   drawFilledRect(rightTowerX, towerY, towerW, towerH, "gray");
-}
+};
 
-const drawLeftTowerBlocks = (towerBlocks, leftTowerX, towerBlockW, towerGap, towerY, towerBlockH) => {
+const drawLeftTowerBlocks = (
+  towerBlocks,
+  leftTowerX,
+  towerBlockW,
+  towerGap,
+  towerY,
+  towerBlockH,
+) => {
   for (let i = 0; i < towerBlocks; i++) {
     const x = leftTowerX + i * (towerBlockW + towerGap);
     drawFilledRect(
@@ -31,10 +38,17 @@ const drawLeftTowerBlocks = (towerBlocks, leftTowerX, towerBlockW, towerGap, tow
       "dimgray",
     );
   }
-}
+};
 
-const drawRightTowerBlocks = (towerBlocks, rightTowerX, towerBlockW, towerGap, towerY, towerBlockH) => {
-    for (let i = 0; i < towerBlocks; i++) {
+const drawRightTowerBlocks = (
+  towerBlocks,
+  rightTowerX,
+  towerBlockW,
+  towerGap,
+  towerY,
+  towerBlockH,
+) => {
+  for (let i = 0; i < towerBlocks; i++) {
     const x = rightTowerX + i * (towerBlockW + towerGap);
     drawFilledRect(
       x,
@@ -44,10 +58,18 @@ const drawRightTowerBlocks = (towerBlocks, rightTowerX, towerBlockW, towerGap, t
       "dimgray",
     );
   }
-}
+};
 
-const drawCastleBlocks = (castleBlocks, castleX, extraGap, castleBlockW, castleGap, castleY, castleBlockH) => {
-    for (let i = 0; i < castleBlocks; i++) {
+const drawCastleBlocks = (
+  castleBlocks,
+  castleX,
+  extraGap,
+  castleBlockW,
+  castleGap,
+  castleY,
+  castleBlockH,
+) => {
+  for (let i = 0; i < castleBlocks; i++) {
     const bx = castleX + extraGap + i * (castleBlockW + castleGap);
     drawFilledRect(
       bx,
@@ -57,7 +79,7 @@ const drawCastleBlocks = (castleBlocks, castleX, extraGap, castleBlockW, castleG
       "dimgray",
     );
   }
-}
+};
 
 const drawCastleScene = () => {
   const horizon = height * 0.6;
@@ -95,23 +117,45 @@ const drawCastleScene = () => {
   const pathTopX = gateX + (gateW - pathW) / 2;
   const pathTopY = gateY + gateH;
 
-drawSky(horizon)
+  drawSky(horizon);
 
-drawGround(horizon)
+  drawGround(horizon);
 
-drawMainWall(castleX, castleY, castleW, castleH)
+  drawMainWall(castleX, castleY, castleW, castleH);
 
-drawLeftTower(leftTowerX, towerY, towerW, towerH)
+  drawLeftTower(leftTowerX, towerY, towerW, towerH);
 
-drawRigthTower(rightTowerX, towerY, towerW, towerH)
+  drawRigthTower(rightTowerX, towerY, towerW, towerH);
 
-drawLeftTowerBlocks(towerBlocks, leftTowerX, towerBlockW, towerGap, towerY, towerBlockH)
+  drawLeftTowerBlocks(
+    towerBlocks,
+    leftTowerX,
+    towerBlockW,
+    towerGap,
+    towerY,
+    towerBlockH,
+  );
 
-drawRightTowerBlocks(towerBlocks, rightTowerX, towerBlockW, towerGap, towerY, towerBlockH)
+  drawRightTowerBlocks(
+    towerBlocks,
+    rightTowerX,
+    towerBlockW,
+    towerGap,
+    towerY,
+    towerBlockH,
+  );
 
-drawCastleBlocks(castleBlocks, castleX, extraGap, castleBlockW, castleGap, castleY, castleBlockH)
+  drawCastleBlocks(
+    castleBlocks,
+    castleX,
+    extraGap,
+    castleBlockW,
+    castleGap,
+    castleY,
+    castleBlockH,
+  );
 
-  drawFilledCircle(midX, gateY, gateW / 2, "saddlebrown");
+
   drawFilledRect(gateX, gateY, gateW, gateH, "saddlebrown");
   drawFilledCircle(gateX + gateW / 2 - 10, knobY, 3, "gold"); // knob
   drawFilledCircle(gateX + gateW / 2 + 10, knobY, 3, "gold"); // knob
