@@ -84,16 +84,7 @@ drawRigthTower(rightTowerX, towerY, towerW, towerH)
 drawLeftTowerBlocks(towerBlocks, leftTowerX, towerBlockW, towerGap, towerY, towerBlockH)
 
 
-  for (let i = 0; i < towerBlocks; i++) {
-    const x = rightTowerX + i * (towerBlockW + towerGap);
-    drawFilledRect(
-      x,
-      towerY - towerBlockH,
-      towerBlockW,
-      towerBlockH,
-      "dimgray",
-    );
-  }
+
   for (let i = 0; i < castleBlocks; i++) {
     const bx = castleX + extraGap + i * (castleBlockW + castleGap);
     drawFilledRect(
