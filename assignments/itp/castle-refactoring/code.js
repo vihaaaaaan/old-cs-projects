@@ -160,6 +160,10 @@ const drawRightFlag = (
   );
 };
 
+const drawPath = (pathTopX, pathTopY, pathW) => {
+  drawFilledRect(pathTopX, pathTopY, pathW, height - pathTopY, "tan");
+};
+
 const drawCastleScene = () => {
   const horizon = height * 0.6;
   const castleBase = height * 0.8;
@@ -258,7 +262,7 @@ const drawCastleScene = () => {
     flagW,
   );
 
-  drawFilledRect(pathTopX, pathTopY, pathW, height - pathTopY, "tan");
+  drawPath(pathTopX, pathTopY, pathW);
 };
 
 drawCastleScene();
