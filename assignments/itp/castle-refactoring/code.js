@@ -20,6 +20,12 @@ const drawRigthTower = (rightTowerX, towerY, towerW, towerH) => {
   drawFilledRect(rightTowerX, towerY, towerW, towerH, "gray");
 }
 
+const drawLeftTowerBumps = () => {
+  
+}
+
+
+
 const drawCastleScene = () => {
   const horizon = height * 0.6;
   const castleBase = height * 0.8;
@@ -65,6 +71,8 @@ drawMainWall(castleX, castleY, castleW, castleH)
 drawLeftTower(leftTowerX, towerY, towerW, towerH)
 
 drawRigthTower(rightTowerX, towerY, towerW, towerH)
+
+
 
   for (let i = 0; i < towerBlocks; i++) {
     const x = leftTowerX + i * (towerBlockW + towerGap);
