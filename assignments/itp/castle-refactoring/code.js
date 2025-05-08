@@ -54,7 +54,6 @@ drawGround(horizon)
 
 drawMainWall(castleX, castleY, castleW, castleH)
 
-  drawFilledRect(leftTowerX, towerY, towerW, towerH, "gray");
   drawFilledRect(rightTowerX, towerY, towerW, towerH, "gray");
   for (let i = 0; i < towerBlocks; i++) {
     const x = leftTowerX + i * (towerBlockW + towerGap);
