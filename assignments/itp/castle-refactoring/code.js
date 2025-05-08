@@ -96,16 +96,7 @@ drawLeftTowerBlocks(towerBlocks, leftTowerX, towerBlockW, towerGap, towerY, towe
 
 drawRightTowerBlocks(towerBlocks, rightTowerX, towerBlockW, towerGap, towerY, towerBlockH)
 
-  for (let i = 0; i < castleBlocks; i++) {
-    const bx = castleX + extraGap + i * (castleBlockW + castleGap);
-    drawFilledRect(
-      bx,
-      castleY - castleBlockH,
-      castleBlockW,
-      castleBlockH,
-      "dimgray",
-    );
-  }
+
   drawFilledCircle(midX, gateY, gateW / 2, "saddlebrown");
   drawFilledRect(gateX, gateY, gateW, gateH, "saddlebrown");
   drawFilledCircle(gateX + gateW / 2 - 10, knobY, 3, "gold"); // knob
