@@ -46,6 +46,32 @@ h1 {
   border: 2mm ridge rgb(188, 131, 31);
 }
 
-p {
-  font-size: 18px;
+
+
+#counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+}
+
+#wager {
+  display: block;
+  font:
+    1rem "Fira Sans",
+    sans-serif;
+}
+
+#wagerLabel {
+  font-size: 32px;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+}
+
+#bet {
+    display: flex;
+  justify-content: center;
+  align-items: center;
 }
