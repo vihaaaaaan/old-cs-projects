@@ -2,16 +2,23 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-family: sans-serif;
+  font-family: Helvetica;
   height: 100vh;
   width: 100vw;
+}
+
+#instructions {
+   text-wrap: wrap;
+  font-weight: bold;
+  width:35vw;
+text-align: center;
 }
 
 h1 {
   font-size: 48px;
   text-align: center;
   color: rgb(0, 0, 0);
-  font-family: "Courier New", Courier, monospace;
+  font-family: Helvetica;
   margin-bottom: 0em
 }
 
@@ -47,16 +54,19 @@ h1 {
   border: 2mm ridge rgb(188, 131, 31);
 }
 
-
+#moneyLabel {
+  padding: 0.5em
+}
 
 #counter {
   display: flex;
   justify-content: center;
   align-items: center;
   font-size: 32px;
-  font-family: "Courier New", Courier, monospace;
+  font-family: Helvetica;
   font-weight: bold;
-  padding-right: 2em
+  padding-right: 2em;
+  padding-bottom:0em;
 }
 
 #wager {
@@ -68,7 +78,7 @@ h1 {
 
 #wagerLabel {
   font-size: 32px;
-  font-family: "Courier New", Courier, monospace;
+  font-family: Helvetica;
   font-weight: bold;
 }
 
@@ -80,7 +90,7 @@ h1 {
 }
 
 #counters {
-    display: flex;
+  display: flex;
   justify-content: center;
   align-items: center;
 }
@@ -90,7 +100,7 @@ h1 {
   justify-content: center;
   align-items: center;
   font-size: 32px;
-  font-family: "Courier New", Courier, monospace;
+  font-family: Helvetica;
   font-weight: bold;
-  padding-right: 2em
+  padding-top: 0em;
 }

@@ -2,6 +2,9 @@
 const mines = [];
 const board = document.querySelector("#board");
 const money = document.querySelector("#money");
+document.querySelector('#wager').onchange = (e) => {
+console.log(e.target.value)
+}
 
 for (let r = 0; r < 5; r++) {
   mines.push([]);
