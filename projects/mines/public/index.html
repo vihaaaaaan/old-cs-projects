@@ -9,17 +9,25 @@
   </head>
   <body>
     <h1>D1 Mines</h1>
-    <p>How To Play: Enter your wager(1-1000) and hit enter. If you collect more than $5000 you have won the game. If you lose all your money you have lost the game.</p>
+    <p>
+      How To Play: Enter your wager(1-1000) and hit enter. If you collect more
+      than $5000 you have won the game. If you lose all your money you have lost
+      the game.
+    </p>
     <div id="board"></div>
     <div id="counters">
-    <div id="counter">
-      <p>$Money$:</p>
-      <div id="money">0</div>
+      <div id="counter">
+        <p>$Money$:</p>
+        <div id="money">0</div>
+      </div>
+      <div id="bet">
+        <label id="wagerLabel" for="wager">Wager: </label>
+        <input id="wager" type="number" min="1" max="1000" />
+      </div>
     </div>
-    <div id="bet">
-    <label id="wagerLabel" for="wager">Wager:</label>
-    <input id="wager" type="number" min="1" max="1000"/>
-    </div>
+    <div id="multiplier">
+      <div id="multiLabel">Current Multiplier:</div>
+      <div id="multi">0</div>
     </div>
   </body>
 </html>
