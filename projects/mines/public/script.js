@@ -1,9 +1,18 @@
 // Write your code here.
 const mines = [];
+let mult = 1
+let wage = 0
+let mon = 500
 const board = document.querySelector("#board");
 const money = document.querySelector("#money");
+const multi = document.querySelector("#multi")
 document.querySelector('#wager').onchange = (e) => {
-console.log(e.target.value)
+wage=e.target.value
+console.log(wage)
+}
+
+document.querySelector('#cashOut').onclick = (e) => {
+  money.innerText=mon+(wage*mult)
 }
 
 for (let r = 0; r < 5; r++) {
@@ -16,8 +25,12 @@ for (let r = 0; r < 5; r++) {
     tile.cell.onclick = (e) => {
       if (tile.mark === "💣") {
         tile.cell.innerText = "💣";
+        mult=0
+        multi.innerText=mult
       } else {
         tile.cell.innerText = "💎";
+        mult=mult*2
+        multi.innerText=mult
       }
     };
   }
@@ -35,3 +48,4 @@ const placeMines = (n) => {
   }
 };
 placeMines(5);
+
