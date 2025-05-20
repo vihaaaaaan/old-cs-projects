@@ -1,19 +1,43 @@
 // Write your code here.
+//Fix the fact that you can still click cash out after wager is turned back to 0 after the first cash out.
+//and fix that you can open mines at the start of the game when you havent yet entered a wager and wager =0
+//make it so you cant enter a wager that is under 0 and above the money you have
+
 const mines = [];
-let mult = 1
-let wage = 0
-let mon = 500
+let mult = 1;
+let wage = 0;
+let mon = 500;
+document.querySelector("#wager").value = 0;
 const board = document.querySelector("#board");
 const money = document.querySelector("#money");
-const multi = document.querySelector("#multi")
-document.querySelector('#wager').onchange = (e) => {
-wage=e.target.value
-console.log(wage)
-}
+const multi = document.querySelector("#multi");
 
-document.querySelector('#cashOut').onclick = (e) => {
-  money.innerText=mon+(wage*mult)
-}
+const reset = (mines) => {
+  for (let r = 0; r < 5; r++) {
+    for (let c = 0; c < 5; c++) {
+      mines[r][c].cell.innerText = "🚪";
+    }
+  }
+};
+
+document.querySelector("#wager").onchange = (e) => {
+  wage = e.target.value;
+  mon -= wage;
+  money.innerText = mon;
+  console.log(wage);
+};
+
+document.querySelector("#cashOut").onclick = (e) => {
+  if (document.querySelector("#wager").value !== 0) {
+    mon = mon + wage * mult;
+    money.innerText = mon;
+    placeMines(5);
+    document.querySelector("#wager").value = 0;
+    mult = 1;
+    multi.innerText = 1;
+    reset(mines);
+  }
+};
 
 for (let r = 0; r < 5; r++) {
   mines.push([]);
@@ -23,14 +47,16 @@ for (let r = 0; r < 5; r++) {
     board.append(tile.cell);
     tile.cell.innerText = "🚪";
     tile.cell.onclick = (e) => {
-      if (tile.mark === "💣") {
-        tile.cell.innerText = "💣";
-        mult=0
-        multi.innerText=mult
-      } else {
-        tile.cell.innerText = "💎";
-        mult=mult*2
-        multi.innerText=mult
+      if (document.querySelector("#wager").value !== 0) {
+        if (tile.mark === "💣") {
+          tile.cell.innerText = "💣";
+          mult = 0;
+          multi.innerText = mult;
+        } else {
+          tile.cell.innerText = "💎";
+          mult = mult * 2;
+          multi.innerText = mult;
+        }
       }
     };
   }
@@ -48,4 +74,3 @@ const placeMines = (n) => {
   }
 };
 placeMines(5);
-
