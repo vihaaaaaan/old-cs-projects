@@ -1,8 +1,7 @@
 // Write your code here.
-//Fix the fact that you can still click cash out after wager is turned back to 0 after the first cash out.
-//and fix that you can open mines at the start of the game when you havent yet entered a wager and wager =0
-//make it so you cant enter a wager that is under 0 and above the money you have
 
+//make it so you cant enter a wager that is under 0 and above the money you have
+let clicked = [];
 const mines = [];
 let mult = 1;
 let wage = 0;
@@ -28,15 +27,26 @@ document.querySelector("#wager").onchange = (e) => {
 };
 
 document.querySelector("#cashOut").onclick = (e) => {
-  if (document.querySelector("#wager").value !== 0) {
+  if (wage !== 0) {
     mon = mon + wage * mult;
     money.innerText = mon;
     placeMines(5);
     document.querySelector("#wager").value = 0;
+    wage = 0;
     mult = 1;
     multi.innerText = 1;
     reset(mines);
+    clicked = []
   }
+};
+
+const checkClick = (tile) => {
+  for (let i = 0; i < clicked.length; i++) {
+    if (tile === clicked[i]) {
+      return false;
+    }
+  }
+  return true;
 };
 
 for (let r = 0; r < 5; r++) {
@@ -47,15 +57,18 @@ for (let r = 0; r < 5; r++) {
     board.append(tile.cell);
     tile.cell.innerText = "🚪";
     tile.cell.onclick = (e) => {
-      if (document.querySelector("#wager").value !== 0) {
-        if (tile.mark === "💣") {
-          tile.cell.innerText = "💣";
-          mult = 0;
-          multi.innerText = mult;
-        } else {
-          tile.cell.innerText = "💎";
-          mult = mult * 2;
-          multi.innerText = mult;
+      if (checkClick(tile)) {
+        if (wage !== 0) {
+          if (tile.mark === "💣") {
+            tile.cell.innerText = "💣";
+            mult = 0;
+            multi.innerText = mult;
+          } else {
+            tile.cell.innerText = "💎";
+            mult = mult * 2;
+            multi.innerText = mult;
+            clicked.push(tile);
+          }
         }
       }
     };
