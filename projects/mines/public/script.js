@@ -1,6 +1,5 @@
 // Write your code here.
 
-//make it so you cant enter a wager that is under 0 and above the money you have
 let clicked = [];
 const mines = [];
 let mult = 1;
@@ -15,30 +14,37 @@ const reset = (mines) => {
   for (let r = 0; r < 5; r++) {
     for (let c = 0; c < 5; c++) {
       mines[r][c].cell.innerText = "🚪";
+      mines[r][c].mark = "";
     }
   }
+  placeMines(5);
 };
 
 document.querySelector("#wager").onchange = (e) => {
-  wage = e.target.value;
-  mon -= wage;
-  money.innerText = mon;
-  console.log(wage);
+  if (e.target.value > mon) {
+    e.target.value;
+  } else {
+    wage = e.target.value;
+    mon -= wage;
+    money.innerText = mon;
+    console.log(wage);
+  }
 };
 
-document.querySelector("#cashOut").onclick = (e) => {
+const cash = () => {
   if (wage !== 0) {
     mon = mon + wage * mult;
     money.innerText = mon;
-    placeMines(5);
     document.querySelector("#wager").value = 0;
     wage = 0;
     mult = 1;
     multi.innerText = 1;
     reset(mines);
-    clicked = []
+    clicked = [];
   }
 };
+
+document.querySelector("#cashOut").onclick = cash;
 
 const checkClick = (tile) => {
   for (let i = 0; i < clicked.length; i++) {
@@ -63,6 +69,7 @@ for (let r = 0; r < 5; r++) {
             tile.cell.innerText = "💣";
             mult = 0;
             multi.innerText = mult;
+            cash();
           } else {
             tile.cell.innerText = "💎";
             mult = mult * 2;
@@ -85,5 +92,6 @@ const placeMines = (n) => {
       count++;
     }
   }
+  console.log(mines);
 };
 placeMines(5);
