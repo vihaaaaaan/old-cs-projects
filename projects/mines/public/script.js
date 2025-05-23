@@ -69,7 +69,6 @@ for (let r = 0; r < 5; r++) {
             tile.cell.innerText = "💣";
             mult = 0;
             multi.innerText = mult;
-            cash();
           } else {
             tile.cell.innerText = "💎";
             mult = mult * 2;
