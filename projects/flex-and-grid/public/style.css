@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+/* General document rules */
+
+* {
+  padding: 0;
+  margin :0;
+}
+
+body {
+  width: 80vw;
+  margin: 1in auto;
+  font-family: 'Nunito Sans';
+  font-weight: 100;
+  font-size: 16px;
+  background-color: #ffffff;
+  background-image: url(/12.jpeg);
+  background-attachment: fixed;
+  background-size: 100%;
+
+}
+
+h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+
+.Tahoe {
+  display: flex;        /* Lay out element using Tahoe layout. */
+  flex-direction: row;  /* Lay out children in a row. */
+  align-items: stretch; /* Stretch children to fill the height of the row. */
+  gap: 1em;             /* Gap between children. */
+}
+
+.Tahoe p {
+  flex: 1 1 30%; /* Stretch each element equally to take up space in the row.*/
+  border: 2.5px solid rgb(0, 0, 0);
+  padding: 2em;
+  text-align: center;
+  font-weight: 700;
+}
+
+#sunset {
+  display: block;
+  width: 100%; 
+}
+
+.Tahoe > :nth-child(1) { background: rgba(234, 189, 84, 0.639); }
+.Tahoe > :nth-child(2) { background: rgba(224, 148, 25, 0.667); }
+.Tahoe > :nth-child(3) { background: rgba(175, 69, 30, 0.667); }
+
+/* Grid layout demo */
+
+.grid {
+  display: grid;                         /* Lay out element using the grid layout */
+  grid-template-columns: repeat(3, 1fr); /* Three evenly spaced columns */
+  grid-auto-flow: column;                /* Put items into columns before rows */
+  gap: 1em;                              /* Gap between cells of the grid */
+}
+
+.tall {
+  grid-row: span 2; /* Fill up two rows. */
+}
+
+.grid > * {
+  border: 1px solid blue;
+  padding: 1em;
+}
+
+.grid > div > p:nth-child(n + 2) {
+  margin-top: 1em;
+}
+
+.grid > :nth-child(1) { background: #fdfa; }
+.grid > :nth-child(2) { background: #ffda; }
+.grid > :nth-child(3) { background: #dfda; }
+.grid > :nth-child(4) { background: #dffa; }
+.grid > :nth-child(5) { background: #fcda; }
+
+
+/* Links list restyled to be horizontal toolbar */
+
+ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-between;
+}
+
+ul li {
+  width: 20%;
+  background: #ddfd;
+  border: 1px solid #889;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 0.5em;
+}
+
+/* And a subtle footer */
+
+footer {
+  margin-top: 2rem;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+footer a {
+  color: #888
+}
