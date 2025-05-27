@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+if [ -z ${1+x} ]; then
+    echo "Known projects are:"
+    git branch --list --all 'origin/projects/*' | perl -p -e 's{^\s+remotes/origin/projects/}{  }'
+    exit 1
+fi
+
+project="$1"
+
+if [ -d public/"$project" ]; then
+    echo "Project $project already added."
+    exit 1
+fi
+
+if ! git show-ref --quiet --verify refs/remotes/origin/projects/"$project"; then
+    echo "Can't find project $project"
+    echo ""
+    echo "Known projects are:"
+    git branch --list --all 'origin/projects/*' | perl -p -e 's{^\s+remotes/origin/projects/}{  }'
+    exit 1
+fi
+
+echo -n "Making sure project $project is merged ... "
+
+if git merge origin/projects/"$project" --quiet -m "Merging project branch for $project."; then
+    echo "ok."
+    echo -n "Copying files for $project to public/ ... "
+    cp -r ../"$project"/public/ public/"$project"/
+    echo "ok."
+    echo "You should add a link to the main page in public/index.html:"
+    echo ""
+    echo "  <a href='$project/'>$project</a>"
+else
+    echo "Problem merging $project. Ask Mr. Seibel for help."
+fi
