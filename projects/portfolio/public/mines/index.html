@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>D1 Mines</title>
+    <link href="style.css" media="all" rel="stylesheet" type="text/css" />
+    <script src="script.js" type="module"></script>
+  </head>
+  <body>
+    <h1>D1 Mines</h1>
+    <p id="instructions">
+      How To Play: You start at $500. Enter your wager (It cant be above the money you currently have or negative) and hit enter. If you lose all your money you have lost
+      the game. The goal is to gather as many diamonds as possibel and take out your wins before you hit a mine!
+    </p>
+    <div id="board"></div>
+    <div id="counters">
+      <div id="counter">
+        <div id="moneyLabel">$Money$:</div>
+        <div id="money">500</div>
+      </div>
+      <div id="bet">
+        <label id="wagerLabel" for="wager">Wager: </label>
+        <input id="wager" min="0" />
+      </div>
+    </div>
+    <div id="multCash">
+    <div id="multiplier">
+      <div id="multiLabel">Current Multiplier:</div>
+      <div id="multi">1</div>
+    </div>
+    <button id="cashOut" class="favorite styled" type="button">CASH OUT</button>
+    </div>
+  </body>
+</html>
