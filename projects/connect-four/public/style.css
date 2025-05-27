@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 40em;
+  margin: 1in auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+h1 {
+
+  border: 4mm ridge rgb(66, 227, 69);
+  padding: 0.10em;
+  font-size: 48px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#board {
+  /* Use display: grid to get the grid layout */
+  display: grid;
+
+  /* Give the width a particular size */
+  width: min(700px, 80vmin);
+
+  /* And a particular height so it will be square. */
+  height: min(600px, 80vmin);
+
+  /* Gap between the grid cells. */
+  gap: 8px;
+
+  /* Three columns each taking up an even fraction of the space. */
+  grid-template-columns: repeat(7, 1fr);
+
+  /* Likewise for the rows. */
+  grid-template-rows: repeat(6, 1fr);
+
+  background: rgb(22, 108, 222);
+
+
+}
+
+#board>div {
+  border: 4mm ridge rgba(36, 124, 225);
+  background: rgb(255, 255, 255);
+  display: flex;
+  font-size: 45px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+p {
+  font-size: 18px;
+}
+
+#winner {
+  border: 4mm ridge rgb(225, 127, 36);
+  background: rgb(255, 255, 255);
+  display: flex;
+  font-size: 45px;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0.5em 0;
+  padding: 0.1em;
+}
