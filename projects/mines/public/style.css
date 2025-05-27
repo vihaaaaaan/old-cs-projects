@@ -1,0 +1,123 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Helvetica;
+  height: 100vh;
+  width: 100vw;
+}
+
+#instructions {
+  text-wrap: wrap;
+  font-weight: bold;
+  width: 38vw;
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-family: Helvetica;
+  margin-bottom: 0em;
+}
+
+#board {
+  /* Use display: grid to get the grid layout */
+  display: grid;
+
+  /* Give the width a particular size */
+  width: min(700px, 60vmin);
+
+  /* And a particular height so it will be square. */
+  height: min(700px, 60vmin);
+
+  /* Gap between the grid cells. */
+  gap: 8px;
+
+  /* Three columns each taking up an even fraction of the space. */
+  grid-template-columns: repeat(5, 1fr);
+
+  /* Likewise for the rows. */
+  grid-template-rows: repeat(5, 1fr);
+
+  background: rgb(0, 0, 0);
+  border: solid 5mm rgb(0, 0, 0);
+}
+
+#board > div {
+  background: rgb(202, 175, 22);
+  display: flex;
+  font-size: 45px;
+  justify-content: center;
+  align-items: center;
+  border: 2mm ridge rgb(188, 131, 31);
+}
+
+#moneyLabel {
+  padding: 0.5em;
+}
+
+#counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+  padding-right: 2em;
+  padding-bottom: 0em;
+}
+
+#wager {
+  display: block;
+  font: 1rem "Fira Sans", sans-serif;
+}
+
+#wagerLabel {
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+}
+
+#bet {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 2em;
+}
+
+#counters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#multiplier {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+  padding-top: 0em;
+  padding-right: 2em;
+}
+
+#multCash {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#cashOut {
+  font-family: Helvetica;
+  padding-left: 2em;
+    font-size: 1rem;
+  text-align: center;
+  color: #f71b1b;
+  text-shadow: 1px 1px 1px #000;
+    height: 50px;
+  width: 200px;
+    font-weight: bold;
+}
