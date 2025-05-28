@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vihaan's ATVs</title>
+  <link href="style.css" media="all" rel="stylesheet" type="text/css">
+  <script src="script.js" type="module"></script>
+</head>
+
+<body class="narrow">
+  <p>Sign up for a free consultation by entering your phone number.</p>
+  <p>
+    <label for="name">Name (4 to 8 characters):</label>
+    <input type="text" id="name" name="name" required minlength="4" maxlength="8" size="10" >
+  </p>
+  <p>
+    <label for="phone">
+      Enter your phone number:
+      <span class="format">Format: 123-456-7890</span>
+    </label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required >
+  </p>
+  <p><a href="index.html">Go Back To Home Page</a></p>
+</body>
+
+</html>

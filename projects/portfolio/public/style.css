@@ -1,24 +1,75 @@
 body {
+  width: 100%;
+  margin: 0.5in auto;
+}
+
+body.narrow {
   width: 40em;
-  margin: 1in auto;
-  display: flex;
-  align-items: center;
-  flex-direction: column ;
+  margin: 0.5in auto;
+  font-family: monospace;
+  text-align: center;
 }
 
 h1 {
-font-size: 50px;
-    font-family: Courier New, monospace;
-
+  font-family: impact;
+  letter-spacing: 3px;
+  color: rgb(55, 83, 74);
+  font-size: 40px;
+  text-align: center;
 }
 
-p {
+h2 {
+  font-family: impact;
+  letter-spacing: 5px;
+  color: rgb(233, 111, 40);
+  text-align: center;
+}
+
+div.link {
+  font-family: impact;
+  color: rgb(255, 85, 0);
+  text-align: center;
+}
+
+div.games {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  text-align: center;
+  gap: 20px;
+}
+
+div.games > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+div.games h2 {
+  margin: 1vw 2vw;
+  color: red;
+  font-family: monospace;
   font-size: 30px;
-  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-  font-weight: bold;
 }
 
-a{
-  color: brown;
-  font-family: inter;
+div.games a {
+  font-family: impact;
+  color: rgb(62, 200, 64);
+  text-decoration: underline;
+  margin: 25px 0;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+div.games a:hover {
+  opacity: 0.5;
+}
+
+div.games img {
+  width: 300px;
+  height: auto;
+}
+
+ul {
+  margin: 0 auto;
 }
