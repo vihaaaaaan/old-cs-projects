@@ -3,13 +3,6 @@ body {
   margin: 0.5in auto;
 }
 
-body.narrow {
-  width: 40em;
-  margin: 0.5in auto;
-  font-family: monospace;
-  text-align: center;
-}
-
 h1 {
   font-family: impact;
   letter-spacing: 3px;
@@ -27,8 +20,21 @@ h2 {
 
 div.link {
   font-family: impact;
-  color: rgb(255, 85, 0);
+  color: rgb(193, 114, 74);
   text-align: center;
+}
+
+div.link a {
+  font-family: impact;
+  color: rgb(192, 134, 25);
+  text-decoration: underline;
+  margin: 25px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+div.link a:hover {
+  opacity: 0.5;
 }
 
 div.games {
@@ -53,7 +59,7 @@ div.games h2 {
 }
 
 div.games a {
-  font-family: impact;
+  font-family: monospace;
   color: rgb(62, 200, 64);
   text-decoration: underline;
   margin: 25px 0;
@@ -70,6 +76,43 @@ div.games img {
   height: auto;
 }
 
-ul {
-  margin: 0 auto;
+div.game1 {
+  border: 4px solid rgb(229, 168, 36);
+
+
+}
+div.game1 a {
+  color: rgb(229, 168, 36);
+}
+
+div.game2 {
+  border: 4px solid blue;
+}
+div.game2 a {
+  color: blue;
+}
+
+div.game3 {
+  border: 4px solid green;
+}
+
+div.game3 a {
+  color: green;
+}
+
+div.game4 {
+  border: 4px solid rgb(155, 61, 61);
+}
+
+div.game4 a {
+  color: rgb(155, 61, 61);
+}
+
+div.games > div:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+div.games > div {
+  transition: transform 0.3s ease;
 }
