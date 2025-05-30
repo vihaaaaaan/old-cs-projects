@@ -52,3 +52,15 @@ h1 {
   font-size: 50px;
   position: relative
 }
+
+a {
+    font-family: monospace;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 15px;
+    color: rgb(229, 168, 36);
+}
+
+a:hover {
+  opacity: 0.7;
+}
