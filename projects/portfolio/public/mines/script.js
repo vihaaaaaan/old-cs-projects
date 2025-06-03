@@ -13,7 +13,7 @@ const multi = document.querySelector("#multi");
 const reset = (mines) => {
   for (let r = 0; r < 5; r++) {
     for (let c = 0; c < 5; c++) {
-      mines[r][c].cell.innerText = "🚪";
+      mines[r][c].cell.innerText = "❓";
       mines[r][c].mark = "";
     }
   }
@@ -61,7 +61,7 @@ for (let r = 0; r < 5; r++) {
     const tile = { cell: document.createElement("div"), mark: "", r, c };
     mines[r].push(tile);
     board.append(tile.cell);
-    tile.cell.innerText = "🚪";
+    tile.cell.innerText = "❓";
     tile.cell.onclick = (e) => {
       if (checkClick(tile)) {
         if (wage !== 0) {
