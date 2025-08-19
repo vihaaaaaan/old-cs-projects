@@ -4,5 +4,6 @@
   "{ [ < (",
   "|",
   "Double quote, Single quote, Back quote",
-  "/"
+  "/",
+  "Caret"
 ]
