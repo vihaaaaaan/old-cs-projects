@@ -8,5 +8,6 @@
   "boolean",
   "None of the above.",
   "\"hello, world!\"",
-  "(double) numberOfSeniors / totalNumberOfStudents"
+  "(double) numberOfSeniors / totalNumberOfStudents",
+  "1.0 * numberOfSeniors / totalNumberOfStudents"
 ]
