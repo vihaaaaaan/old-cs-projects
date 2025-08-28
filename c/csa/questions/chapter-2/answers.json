@@ -4,5 +4,6 @@
   "int",
   "int",
   "None of the above.",
-  "String"
+  "String",
+  "boolean"
 ]
