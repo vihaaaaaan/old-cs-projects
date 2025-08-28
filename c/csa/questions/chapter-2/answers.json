@@ -11,5 +11,6 @@
   "(double) numberOfSeniors / totalNumberOfStudents",
   "1.0 * numberOfSeniors / totalNumberOfStudents",
   "(int) (fractionSeniors * 100 + 0.5)",
-  "n % 10"
+  "n % 10",
+  "2.0"
 ]
