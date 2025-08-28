@@ -9,5 +9,6 @@
   "None of the above.",
   "\"hello, world!\"",
   "(double) numberOfSeniors / totalNumberOfStudents",
-  "1.0 * numberOfSeniors / totalNumberOfStudents"
+  "1.0 * numberOfSeniors / totalNumberOfStudents",
+  "(int) (fractionSeniors * 100 + 0.5)"
 ]
