@@ -16,7 +16,7 @@ public class Geometry {
   public double perimeterOfRectangle(double w, double l) {
     return 2*(w+l);
   }
-  public double areaOfSquare(double a, double b) {
+  public double areaOfSquare(double a) {
     return a*b;
   }
   // Add more methods here ...
