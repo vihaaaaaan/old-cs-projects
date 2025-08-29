@@ -22,5 +22,8 @@ public class Geometry {
   public double areaOfRectangle(double a, double b) {
     return a*b;
   }
+  public double areaOfTriangle(double b, double h) {
+    return (b*h)/2;
+  }
   // Add more methods here ...
 }
