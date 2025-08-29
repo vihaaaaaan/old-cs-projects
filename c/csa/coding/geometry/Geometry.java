@@ -26,7 +26,7 @@ public class Geometry {
     return (b*h)/2;
   }
   public double areaOfTrapezoid(double a, double b, double c) {
-    return ((b+b)/2)*c;
+    return ((a+b)/2)*c;
   }
   // Add more methods here ...
 }
