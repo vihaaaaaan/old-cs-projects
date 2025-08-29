@@ -6,7 +6,7 @@
   "None of the above.",
   "String",
   "boolean",
-  "None of the above.",
+  "double",
   "\"hello, world!\"",
   "(double) numberOfSeniors / totalNumberOfStudents",
   "1.0 * numberOfSeniors / totalNumberOfStudents",
