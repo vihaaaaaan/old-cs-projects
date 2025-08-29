@@ -11,7 +11,7 @@ public class Geometry {
     return a+((b-a)/2);
   }
   public double hypotenuse(double a, double b) {
-    return (Math.pow(a,2)) + (Math.pow(b,2))
+    return (Math.pow(a,2)) + (Math.pow(b,2));
   }
   // Add more methods here ...
 }
