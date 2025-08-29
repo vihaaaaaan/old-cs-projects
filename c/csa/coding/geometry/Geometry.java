@@ -13,5 +13,8 @@ public class Geometry {
   public double hypotenuse(double a, double b) {
     return Math.sqrt((Math.pow(a,2)) + (Math.pow(b,2)));
   }
+  public double perimeterOfRectangle(double w, double l) {
+    return 2*(w+l);
+  }
   // Add more methods here ...
 }
