@@ -8,7 +8,7 @@ public class Geometry {
     return side * 4;
   }
   public double midpoint(double a, double b) {
-    return a+((a-b)/2);
+    return a+((b-a)/2);
   }
   // Add more methods here ...
 }
