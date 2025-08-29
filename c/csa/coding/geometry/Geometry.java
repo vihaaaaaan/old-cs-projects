@@ -17,7 +17,7 @@ public class Geometry {
     return 2*(w+l);
   }
   public double areaOfSquare(double a) {
-    return a*b;
+    return a*a;
   }
   // Add more methods here ...
 }
