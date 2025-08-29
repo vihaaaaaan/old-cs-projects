@@ -19,5 +19,8 @@ public class Geometry {
   public double areaOfSquare(double a) {
     return a*a;
   }
+  public double areaOfRectangle(double a, double b) {
+    return a*b;
+  }
   // Add more methods here ...
 }
