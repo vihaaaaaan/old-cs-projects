@@ -31,5 +31,8 @@ public class Geometry {
   public double areaOfCircle(double a) {
     return a*a*Math.PI;
   } 
+  public double surfaceAreaOfSphere(double a) {
+    return (a*a*Math.PI)*4
+  }
   // Add more methods here ...
 }
