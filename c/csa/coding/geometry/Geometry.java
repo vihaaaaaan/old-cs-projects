@@ -28,5 +28,8 @@ public class Geometry {
   public double areaOfTrapezoid(double a, double b, double c) {
     return ((a+b)/2)*c;
   }
+  public double areaOfCircle(double a) {
+    return a*a*Math.PI;
+  } 
   // Add more methods here ...
 }
