@@ -34,5 +34,8 @@ public class Geometry {
   public double surfaceAreaOfSphere(double a) {
     return (a*a*Math.PI)*4;
   }
+  public double volumeOfSphere(double a) {
+    return(4/3)*Math.PI*a*a
+  }
   // Add more methods here ...
 }
