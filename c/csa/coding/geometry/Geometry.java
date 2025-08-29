@@ -33,5 +33,6 @@ public class Geometry {
   } 
   public double surfaceAreaOfSphere(double a) {
     return (a*a*Math.PI)*4;
+  }
   // Add more methods here ...
 }
