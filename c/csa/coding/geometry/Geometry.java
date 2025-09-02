@@ -52,5 +52,8 @@ public class Geometry {
   public double curvedSurfaceAreaOfConeFromSlantHeight(double r, double h) {
     return Math.PI*r*h;
   }
+  public double totalSurfaceAreaOfConeFromSlantHeight(double r, double h) {
+    return (Math.PI*r*h)+(r*r*Math.PI);
+  }
   // Add more methods here ...
 }
