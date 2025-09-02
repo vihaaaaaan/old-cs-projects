@@ -44,7 +44,7 @@ public class Geometry {
     return (2*Math.PI*r)*h;
   }
   public double totalSurfaceAreaOfCylinder(double r, double h) {
-    return ((2*Math.PI*r)*h)+(2*(2*Math.PI*r));
+    return ((2*Math.PI*r)*h)+(2*(r*r*Math.PI));
   }
   // Add more methods here ...
 }
