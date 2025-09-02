@@ -58,5 +58,8 @@ public class Geometry {
   public double totalSurfaceAreaOfConeFromHeight(double r, double h) {
     return (Math.PI*r*(Math.sqrt((Math.pow(r,2)) + (Math.pow(h,2)))))+(r*r*Math.PI);
   }
+  public double volumeOfCone(double r, double h) {
+    return (r*r*Math.PI)*(h/3)
+  }
   // Add more methods here ...
 }
