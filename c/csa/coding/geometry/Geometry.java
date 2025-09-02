@@ -37,5 +37,8 @@ public class Geometry {
   public double volumeOfSphere(double a) {
     return (4/3)*Math.PI*(a*a*a);
   }
+  public double circumferenceOfCircle(double a) {
+    return 2*Math.PI*a;
+  }
   // Add more methods here ...
 }
