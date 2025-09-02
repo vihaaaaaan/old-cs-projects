@@ -40,5 +40,8 @@ public class Geometry {
   public double circumferenceOfCircle(double a) {
     return 2*Math.PI*a;
   }
+  public double curvedSurfaceAreaOfCylinder(double r, double h) {
+    return (2*Math.PI*r)*h;
+  }
   // Add more methods here ...
 }
