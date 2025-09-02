@@ -49,5 +49,8 @@ public class Geometry {
   public double volumeOfCylinder(double r, double h) {
     return (r*r*Math.PI)*h;
   }
+  public double curvedSurfaceAreaOfConeFromSlantHeight(double r, double h) {
+    return Math.PI*r*h;
+  }
   // Add more methods here ...
 }
