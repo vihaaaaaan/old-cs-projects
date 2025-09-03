@@ -47,7 +47,7 @@ public class Geometry {
     return ((circumferenceOfCircle(r))*h)+(2*(areaOfCircle(r)));
   }
   public double volumeOfCylinder(double r, double h) {
-    return (r*r*Math.PI)*h;
+    return (areaOfCircle(r))*h;
   }
   public double curvedSurfaceAreaOfConeFromSlantHeight(double r, double h) {
     return Math.PI*r*h;
