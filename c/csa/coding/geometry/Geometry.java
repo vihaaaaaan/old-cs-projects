@@ -41,7 +41,7 @@ public class Geometry {
     return 2*Math.PI*a;
   }
   public double curvedSurfaceAreaOfCylinder(double r, double h) {
-    return (2*Math.PI*r)*h;
+    return (circumferenceOfCircle(r))*h;
   }
   public double totalSurfaceAreaOfCylinder(double r, double h) {
     return ((2*Math.PI*r)*h)+(2*(r*r*Math.PI));
