@@ -32,7 +32,7 @@ public class Geometry {
     return a*a*Math.PI;
   } 
   public double surfaceAreaOfSphere(double a) {
-    return (a*a*Math.PI)*4;
+    return (areaOfCircle(a))*4;
   }
   public double volumeOfSphere(double a) {
     return ((double)4/3)*Math.PI*(a*a*a);
