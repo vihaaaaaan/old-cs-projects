@@ -53,7 +53,7 @@ public class Geometry {
     return Math.PI*r*h;
   }
   public double totalSurfaceAreaOfConeFromSlantHeight(double r, double h) {
-    return (Math.PI*r*h)+(r*r*Math.PI);
+    return (Math.PI*r*h)+(areaOfCircle(r));
   }
   public double totalSurfaceAreaOfConeFromHeight(double r, double h) {
     return (Math.PI*r*(hypotenuse(r,h)))+(areaOfCircle(r));
