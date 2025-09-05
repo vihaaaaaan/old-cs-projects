@@ -6,5 +6,7 @@
   "int",
   "boolean",
   "String",
-  "None of the above."
+  "None of the above.",
+  null,
+  "declaration"
 ]
