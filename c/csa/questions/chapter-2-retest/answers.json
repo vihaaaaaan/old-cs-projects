@@ -3,5 +3,6 @@
   "4",
   "int",
   "double",
-  "int"
+  "int",
+  "boolean"
 ]
