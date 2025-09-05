@@ -8,5 +8,8 @@
   "String",
   "None of the above.",
   null,
-  "declaration"
+  "declaration",
+  [
+    "(double) a / b"
+  ]
 ]
