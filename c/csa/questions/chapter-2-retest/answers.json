@@ -8,7 +8,7 @@
   "String",
   "double",
   "String",
-  "declaration",
+  "it is not an expression because it is a declaration",
   [
     "(double) a / (double) b",
     "(double) a / b",
