@@ -1,5 +1,6 @@
 [
   "System.out.print(\"hello\");",
   "4",
-  "int"
+  "int",
+  "double"
 ]
