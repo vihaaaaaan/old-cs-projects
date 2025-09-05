@@ -14,5 +14,8 @@
     "(double) a / b",
     "(double) (a / (double) b)",
     "a / (double) b"
+  ],
+  [
+    "n % 2 == 0"
   ]
 ]
