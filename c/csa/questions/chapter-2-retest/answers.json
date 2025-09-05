@@ -7,7 +7,7 @@
   "boolean",
   "String",
   "None of the above.",
-  null,
+  "String",
   "declaration",
   [
     "(double) a / (double) b",
