@@ -22,5 +22,6 @@
   "18",
   "1.0",
   "0.0",
-  "0"
+  "0",
+  "It does not work when n is negative"
 ]
