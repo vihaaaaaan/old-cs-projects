@@ -4,5 +4,6 @@
   "int",
   "double",
   "int",
-  "boolean"
+  "boolean",
+  "String"
 ]
