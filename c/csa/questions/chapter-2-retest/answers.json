@@ -12,6 +12,7 @@
   [
     "(double) a / (double) b",
     "(double) a / b",
-    "(double) (a / (double) b)"
+    "(double) (a / (double) b)",
+    "a / (double) b"
   ]
 ]
