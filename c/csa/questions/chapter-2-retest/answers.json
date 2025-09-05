@@ -24,5 +24,6 @@
   "0.0",
   "0",
   "It does not work when n is negative",
-  "5"
+  "5",
+  "(x*13-5)/2%7+1"
 ]
