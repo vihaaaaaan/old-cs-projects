@@ -32,7 +32,10 @@ public class AssessmentSqrt2 {
     return (a-b)/2;
   }
   public double randomCoordinate() {
-    return Math.random()*2;
+    return Math.random()*2.0;
+  }
+  public double graphicalCoordinate(double a, double b, double c) {
+    return b+(a/2.0)*c;
   }
 
 
