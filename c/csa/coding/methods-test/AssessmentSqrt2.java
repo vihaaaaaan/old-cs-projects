@@ -15,7 +15,7 @@ public class AssessmentSqrt2 {
   }
 
   public void exicted(a) {
-    return a+"!!!";
+    System.out.print(a+"!!!");
   }
 
 }
