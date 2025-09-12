@@ -14,7 +14,7 @@ public class AssessmentSqrt2 {
     return Math.abs(a-b);
   }
 
-  public String exicted(String a) {
+  public void exicted(a) {
     return a+"!!!";
   }
 
