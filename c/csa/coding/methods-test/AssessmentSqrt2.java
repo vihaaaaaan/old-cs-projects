@@ -5,7 +5,7 @@ public class AssessmentSqrt2 {
 
   // Write methods here. They should be public but not static.
   public double force(double mass, double acc) {
-    return mass*acc
-  };
+    return mass*acc;
+  }
 
 }
