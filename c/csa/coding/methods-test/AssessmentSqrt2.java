@@ -25,6 +25,9 @@ public class AssessmentSqrt2 {
   public String doubleTalk(String a) {
     return a+" "+a;
   }
+  public String excitedDoubleTalk(String a){
+    return a+" "+a+"!!!";
+  }
 
 
 }
