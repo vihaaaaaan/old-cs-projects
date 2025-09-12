@@ -13,9 +13,14 @@ public class AssessmentSqrt2 {
   public double distance(double a, double b) {
     return Math.abs(a-b);
   }
+  public double distance2d(double x1, double y1, double x2, double y2) {
 
+  }
   public double manhattanDistance(double x1, double y1, double x2, double y2) {
-    return x1+y2;
+
+  }
+  public void exicted(a) {
+    System.out.print(a+"!!!")
   }
 
 }
