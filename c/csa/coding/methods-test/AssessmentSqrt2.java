@@ -4,5 +4,8 @@ public class AssessmentSqrt2 {
   public static final double C = 299792458.0;
 
   // Write methods here. They should be public but not static.
+  public double force(double mass, double acc) {
+    return mass*acc
+  };
 
 }
