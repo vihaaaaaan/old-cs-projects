@@ -58,7 +58,7 @@ public class EstimatePi implements ImageGenerator {
   // half of `length` away from `start`.
 
 public double estimate(int count, int iterations) {
-  return ((double) iterations/count)*4;
+  return ((double) count/iterations)*4;
 }
   // TODO 5: Write a method named estimate that takes two int arguments,
   // `count`, and `iterations` representing the count of randomly thrown
