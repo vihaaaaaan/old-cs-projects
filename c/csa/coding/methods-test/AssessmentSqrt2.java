@@ -31,6 +31,9 @@ public class AssessmentSqrt2 {
   public double toCenter(double a, double b) {
     return (a-b)/2;
   }
+  public double randomCoordinate() {
+    return Math.random()*2
+  }
 
 
 }
