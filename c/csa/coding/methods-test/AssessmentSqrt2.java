@@ -10,5 +10,8 @@ public class AssessmentSqrt2 {
   public double energy(double mass) {
     return mass*C*C;
   }
+  public double distance(double a, double b) {
+    return Math.abs(a-b);
+  }
 
 }
