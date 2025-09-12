@@ -28,6 +28,9 @@ public class AssessmentSqrt2 {
   public String excitedDoubleTalk(String a){
     return a+" "+a+"!!!";
   }
+  public double toCenter(double a, double b) {
+    return (a-b)/2;
+  }
 
 
 }
