@@ -19,7 +19,7 @@ public class AssessmentSqrt2 {
   public double manhattanDistance(double x1, double y1, double x2, double y2) {
 
   }
-  public void exicted(a) {
+  public String exicted(String a) {
     System.out.print(a+"!!!");
   }
 
