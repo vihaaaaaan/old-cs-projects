@@ -7,5 +7,8 @@ public class AssessmentSqrt2 {
   public double force(double mass, double acc) {
     return mass*acc;
   }
+  public double energy(double mass) {
+    return mass*C*C;
+  }
 
 }
