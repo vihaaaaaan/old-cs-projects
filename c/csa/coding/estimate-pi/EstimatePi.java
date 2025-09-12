@@ -12,10 +12,18 @@ public class EstimatePi implements ImageGenerator {
   // YOUR CODE GOES HERE - fill out the methods described in the five
   // TODO items below. Note that the first four of these methods can be
   // lifted from the unit Math.sqrt(2) assessment you just took.
-  public double toCenter(double a, double b) {
-    return (a-b)/2;
+  public double toCenter(double space, double size) {
+    return (space-size)/2;
   }
-
+  public double randomCoordinate() {
+    return Math.random()*2.0;
+  }
+  public double distance2d(double x1, double y1, double x2, double y2) {
+    return Math.sqrt(Math.pow((x2-x1),2) + Math.pow((y2-y1),2));
+  }
+  public double graphicalCoordinate(double a, double b, double c) {
+    return b+(a/2.0)*c;
+  }
   // TODO 1: Write a method named toCenter that takes two doubles,
   // `space` and `size`, and returns a double specifying where to
   // position the start of a line of length `size` within a space of
@@ -49,7 +57,9 @@ public class EstimatePi implements ImageGenerator {
   // if the coordinate was 1.0, it would return the value that is one
   // half of `length` away from `start`.
 
-
+public double estimate(int count, int iterations) {
+  return (iterations/count)*4
+}
   // TODO 5: Write a method named estimate that takes two int arguments,
   // `count`, and `iterations` representing the count of randomly thrown
   // darts that landed in the circle and the number of total darts
