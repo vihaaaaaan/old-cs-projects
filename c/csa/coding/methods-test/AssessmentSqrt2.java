@@ -20,7 +20,7 @@ public class AssessmentSqrt2 {
 
   }
   public String exicted(String a) {
-    System.out.print(a+"!!!");
+    return a+"!!!";
   }
 
 }
