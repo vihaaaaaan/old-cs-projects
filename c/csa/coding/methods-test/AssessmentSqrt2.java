@@ -14,7 +14,7 @@ public class AssessmentSqrt2 {
     return Math.abs(a-b);
   }
   public double distance2d(double x1, double y1, double x2, double y2) {
-return 2
+return 2;
   }
   public double manhattanDistance(double x1, double y1, double x2, double y2) {
     return Math.abs(x1-x2) +Math.abs(y1-y2);
