@@ -14,9 +14,9 @@ public class SimpleGraphics implements ImageGenerator {
   public void draw(Graphics g, int width, int height) {
     g.setColor(Color.WHITE);
     g.fillRect(0, 0, width, height);
-
+int radius = 100
     g.setColor(Color.BLUE);
-    g.fillOval(width / 2-100, height /2-100, 200, 200);
+    g.fillOval(width / 2-radius, height /2-radius, 200, 200);
 
   }
 
