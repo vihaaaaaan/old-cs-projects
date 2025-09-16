@@ -16,7 +16,7 @@ public class SimpleGraphics implements ImageGenerator {
     g.fillRect(0, 0, width, height);
 
     g.setColor(Color.BLUE);
-    g.fillOval(width / 3, height /4, 200, 200);
+    g.fillOval(width / 2-100, height /4-100, 200, 200);
 
   }
 
