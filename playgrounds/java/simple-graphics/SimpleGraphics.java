@@ -21,6 +21,7 @@ public class SimpleGraphics implements ImageGenerator {
     g.fillOval((width / 4)*3-radius, height /2-radius, 200, 200);
     g.fillOval(width/2-50, height/8-25, 50, 50);
     g.fillOval(width/2, height/8-25, 50, 50);
+    g.rect(width/2, height/8, 100, 100);
 
   }
 
