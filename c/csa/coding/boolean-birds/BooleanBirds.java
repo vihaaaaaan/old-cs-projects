@@ -27,6 +27,10 @@ public class BooleanBirds {
   public boolean isFlibbleBird (boolean r, boolean sp) {
   return !r&&sp;
  }
+public boolean isGlobbyBird (boolean r, boolean sp) {
+  return !r&&!sp;
+ }
+
 
 
 }
