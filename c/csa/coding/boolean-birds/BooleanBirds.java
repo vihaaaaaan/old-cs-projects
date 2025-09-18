@@ -39,6 +39,9 @@ public boolean eatsWorms (boolean r, boolean sp) {
  public boolean eatsFish (boolean r, boolean sp) {
   return !(r&&!sp);
  }
+public boolean eatsMice (boolean r, boolean sp) {
+  return !(r&&sp);
+ }
 
 
 
