@@ -19,7 +19,7 @@
 
 public class BooleanBirds {
  public boolean isFlobbyBird (boolean r, boolean sp) {
-  return red&&spotted;
+  return r&&sp;
  }
 
 
