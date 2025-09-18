@@ -30,6 +30,9 @@ public class BooleanBirds {
 public boolean isGlobbyBird (boolean r, boolean sp) {
   return !r&&!sp;
  }
+public boolean eatsWorms (boolean r, boolean sp) {
+  return !(!r&&!sp);
+ }
 
 
 
