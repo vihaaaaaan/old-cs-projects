@@ -14,18 +14,36 @@ public class TwentyQuestions {
             System.out.println("Is it a pet (y/n)?");
             answer = scan.nextLine();
             if (answer.equals("y")) {
-                System.out.println("Do you need to walk it? (y/n)");
+                System.out.println("Does it live in an encloser most of the time? (y/n)");
                 answer = scan.nextLine();
                 if (answer.equals("y")) {
-                    System.out.println("I guess a dog! Click on run to play again.");
+                    System.out.println("Does it have feathers? (y/n)");
+                    answer = scan.nextLine();
+                    if (answer.equals("y")) {
+                        System.out.println("I guess a parrot! Click on run to play again.");
+                    } else {
+                        System.out.println("I guess a guinea pig! Click on run to play again.");
+                    }
                 } else {
-                    System.out.println("I guess a cat! Click on run to play again.");
+                    System.out.println("Does it need to be walked? (y/n)");
+                    answer = scan.nextLine();
+                    if (answer.equals("y")) {
+                        System.out.println("I guess a dog! Click on run to play again.");
+                    } else {
+                        System.out.println("I guess a cat! Click on run to play again.");
+                    }
                 }
             } else {
                 System.out.println("Does it live in the water? (y/n)");
                 answer = scan.nextLine();
                 if (answer.equals("y")) {
-                    System.out.println("I guess a dolphin! Click on run to play again.");
+                    System.out.println("Does it live in the ocean? (y/n)");
+                    answer = scan.nextLine();
+                    if (answer.equals("y")) {
+                        System.out.println("I guess a dolphin! Click on run to play again.");
+                    } else {
+                        System.out.println("I guess a platypus! Click on run to play again.");
+                    }
                 } else {
                     System.out.println("Does it live in the desert? (y/n)");
                     answer = scan.nextLine();
@@ -51,10 +69,34 @@ public class TwentyQuestions {
                         System.out.println("I guess a turtle! Click on run to play again.");
                     }
                 } else {
-                    System.out.println("I guess a fish! Click on run to play again.");
+                    System.out.println("Is it a crustation? (y/n)");
+                    answer = scan.nextLine();
+                    if (answer.equals("y")) {
+                        System.out.println("I guess a crab! Click on run to play again.");
+                    } else {
+                        System.out.println("I guess a fish! Click on run to play again.");
+                    }
                 }
             } else {
-                System.out.println("I guess a frog! Click on run to play again.");
+                System.out.println("Is it a repltile? (y/n)");
+                answer = scan.nextLine();
+                if (answer.equals("y")) {
+                    System.out.println("Does it have feet? (y/n)");
+                    answer = scan.nextLine();
+                    if (answer.equals("y")) {
+                        System.out.println("I guess a lizard! Click on run to play again.");
+                    } else {
+                        System.out.println("I guess a snake! Click on run to play again.");
+                    }
+                } else {
+                    System.out.println("Is it a insect? (y/n)");
+                    answer = scan.nextLine();
+                    if (answer.equals("y")) {
+                        System.out.println("I guess a beattle! Click on run to play again.");
+                    } else {
+                        System.out.println("I guess a frog! Click on run to play again.");
+                    }
+                }
             }
         }
     }
