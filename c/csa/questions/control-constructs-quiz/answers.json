@@ -7,5 +7,6 @@
   "condition.",
   "body.",
   "Initializer, condition, updater, body.",
-  "You do not need the true because the boolean expression won will already be true or not you should not be comparing to booleans just checking if won is true."
+  "You do not need the true because the boolean expression won will already be true or not you should not be comparing to booleans just checking if won is true.",
+  "You dont need the retrun statements you can just say return won %% !cheated and that will eather return false or true."
 ]
