@@ -2,5 +2,6 @@
   "for",
   "while",
   "boolean",
-  "initializer."
+  "initializer.",
+  "condition."
 ]
