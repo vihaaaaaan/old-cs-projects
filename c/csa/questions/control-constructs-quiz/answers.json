@@ -1,5 +1,6 @@
 [
   "for",
   "while",
-  "boolean"
+  "boolean",
+  "initializer."
 ]
