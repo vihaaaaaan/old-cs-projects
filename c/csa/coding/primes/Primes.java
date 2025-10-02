@@ -26,6 +26,7 @@ public class Primes {
         count++;
       }
     }
+    return count;
   }
 }
 
