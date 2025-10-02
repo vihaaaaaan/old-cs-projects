@@ -12,9 +12,9 @@ public class Primes {
     }
     for (int i=2;i<(Math.sqrt(a)+2); i++){
       if(a/i){
-        return false
+        return false;
       }
 
   }
-  return true
+  return true;
 }
