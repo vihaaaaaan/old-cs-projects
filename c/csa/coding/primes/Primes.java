@@ -12,7 +12,7 @@ public class Primes {
       return false;
     }
     for (int i = 2; i <= Math.sqrt(a); i++) {
-      if (((double) a / i) % 1 == 0) {
+      if (a %i== 0) {
         return false;
       }
     }
