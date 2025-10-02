@@ -6,7 +6,15 @@
  */
 
 public class Primes {
+  public boolean isPrime(int a){
+    if(a<=1){
+        return false;
+    }
+    for (int i=2;i<(Math.sqrt(a)+2); i++){
+      if(a/i){
+        return false
+      }
 
-
-
+  }
+  return true
 }
