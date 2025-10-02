@@ -6,18 +6,16 @@
  */
 
 public class Primes {
-  public boolean isPrime(int a){
-    if(a<=1){
-        return false;
-    }else if(a==2){
-      return true;
+
+  public boolean isPrime(int a) {
+    if (a <= 1) {
+      return false;
     }
-    for (int i=2;i<(Math.sqrt(a)+1); i++){
-      if(((double)a/i)%1==0){
+    for (int i = 2; i <= Math.sqrt(a); i++) {
+      if (((double) a / i) % 1 == 0) {
         return false;
       }
-
+    }
+    return true;
   }
-  return true;
-}
 }
