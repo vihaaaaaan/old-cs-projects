@@ -28,6 +28,18 @@ public class Primes {
     }
     return count;
   }
+
+  public int numberOfTwinPrimePairsBelow(int a) {
+    int count = 0;
+    for (int i=0; i<a; i++) {
+      if (isPrime(i)&&isPrime(i+2)){
+        count++;
+      }
+
+    }
+    return count;
+  }
 }
+
 
 
