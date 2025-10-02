@@ -11,7 +11,7 @@ public class Primes {
         return false;
     }
     for (int i=2;i<(Math.sqrt(a)); i++){
-      if((a/i)%1==0){
+      if(((double)a/i)%1==0){
         return false;
       }
 
