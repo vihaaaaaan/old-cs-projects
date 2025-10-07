@@ -8,5 +8,6 @@
   "20",
   "6",
   "The sum of the numbers 1, 2, 3, 4, 5, 6, 7, 8, and 9",
-  "When Math.random() returns a number less that 0.01"
+  "When Math.random() returns a number less that 0.01",
+  "It tests whether there are more than limit prime numbers below max."
 ]
