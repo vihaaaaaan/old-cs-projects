@@ -14,5 +14,12 @@ import com.gigamonkeys.bhs.assignments.Numbers;
  */
 
 public class CountBootup {
-
+ public int countEvens (int n, Numbers numbers) {
+  for (int i =0; i<numbers; i++){
+    if(numbers.nextNumber()%2==0){
+      n++
+    }
+  }
+  return n;
+ }
 }
