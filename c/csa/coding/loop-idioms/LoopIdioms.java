@@ -15,7 +15,7 @@ import com.gigamonkeys.bhs.assignments.Numbers;
 
 public class LoopIdioms {
   public int sum (int a, Numbers numbers) {
-    int count = 0
+    int count = 0;
     for(int i= 0; i<a; i++) {
 count += nextNumber(0);
     }
