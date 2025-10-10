@@ -1,0 +1,18 @@
+import com.gigamonkeys.bhs.assignments.Numbers;
+
+/*
+ * Most of the methods you write here will need to use the Numbers class
+ * imported above. It is just another class that you can use as a parameter type
+ * as indicated by the instructions. For instance if you were told to write a
+ * method named foo that takes a Numbers object and returns the sum of two
+ * numbers returned by its nextNumber method you would write:
+ *
+ *   public int foo(Numbers numbers) {
+ *     return numbers.nextNumber() + numbers.nextNumber();
+ *   }
+ *
+ */
+
+public class LoopIdioms {
+
+}
