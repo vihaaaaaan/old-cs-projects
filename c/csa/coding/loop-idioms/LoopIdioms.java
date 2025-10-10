@@ -78,9 +78,9 @@ public class LoopIdioms {
     while(num<limit) {
 num = numbers.nextNumber();
       if(num>limit) {
-        return num;
+        
       }
     }
-
+return num;
   }
 }
