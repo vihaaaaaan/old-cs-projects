@@ -34,7 +34,7 @@ public class LoopIdioms {
     int count = 0;
     int num = 0;
     for (int i=0; i<n; i++) {
-num = numbers.nextNumber;
+num = numbers.nextNumber();
       if((double)num()%2==0){
         sum += num();
         count++;
