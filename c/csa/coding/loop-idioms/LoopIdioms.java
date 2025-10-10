@@ -14,12 +14,19 @@ import com.gigamonkeys.bhs.assignments.Numbers;
  */
 
 public class LoopIdioms {
-  public int sum (int a, Numbers numbers) {
+
+  public int sum(int a, Numbers numbers) {
     int count = 0;
-    for(int i= 0; i<a; i++) {
-count += numbers.nextNumber();
+    for (int i = 0; i < a; i++) {
+      count += numbers.nextNumber();
     }
     return count;
   }
-
+  public double average (int n, Numbers numbers) {
+    int count = 0;
+    for (int i=0; i<n;i++) {
+      count+= numbers.nextNumber();
+    }
+    return count/n;
+  }
 }
