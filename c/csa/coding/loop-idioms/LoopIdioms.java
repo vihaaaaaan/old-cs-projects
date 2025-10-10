@@ -27,6 +27,6 @@ public class LoopIdioms {
     for (int i=0; i<n;i++) {
       count+= numbers.nextNumber();
     }
-    return count/n;
+    return (double)count/n;
   }
 }
