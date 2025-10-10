@@ -73,9 +73,9 @@ public class LoopIdioms {
     }
     return true;
   }
-  public int allSmallerThan(int n, int limit, Numbers numbers) {
+  public int allSmallerThan( int limit, Numbers numbers) {
     int num = 0;
-    for (int i = 0; i<n; i++) {
+    while(num<limit) {
 num = numbers.nextNumber();
       if(num>limit) {
         return num;
