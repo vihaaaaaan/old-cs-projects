@@ -77,7 +77,7 @@ public class LoopIdioms {
     int num = 0;
     while(num<limit) {
 num = numbers.nextNumber();
-      if(num>limit) {
+      if(num>=limit) {
         
       }
     }
