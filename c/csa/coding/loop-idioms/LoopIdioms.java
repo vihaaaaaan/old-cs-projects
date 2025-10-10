@@ -67,7 +67,7 @@ public class LoopIdioms {
   }
   public boolean allSmallerThan(int n, int limit, Numbers numbers) {
     for (int i = 0; i<n; i++) {
-      if(numbers.nextNumber()>limit) {
+      if(numbers.nextNumber()>=limit) {
         return false;
       }
     }
