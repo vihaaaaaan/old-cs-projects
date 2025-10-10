@@ -22,26 +22,29 @@ public class LoopIdioms {
     }
     return count;
   }
-  public double average (int n, Numbers numbers) {
+
+  public double average(int n, Numbers numbers) {
     int count = 0;
-    for (int i=0; i<n;i++) {
-      count+= numbers.nextNumber();
+    for (int i = 0; i < n; i++) {
+      count += numbers.nextNumber();
     }
-    return (double)count/n;
+    return (double) count / n;
   }
-  public double averageEvens (int n, Numbers numbers) {
-    int sum =0;
+
+  public double averageEvens(int n, Numbers numbers) {
+    int sum = 0;
     int count = 0;
     int num = 0;
-    for (int i=0; i<n; i++) {
-num = numbers.nextNumber();
-      if((double)num%2==0){
+    for (int i = 0; i < n; i++) {
+      num = numbers.nextNumber();
+      if ((double) num % 2 == 0) {
         sum += num;
         count++;
       }
     }
-    return (double) sum/count;
+    return (double) sum / count;
   }
-
+  public double averageNEvens(int n, Numbers numbers) {
+    return 2
+  }
 }
-
