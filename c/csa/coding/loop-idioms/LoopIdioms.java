@@ -45,6 +45,6 @@ public class LoopIdioms {
     return (double) sum / count;
   }
   public double averageNEvens(int n, Numbers numbers) {
-    return 2
+    return 2;
   }
 }
