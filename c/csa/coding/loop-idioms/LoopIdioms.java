@@ -29,7 +29,7 @@ public class LoopIdioms {
     }
     return (double)count/n;
   }
-  public double averageEvens (int n, Numbers numbers) {
+  public double averageNEvens (int n, Numbers numbers) {
     int count =0;
     for (int i=0; i<n; i++) {
       if((double)numbers.nextNumber()%2==0){
@@ -38,5 +38,6 @@ public class LoopIdioms {
     }
     return (double) count/n;
   }
+
 }
 
