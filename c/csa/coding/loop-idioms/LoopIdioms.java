@@ -45,6 +45,16 @@ public class LoopIdioms {
     return (double) sum / count;
   }
   public double averageNEvens(int n, Numbers numbers) {
-    return 2;
+  int sum = 0;
+    int count = 0;
+    int num = 0;
+    for (int i = 0; i < n; i++) {
+      num = numbers.nextNumber();
+      if ((double) num % 2 == 0) {
+        sum += num;
+        count++;
+      }
+    }
+    return (double) sum / count;
   }
 }
