@@ -93,5 +93,6 @@ public class LoopIdioms {
         return count;
       }
     }
+    return -1;
   }
 }
