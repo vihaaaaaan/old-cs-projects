@@ -48,7 +48,7 @@ public class LoopIdioms {
   int sum = 0;
     int count = 0;
     int num = 0;
-    for (int i = 0; i < n; i++) {
+    while(count!=n) {
       num = numbers.nextNumber();
       if ((double) num % 2 == 0) {
         sum += num;
