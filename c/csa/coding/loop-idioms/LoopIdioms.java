@@ -32,9 +32,11 @@ public class LoopIdioms {
   public double averageEvens (int n, Numbers numbers) {
     int sum =0;
     int count = 0;
+    int num = 0;
     for (int i=0; i<n; i++) {
-      if((double)numbers.nextNumber()%2==0){
-        sum += numbers.nextNumber();
+num = numbers.nextNumber;
+      if((double)num()%2==0){
+        sum += num();
         count++;
       }
     }
