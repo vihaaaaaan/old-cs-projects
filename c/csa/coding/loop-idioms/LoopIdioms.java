@@ -73,7 +73,7 @@ public class LoopIdioms {
     }
     return true;
   }
-  public int allSmallerThan( int limit, Numbers numbers) {
+  public int firstBiggerThan( int limit, Numbers numbers) {
     int num = 0;
     while(num<limit) {
 num = numbers.nextNumber();
