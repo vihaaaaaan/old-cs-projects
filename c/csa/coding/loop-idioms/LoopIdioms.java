@@ -75,7 +75,7 @@ public class LoopIdioms {
   }
   public int firstBiggerThan( int limit, Numbers numbers) {
     int num = 0;
-    while(num0<=limit) {
+    while(num<=limit) {
 num = numbers.nextNumber();
       if(num>limit) {
         
