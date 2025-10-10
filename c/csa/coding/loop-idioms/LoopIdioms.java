@@ -90,7 +90,7 @@ public class LoopIdioms {
     for (int i = 0; i<n; i++){
       count++;
       if (numbers.nextNumber()>limit){
-        return count;
+        return count-1;
       }
     }
     return -1;
