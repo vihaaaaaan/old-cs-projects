@@ -38,7 +38,7 @@ public class LoopIdioms {
         count++;
       }
     }
-    return (double) sum/n;
+    return (double) sum/count;
   }
 
 }
