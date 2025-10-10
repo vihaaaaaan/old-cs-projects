@@ -55,6 +55,6 @@ public class LoopIdioms {
         count++;
       }
     }
-    return (double) sum / count;
+    return (double) sum / n;
   }
 }
