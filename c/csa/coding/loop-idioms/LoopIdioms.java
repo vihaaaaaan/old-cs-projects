@@ -58,6 +58,11 @@ public class LoopIdioms {
     return (double) sum / n;
   }
   public boolean anyBiggerThan(int n, int limit, Numbers numbers) {
-    return true;
+    for (int i = 0; i<n; i++) {
+      if(numbers.nextNumber()>limit) {
+        return true;
+      }
+    }
+    return false.
   }
 }
