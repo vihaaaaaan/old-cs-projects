@@ -65,4 +65,12 @@ public class LoopIdioms {
     }
     return false;
   }
+  public boolean anySmallerThan(int n, int limit, Numbers numbers) {
+    for (int i = 0; i<n; i++) {
+      if(numbers.nextNumber()>limit) {
+        return false;
+      }
+    }
+    return true;
+  }
 }
