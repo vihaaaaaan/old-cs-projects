@@ -57,4 +57,7 @@ public class LoopIdioms {
     }
     return (double) sum / n;
   }
+  public boolean anyBiggerThan(int n, int limit, Numbers numbers) {
+    return true;
+  }
 }
