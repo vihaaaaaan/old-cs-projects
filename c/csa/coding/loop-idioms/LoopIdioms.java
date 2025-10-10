@@ -95,4 +95,15 @@ public class LoopIdioms {
     }
     return -1;
   }
+  public int countOdds (int n, Numbers numbers) {
+    int count = 0;
+    int num = 0;
+    for (int i=0; i<n; i++) {
+      num = numbers.nextNumber();
+      if(num%2.0!=0){
+        count++;
+      }
+    }
+    return count;
+  }
 }
