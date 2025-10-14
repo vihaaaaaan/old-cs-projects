@@ -111,7 +111,7 @@ public class LoopIdioms {
     for (int i = 0; i < n; i++) {
       int num = numbers.nextNumber();
       for (int o = 0; o < m; o++) {
-        count += (numN * numbers.nextNumber());
+        count += (num * numbers.nextNumber());
       }
     }
     return count;
