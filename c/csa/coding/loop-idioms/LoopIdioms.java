@@ -106,13 +106,15 @@ public class LoopIdioms {
     }
     return count;
   }
-  public int sumOfProducts (int n, int m, Numbers numbers) {
-    int num = 0;
-    for (int i=0; i<n; i++) {
-      num = numbers.nextNumber();
-      for (int j=0; j<m; j++) {
-        num*numbers;
+  public int sumOfProducts(int n, int m, Numbers numbers) {
+    int count = 0;
+    for (int i = 0; i < n; i++) {
+      int numN = numbers.nextNumber();
+      for (int o = 0; o < m; o++) {
+        count += (numN * numbers.nextNumber());
       }
     }
+    return count;
   }
+
 }
