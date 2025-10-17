@@ -4,5 +4,6 @@ public class Sieve {
     for (int i=0; i<n;i++){
       nums[i] = i;
     }
+    return nums;
   } 
 }
