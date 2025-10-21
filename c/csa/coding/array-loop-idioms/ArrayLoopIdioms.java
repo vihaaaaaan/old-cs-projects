@@ -20,7 +20,7 @@ public class ArrayLoopIdioms {
   public int sum (int[]a) {
     int count = 0;
     for (int aa:a) {
-      count +=a;
+      count +=aa;
     }
     return count;
   }
