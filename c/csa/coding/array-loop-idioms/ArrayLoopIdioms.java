@@ -27,4 +27,13 @@ public class ArrayLoopIdioms {
   public double average (int[]a) {
     return (double) sum(a)/a.length;
   } 
+  public double averageEvens (int[]a) {
+    int count = 0;
+    for (int aa:a) {
+      if((double)aa%2==0) {
+        count += aa;
+      }
+    }
+    return (double)count/countEvens(a);
+  }
 }
