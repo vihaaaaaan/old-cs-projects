@@ -55,4 +55,12 @@ public class ArrayLoopIdioms {
     }
     return false;
   }
+  public boolean allSmallerThan (int a, int[]b) {
+    for (int aa:b) {
+      if (aa>a) {
+        return false;
+      }
+    }
+    return true.
+  }
 }
