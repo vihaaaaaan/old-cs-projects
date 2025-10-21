@@ -47,4 +47,12 @@ public class ArrayLoopIdioms {
     }
     return (double)count/countt;
   }
+  public boolean anyBiggerThan (int a, int[]b) {
+    for (int aa:b) {
+      if (aa>a){
+        return true;
+      }
+    }
+    return false;
+  }
 }
