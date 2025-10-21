@@ -24,4 +24,12 @@ public class ArrayLoopIdioms {
     }
     return count;
   }
+  public double average (int[]a) {
+    int ave = 0;
+    for (int aa:a) {
+      int ave += aa;
+    }
+    int ave = ave/a.length;
+    return ave;
+  } 
 }
