@@ -61,6 +61,6 @@ public class ArrayLoopIdioms {
         return false;
       }
     }
-    return true.
+    return true;
   }
 }
