@@ -63,4 +63,12 @@ public class ArrayLoopIdioms {
     }
     return true;
   }
+  public int firstBiggerThan (int a; int[]b) {
+    for (int aa:b) {
+      if (aa>a){
+        return aa;
+      }
+    }
+    return -1;
+  }
 }
