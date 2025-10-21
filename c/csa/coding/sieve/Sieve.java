@@ -17,7 +17,7 @@ public class Sieve {
   }
   public int[] clearMultiples(int[] a, int b){
     for(int i=0; i<a.length; i++) {
-      if(((double)a[i]/b)%1==0) {
+      if(((double)a[i]/b)%1==0&&i!==0) {
         a[i]=0;
       }
     }
