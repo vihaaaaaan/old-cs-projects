@@ -17,4 +17,11 @@ public class ArrayLoopIdioms {
     }
     return count;
   }
+  public int sum (int[]a) {
+    int count = 0;
+    for (int aa:a) {
+      count +=a;
+    }
+    return count;
+  }
 }
