@@ -45,6 +45,6 @@ public class ArrayLoopIdioms {
         countt++;
       }
     }
-    count/countt;
+    return count/countt;
   }
 }
