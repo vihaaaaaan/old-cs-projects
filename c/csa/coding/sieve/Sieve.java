@@ -25,13 +25,11 @@ public class Sieve {
   }
 
   public int[] nonZeros(int[] a) {
-    int count = countNonZeros(a);
-    int[] b = new int[count];
-    int countt = 0;
-    for (int i=0; i<a.length; i++) {
+    int[] b = new int[countNonZeros(a)];
+    int i=0;
+    for (int aa:a) {
       if (a[i]!=0) {
-        b[countt]=a[i];
-        countt++;
+        b[i++]=a[i];
       }
     }
     return b;
