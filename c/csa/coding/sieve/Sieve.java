@@ -46,5 +46,6 @@ public class Sieve {
         return a[i];
       }
     }
+    return 0;
   }
 }
