@@ -36,9 +36,9 @@ public class Sieve {
   }
 
   public int nextNonZero(int[]a, int b) {
-    for(int aa+1:a) {
-      if (aa!=0) {
-        return aa;
+    for(int i=b+1; i<a.length; i++) {
+      if (a[i]!=0) {
+        return a[i];
       }
     }
     return 0;
