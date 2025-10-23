@@ -18,11 +18,10 @@ public class Sieve {
     return count;
   }
 
-  public int[] clearMultiples(int[] a, int b) {
+  public void clearMultiples(int[] a, int b) {
     for (int i = b*2; i < a.length; i+=b) {
       a[i] = 0;
     }
-    return a;
   }
 
   public int[] nonZeros(int[] a) {
