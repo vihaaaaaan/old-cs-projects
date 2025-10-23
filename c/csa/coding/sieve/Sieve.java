@@ -42,7 +42,7 @@ public class Sieve {
 
   public int nextNonZero(int[]a, int b) {
     for(int i=b+1; i<a.length; i++) {
-      if (a[i]>0) {
+      if (a[i]!=0) {
         return a[i];
       }
     }
