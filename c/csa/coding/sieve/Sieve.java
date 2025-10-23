@@ -40,7 +40,7 @@ public class Sieve {
     return b;
   }
 
-  public int nextNonZeros(int[]a, int b) {
+  public int nextNonZero(int[]a, int b) {
     for(int i=b; i<a.length; i++) {
       if (a[i]>0) {
         return a[i];
