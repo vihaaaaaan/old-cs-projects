@@ -28,8 +28,8 @@ public class Sieve {
     int[] b = new int[countNonZeros(a)];
     int i=0;
     for (int aa:a) {
-      if (a[i]!=0) {
-        b[i++]=a[i];
+      if (aa!=0) {
+        b[i++]=aa;
       }
     }
     return b;
