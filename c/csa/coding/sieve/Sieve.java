@@ -10,7 +10,7 @@ public class Sieve {
 
   public int countNonZeros(int[] a) {
     int count = 0;
-    for (int aa:a) {
+    for (int aa : a) {
       if (aa > 0) {
         count++;
       }
@@ -19,34 +19,39 @@ public class Sieve {
   }
 
   public void clearMultiples(int[] a, int b) {
-    for (int i = b*2; i < a.length; i+=b) {
+    for (int i = b * 2; i < a.length; i += b) {
       a[i] = 0;
     }
   }
 
   public int[] nonZeros(int[] a) {
     int[] b = new int[countNonZeros(a)];
-    int i=0;
-    for (int aa:a) {
-      if (aa!=0) {
-        b[i++]=aa;
+    int i = 0;
+    for (int aa : a) {
+      if (aa != 0) {
+        b[i++] = aa;
       }
     }
     return b;
   }
 
-  public int nextNonZero(int[]a, int b) {
-    for(int i=b+1; i<a.length; i++) {
-      if (a[i]!=0) {
+  public int nextNonZero(int[] a, int b) {
+    for (int i = b + 1; i < a.length; i++) {
+      if (a[i] != 0) {
         return a[i];
       }
     }
     return 0;
   }
 
-  public int[] primes (int a) {
-    int count = 0;
-    int []b = new int[5];
-    return b;
+  public int[] primes(int a) {
+    int[] b = new int[a];
+    for (int i = 0; i < a; i++) {
+      if (i == 1 || i == 0) {
+        b[i]=0;
+      }
+      if (i!=0 || i!=1){
+        clearMultiples(b, nextNonZero(b,i))
+    }
   }
 }
