@@ -22,6 +22,7 @@ public class Sieve {
     for (int i = a * 2; i < b.length; i += a) {
       b[i] = 0;
     }
+    return b;
   }
 
   public int[] nonZeros(int[] a) {
