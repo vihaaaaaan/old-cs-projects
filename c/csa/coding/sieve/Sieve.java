@@ -25,14 +25,14 @@ public class Sieve {
   }
 
   public int[] nonZeros(int[] a) {
-    int[] b = new int[countNonZeros(a)];
+    int[] c = new int[countNonZeros(a)];
     int i = 0;
     for (int aa : a) {
       if (aa != 0) {
-        b[i++] = aa;
+        c[i++] = aa;
       }
     }
-    return b;
+    return c;
   }
 
   public int nextNonZero(int[] a, int b) {
