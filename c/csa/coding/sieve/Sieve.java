@@ -36,7 +36,7 @@ public class Sieve {
   }
 
   public int nextNonZero(int[] a, int b) {
-    for (int i = b+1; i < a.length; i++) {
+    for (int i = b + 1; i < a.length; i++) {
       if (a[i] != 0) {
         return a[i];
       }
@@ -50,8 +50,8 @@ public class Sieve {
       if (i == 1 || i == 0) {
         b[i]=0;
       }
-      if (i!=0){
-        clearMultiples(b, nextNonZero(b,i)+1);
+      if (i!=1){
+        clearMultiples(b, (nextNonZero(b,i)));
       }
     }
     return nonZeros(b);
