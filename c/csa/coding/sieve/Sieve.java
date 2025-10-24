@@ -43,4 +43,10 @@ public class Sieve {
     }
     return 0;
   }
+
+  public int[] primes (int a) {
+    int count = 0;
+    int []b = new int[5];
+    return b;
+  }
 }
