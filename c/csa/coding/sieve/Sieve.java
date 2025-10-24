@@ -45,9 +45,8 @@ public class Sieve {
   }
 
   public int[] primes(int a) {
-    int[] b = new int[a];
-    b = numberTable(a);
-    for (int i = 0; i < a; i++) {
+    int[] b = numberTable(a);
+    for (int i = 0; i > a; i++) {
       if (i == 1 || i == 0) {
         b[i]=0;
       }
