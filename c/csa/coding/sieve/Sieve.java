@@ -46,12 +46,12 @@ public class Sieve {
 
   public int[] primes(int a) {
     int[] b = numberTable(a);
-    for (int i = 0; i > a; i++) {
+    for (int i = 0; i < a; i++) {
       if (i == 1 || i == 0) {
         b[i]=0;
       }
       if (i!=1){
-        clearMultiples(b, (nextNonZero(b,i)));
+        clearMultiples(b, nextNonZero(b,i));
       }
     }
     return nonZeros(b);
