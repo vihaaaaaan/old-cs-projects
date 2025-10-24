@@ -18,9 +18,9 @@ public class Sieve {
     return count;
   }
 
-  public void clearMultiples(int[] a, int b) {
-    for (int i = b * 2; i < a.length; i += b) {
-      a[i] = 0;
+  public void clearMultiples(int[] b, int a) {
+    for (int i = a * 2; i < b.length; i += a) {
+      b[i] = 0;
     }
   }
 
@@ -50,8 +50,8 @@ public class Sieve {
       if (i == 1 || i == 0) {
         b[i]=0;
       }
-      if (i!=1){
-        clearMultiples(b, nextNonZero(b,i)+1);
+      if (i!=0){
+        clearMultiples(b, nextNonZero(b,i));
       }
     }
     return nonZeros(b);
