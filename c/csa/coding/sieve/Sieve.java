@@ -55,6 +55,6 @@ public class Sieve {
         clearMultiples(b, (nextNonZero(b,i))+1);
       }
     }
-    return nextNonZero(b);
+    return nonZeros(b);
   }
 }
