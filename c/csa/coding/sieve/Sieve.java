@@ -50,7 +50,7 @@ public class Sieve {
       if (i == 1 || i == 0) {
         b[i]=0;
       }
-      if (i>1){
+      if (i!=0){
         clearMultiples(b, nextNonZero(b,i)+1);
       }
     }
