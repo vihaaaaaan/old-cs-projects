@@ -51,7 +51,7 @@ public class Sieve {
         b[i]=0;
       }
       if (i!=1){
-        clearMultiples(b, (nextNonZero(b,i)));
+        clearMultiples(b, nextNonZero(b,i)+1);
       }
     }
     return nonZeros(b);
