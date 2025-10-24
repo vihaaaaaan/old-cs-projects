@@ -18,7 +18,7 @@ public class Sieve {
     return count;
   }
 
-  public clearMultiples(int[] b, int a) {
+  public void clearMultiples(int[] b, int a) {
     for (int i = a * 2; i < b.length; i += a) {
       b[i] = 0;
     }
