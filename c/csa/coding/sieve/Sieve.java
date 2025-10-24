@@ -52,6 +52,7 @@ public class Sieve {
       }
       if (i!=0 || i!=1){
         clearMultiples(b, nextNonZero(b,i));
+      }
     }
     return b;
   }
