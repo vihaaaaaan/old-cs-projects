@@ -35,18 +35,46 @@ public class GameAlgorithms {
     if (inBounds(a, r, c - 1)) {
       sum += a[r][c - 1];
     }
-    if (inBounds(a, r + 1, c+1)) {
-      sum += a[r + 1][c+1];
+    if (inBounds(a, r + 1, c + 1)) {
+      sum += a[r + 1][c + 1];
     }
-    if (inBounds(a, r-1, c - 1)) {
-      sum += a[r-1][c - 1];
+    if (inBounds(a, r - 1, c - 1)) {
+      sum += a[r - 1][c - 1];
     }
-    if (inBounds(a, r - 1, c+1)) {
-      sum += a[r - 1][c+1];
+    if (inBounds(a, r - 1, c + 1)) {
+      sum += a[r - 1][c + 1];
     }
-    if (inBounds(a, r+1, c - 1)) {
-      sum += a[r+1][c - 1];
+    if (inBounds(a, r + 1, c - 1)) {
+      sum += a[r + 1][c - 1];
     }
     return sum;
+  }
+
+  public boolean areNeighbors (int r, int c , int r2, int c2) {
+    if (r+1==r2&&c==c2) {
+      return true;
+    }
+   if (r==r2&&c+1==c2) {
+      return true;
+    }
+    if (r-1==r2&&c==c2) {
+      return true;
+    }
+    if (r==r2&&c-1==c2) {
+      return true;
+    }
+    if (r+1==r2&&c+1==c2) {
+      return true;
+    }
+    if (r-1==r2&&c-1==c2) {
+      return true;
+    }
+    if (r+1==r2&&c-1==c2) {
+      return true;
+    }
+    if (r-1==r2&&c+1==c2) {
+      return true;
+    }
+    return false
   }
 }
