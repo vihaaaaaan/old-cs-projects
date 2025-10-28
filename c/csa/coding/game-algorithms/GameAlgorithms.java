@@ -87,8 +87,7 @@ public class GameAlgorithms {
       ) {
         return "O";
       }
-    }
-    for (int i = 0; i < board.length; i++) {
+
       if (board[0][i] == "X" && board[1][i] == "X" && board[2][i] == "X") {
         return "X";
       } else if (
