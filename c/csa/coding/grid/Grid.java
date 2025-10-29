@@ -68,7 +68,7 @@ public class Grid {
       } else {
         j = 1;
       }
-      for (j; j < a[i].length; j += 2) {
+      for (; j < a[i].length; j += 2) {
         count += a[i][j];
       }
     }
