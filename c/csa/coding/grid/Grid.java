@@ -27,8 +27,6 @@ public class Grid {
   }
 
   public boolean inBounds(int[][] a, int r, int c) {
-      return r < a.length && r >= 0&&c < a[0].length  && c >= 0;
-    }
+    return r < a.length && r >= 0 && c < a[0].length && c >= 0;
   }
-
 }
