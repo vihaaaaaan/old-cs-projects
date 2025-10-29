@@ -30,7 +30,7 @@ public class Grid {
     return r < a.length && r >= 0 && c < a[r].length && c >= 0;
   }
 
-  public int sum8Neighbors(int[][] a, int r, int c) {
+  public int sumNeighbors(int[][] a, int r, int c) {
     int sum = 0;
     if (inBounds(a, r + 1, c)) {
       sum += a[r + 1][c];
