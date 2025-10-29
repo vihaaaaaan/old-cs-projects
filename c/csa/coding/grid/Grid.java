@@ -63,7 +63,7 @@ public class Grid {
     int count = 0;
     int j = 0;
     for (int i = 0; i < a.length; i += 2) {
-      if ((double) i % 2 == 0) {
+      if ( i % 2 == 0) {
         j = 0;
       } else {
         j = 1;
