@@ -20,7 +20,7 @@ public class Grid {
     int count = 0;
     for (int i = 0; i < a.length; i++) {
       for (int j = 0; i < a[i].length; i++) {
-        count += a[i][j];
+        count += a[j][i];
       }
     }
     return count;
