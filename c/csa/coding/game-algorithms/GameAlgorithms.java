@@ -80,30 +80,58 @@ public class GameAlgorithms {
 
   public String ticTacToeWinner(String[][] board) {
     for (int i = 0; i < board.length; i++) {
-      if (board[i][0].equals("X") && board[i][1] .equals("X") && board[i][2] .equals("X")) {
+      if (
+        "X".equals(board[i][0]) &&
+        "X".equals(board[i][1]) &&
+        "X".equals(board[i][2])
+      ) {
         return "X";
       } else if (
-        board[i][0].equals("O") && board[i][1].equals("O") && board[i][2].equals("O")
+        "O".equals(board[i][0]) &&
+        "O".equals(board[i][1]) &&
+        "O".equals(board[i][2])
       ) {
         return "O";
       }
 
-      if (board[0][i] .equals("X") && board[1][i] .equals("X") && board[2][i] .equals("X")) {
+      if (
+        "X".equals(board[0][i]) &&
+        "X".equals(board[1][i]) &&
+        "X".equals(board[2][i])
+      ) {
         return "X";
       } else if (
-        board[0][i].equals("O") && board[1][i].equals("O") && board[2][i].equals("O")
+        "O".equals(board[0][i]) &&
+        "O".equals(board[1][i]) &&
+        "O".equals(board[2][i])
       ) {
         return "O";
       }
     }
-    if (board[0][0].equals("X") && board[1][1].equals("X") && board[2][2].equals("X")) {
+    if (
+      "X".equals(board[0][0]) &&
+      "X".equals(board[1][1]) &&
+      "X".equals(board[2][2])
+    ) {
       return "X";
-    } else if (board[0][0].equals("O") && board[1][1].equals("O") && board[2][2].equals("O")) {
+    } else if (
+      "O".equals(board[0][0]) &&
+      "O".equals(board[1][1]) &&
+      "O".equals(board[2][2])
+    ) {
       return "O";
     }
-    if (board[0][2] .equals("X") && board[1][1] .equals("X") && board[2][0] .equals("X")) {
+    if (
+      "X".equals(board[0][2]) &&
+      "X".equals(board[1][1]) &&
+      "X".equals(board[2][0])
+    ) {
       return "X";
-    } else if (board[0][2].equals("O") && board[1][1].equals("O") && board[2][0].equals("O")) {
+    } else if (
+      "O".equals(board[0][2]) &&
+      "O".equals(board[1][1]) &&
+      "O".equals(board[2][0])
+    ) {
       return "O";
     }
     return null;
