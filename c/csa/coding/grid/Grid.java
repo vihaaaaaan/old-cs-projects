@@ -83,7 +83,7 @@ public class Grid {
           s += a[i][j];
         }
       } else {
-        for (int g = a.length - 1; g >= 0; g--) {
+        for (int g = a[i].length - 1; g >= 0; g--) {
           s += a[i][g];
         }
       }
