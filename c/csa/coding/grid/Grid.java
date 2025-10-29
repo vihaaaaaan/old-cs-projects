@@ -58,4 +58,13 @@ public class Grid {
     }
     return sum;
   }
+  public int sumCheckerboard(int[][] a) {
+    int count = 0;
+    for (int i = 0; i < a.length; i+=2) {
+      for (int j = 0; j < a[i].length; j+=2) {
+        count += a[i][j];
+      }
+    }
+    return count;
+  }
 }
