@@ -4,6 +4,6 @@ public class Grid {
     for (int i= 0; i<a.length; i++) {
       count += a.length[b][i];
     }
+    return count;
   }
-  return count;
 }
