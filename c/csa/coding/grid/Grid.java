@@ -62,8 +62,8 @@ public class Grid {
   public int sumCheckerboard(int[][] a) {
     int count = 0;
     int j = 0;
-    for (int i = 0; i < a.length; i ++) {
-      if ( i % 2 == 0) {
+    for (int i = 0; i < a.length; i++) {
+      if (i % 2 == 0) {
         j = 0;
       } else {
         j = 1;
@@ -73,5 +73,21 @@ public class Grid {
       }
     }
     return count;
+  }
+
+  public String collectZigZag(String[][] a) {
+    String s = "";
+    for (int i = 0; i < a.length; i++) {
+      if (i % 2 == 0) {
+        for (int j = 0; j < a[i].length; j++) {
+          s += a[i][j];
+        }
+      } else {
+        for (int g = a.length - 1; g >= 0; g--) {
+          s += a[i][g];
+        }
+      }
+    }
+    return s;
   }
 }
