@@ -6,8 +6,8 @@ public class GameAlgorithms {
 
   public int sum4Neighbors(int[][] a, int r, int c) {
     int sum = 0;
-      for(int i = r-1; i<=r; i++) {
-        for (int j = c-1; j<=c; j++) {
+      for(int i = r-1; i<=r+1; i++) {
+        for (int j = c-1; j<=c+1; j++) {
           if (inBounds(a,i,j)){
             if ((i!=r)&&(j!=c)){
               sum+=a[i][j];
