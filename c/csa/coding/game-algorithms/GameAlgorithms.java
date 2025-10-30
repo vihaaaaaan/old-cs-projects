@@ -63,18 +63,12 @@ public class GameAlgorithms {
       }
     }
     if (
-      "X".equals(board[0][0]) &&
-      "X".equals(board[1][1]) &&
-      "X".equals(board[2][2])
-    ) {
-      return "X";
-    } else if (
-      "O".equals(board[0][0]) &&
-      "O".equals(board[1][1]) &&
-      "O".equals(board[2][2])
-    ) {
-      return "O";
-    }
+        (board[0][0] != null) &&
+        (board[0][0].equals(board[1][1])) &&
+        (board[0][0].equals(board[2][2]))
+      ) {
+        return board[0][0];
+      }
     if (
       "X".equals(board[0][2]) &&
       "X".equals(board[1][1]) &&
