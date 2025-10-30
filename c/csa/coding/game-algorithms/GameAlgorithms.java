@@ -9,7 +9,7 @@ public class GameAlgorithms {
     for (int i = r - 1; i <= r + 1; i++) {
       for (int j = c - 1; j <= c + 1; j++) {
         if (inBounds(a, i, j)) {
-          if (((i == r) || (j == c))&&(((i != r) || (j != c)))) {
+          if (((i == r) || (j == c)) && (((i != r) || (j != c)))) {
             sum += a[i][j];
           }
         }
@@ -35,10 +35,8 @@ public class GameAlgorithms {
   public boolean areNeighbors(int r, int c, int r2, int c2) {
     for (int i = r - 1; i <= r + 1; i++) {
       for (int j = c - 1; j <= c + 1; j++) {
-        if (inBounds(a, i, j)) {
-          if ((((i != r) || (j != c)))) {
-            return true;
-          }
+        if ((((i != r) || (j != c)))) {
+          return true;
         }
       }
     }
