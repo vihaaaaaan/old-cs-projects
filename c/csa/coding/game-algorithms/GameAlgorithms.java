@@ -36,7 +36,7 @@ public class GameAlgorithms {
     for (int i = r - 1; i <= r + 1; i++) {
       for (int j = c - 1; j <= c + 1; j++) {
         if ((((i != r) || (j != c)))) {
-          if((i==r2)&&(j==c2)){
+          if ((i == r2) && (j == c2)) {
             return true;
           }
         }
@@ -48,18 +48,9 @@ public class GameAlgorithms {
   public String ticTacToeWinner(String[][] board) {
     for (int i = 0; i < board.length; i++) {
       if (
-        "X".equals(board[i][0]) &&
-        "X".equals(board[i][1]) &&
-        "X".equals(board[i][2])
+        (board[i][0]!=null)&&(board[i][0]==board[i][1])&&(board[i][0]==board[1][2])
       ) {
-        return "X";
-      } else if (
-        "O".equals(board[i][0]) &&
-        "O".equals(board[i][1]) &&
-        "O".equals(board[i][2])
-      ) {
-        return "O";
-      }
+        return board[i][0];
 
       if (
         "X".equals(board[0][i]) &&
