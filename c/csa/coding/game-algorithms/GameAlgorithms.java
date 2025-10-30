@@ -37,7 +37,7 @@ public class GameAlgorithms {
       for (int j = c - 1; j <= c + 1; j++) {
         if (inBounds(a, i, j)) {
           if ((((i != r) || (j != c)))) {
-            return true
+            return true;
           }
         }
       }
