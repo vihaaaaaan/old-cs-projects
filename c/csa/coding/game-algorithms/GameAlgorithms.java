@@ -36,7 +36,9 @@ public class GameAlgorithms {
     for (int i = r - 1; i <= r + 1; i++) {
       for (int j = c - 1; j <= c + 1; j++) {
         if ((((i != r) || (j != c)))) {
-          return true;
+          if((i==r2)&&(j==c2)){
+            return true;
+          }
         }
       }
     }
