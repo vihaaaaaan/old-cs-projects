@@ -54,7 +54,13 @@ public class GameAlgorithms {
       ) {
         return board[i][0];
       }
-
+if (
+        (board[0][i] != null) &&
+        (board[0][i].equals(board[1][i])) &&
+        (board[0][i].equals(board[2][i]))
+      ) {
+        return board[0][i];
+      }
       if (
         "X".equals(board[0][i]) &&
         "X".equals(board[1][i]) &&
