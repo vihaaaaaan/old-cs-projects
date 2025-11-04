@@ -1,8 +1,8 @@
 public class GridSpiral {
-  
+
   public String collectSpiral(String[][] a) {
     String b = "";
-    for (int i = 0; i < a[0].length; i++) {
+    for (int i = 0; i < 4; i++) {
       for (int z = i; z < a[0].length - i - 1; z++) {
         b += a[i][z];
       }
