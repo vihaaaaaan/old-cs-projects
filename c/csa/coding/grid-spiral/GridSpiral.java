@@ -6,7 +6,7 @@ public class GridSpiral {
       for (int z = i; z < a[0].length - i -1; z++) {
         b += a[i][z];
       }
-      for (int g = i; g < a.length - i -1 g++) {
+      for (int g = i; g < a.length - i -1; g++) {
         b += a[g][i];
       }
       for (int y = a[0].length - i -1; y >= i; y--) {
