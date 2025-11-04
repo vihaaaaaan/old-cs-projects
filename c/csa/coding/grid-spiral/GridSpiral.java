@@ -3,7 +3,7 @@ public class GridSpiral {
   public String collectSpiral(String[][] a) {
     String b = "";
     for (int i = 0; i < 4; i++) {
-      for (int z = i; z < a[0].length - i - 1; z++) {
+      for (int z = i; z < a[0].length - i ; z++) {
         b += a[i][z];
       }
       for (int g = i; g < a.length - i - 1; g++) {
@@ -19,3 +19,4 @@ public class GridSpiral {
     return b;
   }
 }
+
