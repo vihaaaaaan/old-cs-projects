@@ -9,10 +9,10 @@ public class GridSpiral {
       for (int g = i; g < a.length - i - 1; g++) {
         b += a[g][i];
       }
-      for (int y = a[0].length - i - 1; y >= i; y--) {
+      for (int y = a[0].length - i ; y >= i; y--) {
         b += a[i][y];
       }
-      for (int x = a.length - i - 1; x >= i; x--) {
+      for (int x = a.length - i ; x >= i; x--) {
         b += a[x][i];
       }
     }
