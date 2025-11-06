@@ -31,4 +31,17 @@ public class CombinedGameAndGrid {
     }
     return sum;
   }
+
+  public boolean areNeighbors(int r, int c, int r2, int c2) {
+    for (int i = r - 1; i <= r + 1; i++) {
+      for (int j = c - 1; j <= c + 1; j++) {
+        if ((((i != r) || (j != c)))) {
+          if ((i == r2) && (j == c2)) {
+            return true;
+          }
+        }
+      }
+    }
+    return false;
+  }
 }
