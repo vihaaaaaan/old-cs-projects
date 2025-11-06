@@ -115,7 +115,7 @@ public class CombinedGameAndGrid {
       if (
         (board[0][i] != null) &&
         (board[0][i].equals(board[1][i])) &&
-        (board[0][i].equals(board[1][i]))
+        (board[0][i].equals(board[2][i]))
       ) {
         return board[0][i];
       }
