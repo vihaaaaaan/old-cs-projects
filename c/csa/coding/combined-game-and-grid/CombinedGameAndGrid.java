@@ -148,11 +148,17 @@ public class CombinedGameAndGrid {
   }
 
   public int[] sumQuadrants(int[][] a) {
-    int[] b = new int[3];
-    int sum = 0;
-    int sum1 = 0;
-    int sum2 = 0;
-    int sum3 = 0;
+    int[] b = new int[4];
+    b[0] = sumSubarray(a, 0, 0, a[0].length / 2, a.length / 2);
+    b[1] = sumSubarray(a, 0, a[0].length / 2, a[0].length / 2, a.length / 2);
+    b[2] = sumSubarray(a, a.length / 2, 0, a[0].length / 2, a.length / 2);
+    b[3] = sumSubarray(
+      a,
+      a.length / 2,
+      a[0].length / 2,
+      a[0].length / 2,
+      a.length / 2
+    );
     return b;
   }
 }
