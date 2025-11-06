@@ -8,7 +8,7 @@ public class CombinedGameAndGrid {
     for (int i = r - 1; i <= r + 1; i++) {
       for (int j = c - 1; j <= c + 1; j++) {
         if (inBounds(a, i, j)) {
-          if (((i == r) || (j == c)) && (((i == r) || (j != c)))) {
+          if (((i == r) || (j == c)) && (((i != r) || (j != c)))) {
             sum += a[i][j];
           }
         }
