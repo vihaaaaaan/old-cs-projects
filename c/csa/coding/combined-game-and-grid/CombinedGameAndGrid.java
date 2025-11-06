@@ -148,11 +148,11 @@ public class CombinedGameAndGrid {
   }
 
   public int[] sumQuadrants(int[][] a) {
-    int[] a = new int[3];
+    int[] b = new int[3];
     int sum = 0;
     int sum1 = 0;
     int sum2 = 0;
     int sum3 = 0;
-    return a;
+    return b;
   }
 }
