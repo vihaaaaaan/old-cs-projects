@@ -1,6 +1,9 @@
 public class CombinedGameAndGrid {
 
   public boolean inBounds(int[][] a, int r, int c) {
+    if(r<0 || c <0) {
+      return false;
+    }
     return r < a.length && c < a[0].length && r >= 0 && c >= 0;
   }
 
