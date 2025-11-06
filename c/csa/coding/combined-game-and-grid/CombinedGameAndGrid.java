@@ -139,8 +139,8 @@ public class CombinedGameAndGrid {
 
   public int sumSubarray (int[][]a, int x, int y ,int w ,int h) {
     int count = 0;
-    for (int i = y; i < h; i++) {
-      for (int j = x; j < w; j++) {
+    for (int i = y-1; i < h; i++) {
+      for (int j = x-1; j < w; j++) {
         count += a[i][j];
       }
     }
