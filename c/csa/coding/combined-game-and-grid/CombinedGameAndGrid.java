@@ -71,8 +71,15 @@ public class CombinedGameAndGrid {
     return count;
   }
 
-  public int sumCheckerboard (int[][]a) {
-
+  public int sumCheckerboard(int[][] a) {
+    int count = 0;
+    int j = 0;
+    for (int i = 0; i < a.length; i++) {
+      
+      for ( j < a[i].length; j += 2) {
+        count += a[i][j];
+      }
+    }
+    return count;
   }
-  
 }
