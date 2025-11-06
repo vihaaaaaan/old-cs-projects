@@ -95,7 +95,7 @@ public class CombinedGameAndGrid {
           s += a[i][j];
         }
       } else {
-        for (int g = 0; g>a.length; g--) {
+        for (int g = a[i].length - 1; g >= 0; g--) {
           s += a[i][g];
         }
       }
