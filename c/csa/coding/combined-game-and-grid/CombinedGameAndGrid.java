@@ -1,11 +1,7 @@
 public class CombinedGameAndGrid {
 
   public boolean inBounds(int[][] a, int r, int c) {
-    if (r < 0 || c < 0) {
-      return false;
-    } else {
-      return r < a.length && c < a[0].length;
-    }
+    return r < a.length && r >= 0 && c < a[r].length && c >= 0;
   }
 
   public int sum4Neighbors(int[][] a, int r, int c) {
@@ -74,4 +70,9 @@ public class CombinedGameAndGrid {
     }
     return count;
   }
+
+  public int sumCheckerboard (int[][]a) {
+
+  }
+  
 }
