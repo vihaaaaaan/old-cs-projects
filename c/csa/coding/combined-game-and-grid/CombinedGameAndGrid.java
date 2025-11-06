@@ -75,7 +75,11 @@ public class CombinedGameAndGrid {
     int count = 0;
     int j = 0;
     for (int i = 0; i < a.length; i++) {
-      
+      if (i % 2 == 0) {
+        j = 0;
+      } else {
+        j = 1;
+      }
       for ( j < a[i].length; j += 2) {
         count += a[i][j];
       }
