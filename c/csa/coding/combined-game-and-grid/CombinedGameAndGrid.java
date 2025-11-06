@@ -147,8 +147,8 @@ public class CombinedGameAndGrid {
     return count;
   }
 
-  public int[] sumQuadrants(int[][]a) {
-    int[] a = new int [3]
+  public int[] sumQuadrants(int[][] a) {
+    int[] a = new int[3];
     int sum = 0;
     int sum1 = 0;
     int sum2 = 0;
