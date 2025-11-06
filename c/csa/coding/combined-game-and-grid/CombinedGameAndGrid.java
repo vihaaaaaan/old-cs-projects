@@ -151,7 +151,7 @@ public class CombinedGameAndGrid {
     int sum = 0;
     int sum1 = 0;
     int sum2 = 0;
-    int sum 3 = 0;
+    int sum3 = 0;
     return int[];
   }
 }
