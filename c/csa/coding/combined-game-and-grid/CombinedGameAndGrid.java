@@ -3,8 +3,9 @@ public class CombinedGameAndGrid {
   public boolean inBounds(int[][] a, int r, int c) {
     if (r < 0 || c < 0) {
       return false;
+    } else {
+      return r < a.length && c < a[0].length;
     }
-    return r < a.length && c < a[0].length;
   }
 
   public int sum4Neighbors(int[][] a, int r, int c) {
@@ -60,6 +61,16 @@ public class CombinedGameAndGrid {
     int count = 0;
     for (int i = 0; i < a.length; i++) {
       count += a[i][b];
+    }
+    return count;
+  }
+
+  public int sumGrid(int[][] a) {
+    int count = 0;
+    for (int i = 0; i < a.length; i++) {
+      for (int j = 0; j < a[i].length; j++) {
+        count += a[i][j];
+      }
     }
     return count;
   }
