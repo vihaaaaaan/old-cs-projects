@@ -3,4 +3,13 @@ public class RomanNumerals {
   public static final int[] ROMAN_VALUES = { 1, 5, 10, 50, 100, 500, 1000 };
   public static final String ROMAN_DIGITS = "IVXLCDM";
 
+  public boolean hasRomanDigit (int a) {
+    for(int i = 0; i<ROMAN_VALUES.length; i++) {
+      if (int a == ROMAN_VALUES[i]) {
+        return true;
+      }
+    }
+    return false;
+  }
+
 }
