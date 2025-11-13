@@ -5,7 +5,7 @@ public class RomanNumerals {
 
   public boolean hasRomanDigit (int a) {
     for(int i = 0; i<ROMAN_VALUES.length; i++) {
-      if (int a == ROMAN_VALUES[i]) {
+      if (a == ROMAN_VALUES[i]) {
         return true;
       }
     }
