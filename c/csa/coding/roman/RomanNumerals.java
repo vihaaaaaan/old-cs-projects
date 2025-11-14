@@ -12,4 +12,6 @@ public class RomanNumerals {
     return false;
   }
 
-}
+  public int fromRomanDigit (String a) {
+    return ROMAN_VALUES[ROMAN_DIGITS.indexOf(a)];
+  }
