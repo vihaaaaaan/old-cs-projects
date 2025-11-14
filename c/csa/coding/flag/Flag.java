@@ -28,8 +28,8 @@ public class Flag implements ImageGenerator {
   }
 
   public void flagOutline(Graphics g, int width, int height){
-    double a = (double)height*0.8;
-    g.drawRect(width/2, height/2, (double)a*1.9, a);
+    int a = height*0.8;
+    g.drawRect(width/2, height/2, a*1.9, a);
   }
 
   ////////////////////////////////////////////////////////////////////////
