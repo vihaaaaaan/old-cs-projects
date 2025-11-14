@@ -15,3 +15,4 @@ public class RomanNumerals {
   public int fromRomanDigit (String a) {
     return ROMAN_VALUES[ROMAN_DIGITS.indexOf(a)];
   }
+}
