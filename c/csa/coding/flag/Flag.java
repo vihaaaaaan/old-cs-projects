@@ -27,6 +27,11 @@ public class Flag implements ImageGenerator {
     drawStar(g, RED, width / 2, height / 2, 100);
   }
 
+  public void flagOutline(int height){
+    int A = height*0.8;
+    drawRect(width/2, height/2, a*1.9, a)
+  }
+
   ////////////////////////////////////////////////////////////////////////
   // You do not need to touch any code below this point. You will use the first
   // method, drawStar, to draw your stars.
