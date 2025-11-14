@@ -1,5 +1,4 @@
 import com.gigamonkeys.bhs.graphics.ImageGenerator;
-
 import java.awt.Color;
 import java.awt.Graphics;
 import java.awt.Polygon;
@@ -27,9 +26,10 @@ public class Flag implements ImageGenerator {
     drawStar(g, RED, width / 2, height / 2, 100);
   }
 
-  public void flagOutline(Graphics g, int width, int height){
-    int a = height*0.8;
-    g.drawRect(width/2, height/2, a*1.9, a);
+  public void flagOutline(Graphics g, int width, int height) {
+    int a = (int) (height * 0.8);
+    int b = (int) (a * 1.9);
+    g.drawRect(width / 2, height / 2, b, a);
   }
 
   ////////////////////////////////////////////////////////////////////////
@@ -70,7 +70,7 @@ public class Flag implements ImageGenerator {
     double theta = Math.TAU / 5;
     int r = d / 2;
     // 1.25 to make the stars a bit more chonky
-    int r2 = (int) (1.25 * r * Math.cos(theta) / Math.cos(theta / 2));
+    int r2 = (int) ((1.25 * r * Math.cos(theta)) / Math.cos(theta / 2));
 
     Polygon star = new Polygon();
     for (int i = 0; i < 5; i++) {
@@ -89,5 +89,4 @@ public class Flag implements ImageGenerator {
   private void addPointOnCircle(Polygon p, int x, int y, int r, double a) {
     p.addPoint(x + (int) (Math.cos(a) * r), y + (int) (Math.sin(a) * r));
   }
-
 }
