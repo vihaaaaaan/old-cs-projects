@@ -15,4 +15,13 @@ public class RomanNumerals {
   public int fromRomanDigit (String a) {
     return ROMAN_VALUES[ROMAN_DIGITS.indexOf(a)];
   }
+
+  public String toRomanDigit (int a) {
+    for(int i = 0; i<ROMAN_VALUES; i++) {
+      if(ROMAN_VALUES[i] == a){
+        return ROMAN_DIGITS.substring(i,i+1);
+      }
+    }
+    
+  }
 }
