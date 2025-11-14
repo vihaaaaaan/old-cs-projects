@@ -28,7 +28,7 @@ public class Flag implements ImageGenerator {
   }
 
   public void flagOutline(int width, int height){
-    int a = height*0.8;
+    double a = (double)height*0.8;
     drawRect(width/2, height/2, a*1.9, a);
   }
 
