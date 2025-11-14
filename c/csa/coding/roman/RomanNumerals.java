@@ -22,5 +22,6 @@ public class RomanNumerals {
         return ROMAN_DIGITS.substring(i, i + 1);
       }
     }
+    return -1;
   }
 }
