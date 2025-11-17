@@ -56,6 +56,9 @@ public class Strings {
   public String firstName (String a) {
     return a.substring(0,a.indexOf(" "));
   }
+  public String lastName (String a) {
+    return a.substring(a.indexOf(" ")+1);
+  }
 
 
 }
