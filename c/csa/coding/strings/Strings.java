@@ -81,7 +81,7 @@ public class Strings {
     return a.substring(0,1)+a.substring(a.length()-1);
   }
   public String swapFrontAndBack (String a) {
-    return lastHalf(a)+firstHalf(b);
+    return lastHalf(a)+firstHalf(a);
   }
 
 
