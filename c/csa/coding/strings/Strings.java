@@ -68,6 +68,9 @@ public class Strings {
   public boolean endsWith (String a, String b) {
     return a.substring(a.length()-b.length()).equals(b);
   }
+  public String middle (String a) {
+    return a.substring(a.length()/4,(int) ((double)a.length()/4*3));
+  }
 
 
 }
