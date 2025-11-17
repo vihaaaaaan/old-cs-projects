@@ -86,6 +86,9 @@ public class Strings {
   public String capitalizeName (String a) {
     return capitalize(firstName(a))+" "+capitalize(lastName(a));
   }
+  public String initials (String a) {
+    return firstCharacter(firstName(a))+firstCharacter(lastName(a));
+  }
 
 
 }
