@@ -66,10 +66,7 @@ public class Strings {
     return false;
   }
   public boolean endsWith (String a, String b) {
-    if(a.substring(a.length()-b.length())==b){
-      return true;
-    }
-    return false;
+    return a.substring(a.length()-b.length()).equals(b);
   }
 
 
