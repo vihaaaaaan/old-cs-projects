@@ -47,6 +47,9 @@ public class Strings {
   public String firstHalf (String a) {
     return a.substring(0, a.length()/2);
   }
+  public String lastHalf (String a) {
+    return a.substring(a.length()/2);
+  }
 
 
 }
