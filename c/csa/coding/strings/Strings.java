@@ -71,6 +71,9 @@ public class Strings {
   public String middle (String a) {
     return a.substring(a.length()/4,(int) ((double)a.length()/4*3));
   }
+  public String upDownLastCharacter (String a) {
+    return a.substring(a.length()-1).toUpperCase()+a.substring(a.length()-1).toLowerCase();
+  }
 
 
 }
