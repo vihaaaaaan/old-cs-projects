@@ -26,6 +26,9 @@ public class Strings {
   public String slug (String a, String b, String c) {
     return a.toLowerCase()+"-"+b.toLowerCase()+"-"+c.toLowerCase();
   }
+  public String simplePigLatin (String a, int b) {
+    return a.substring(b)+a.substring(0,b)+"ay";
+  }
 
 
 
