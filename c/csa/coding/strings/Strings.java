@@ -5,6 +5,9 @@ public class Strings {
   public String firstCharacter (String a) {
     return a.substring(0,1);
   }
+  public String lastCharacter (String a) {
+    return a.substring(a.length()-1);
+  }
 
 
 
