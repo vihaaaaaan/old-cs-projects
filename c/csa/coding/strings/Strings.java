@@ -17,6 +17,9 @@ public class Strings {
     }
     return false;
   }
+  public String upDown (String a) {
+    return a.toUpperCase()+a.toLowerCase();
+  }
 
 
 
