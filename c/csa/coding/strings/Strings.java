@@ -29,6 +29,9 @@ public class Strings {
   public String simplePigLatin (String a, int b) {
     return a.substring(b)+a.substring(0,b)+"ay";
   }
+  public String capitalize (String a) {
+    return (a.substring(0,1).toUpperCase())+a.substring(1);
+  }
 
 
 
