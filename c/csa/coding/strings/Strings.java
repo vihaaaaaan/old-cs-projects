@@ -20,6 +20,12 @@ public class Strings {
   public String upDown (String a) {
     return a.toUpperCase()+a.toLowerCase();
   }
+  public boolean contains (String a, String b) {
+    return (a.indexOf(b)>-1);
+  }
+  public String slug (String a, String b, String c) {
+    return a.toLowerCase()+"-"+b.toLowerCase()+"-"+c.toLowerCase();
+  }
 
 
 
