@@ -50,6 +50,9 @@ public class Strings {
   public String lastHalf (String a) {
     return a.substring(a.length()/2);
   }
+  public String upTo (String a, String b){
+    return a.substring(0,a.indexOf(b));
+  }
 
 
 }
