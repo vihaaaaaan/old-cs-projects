@@ -77,6 +77,9 @@ public class Strings {
   public String oneCharacterUpDown (String a, int b) {
     return a.substring(b,b+1).toUpperCase()+a.substring(b,b+1).toLowerCase();
   }
+  public String firstAndLast (String a) {
+    return a.substring(0,1)+a.substring(a.length()-1);
+  }
 
 
 }
