@@ -8,6 +8,9 @@ public class Strings {
   public String lastCharacter (String a) {
     return a.substring(a.length()-1);
   }
+  public String pair (String a, String b) {
+    return a+" and "+b;
+  }
 
 
 
