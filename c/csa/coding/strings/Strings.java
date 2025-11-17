@@ -32,6 +32,9 @@ public class Strings {
   public String capitalize (String a) {
     return (a.substring(0,1).toUpperCase())+a.substring(1).toLowerCase();
   }
+  public String oneCharacter (String a, int b) {
+    return a.substring(b, b+1);
+  }
 
 
 
