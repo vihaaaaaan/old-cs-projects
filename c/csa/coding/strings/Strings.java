@@ -78,7 +78,7 @@ public class Strings {
     return a.substring(b,b+1).toUpperCase()+a.substring(b,b+1).toLowerCase();
   }
   public String firstAndLast (String a) {
-    return a.substring(0,1)+a.substring(a.length()-1);
+    return firstCharacter(a)+lastCharacter(a);
   }
   public String swapFrontAndBack (String a) {
     return lastHalf(a)+firstHalf(a);
