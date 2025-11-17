@@ -11,6 +11,12 @@ public class Strings {
   public String pair (String a, String b) {
     return a+" and "+b;
   }
+  public boolean longerThan (String a, String b) {
+    if(a.length()>b.length()) {
+      return true;
+    }
+    return false;
+  }
 
 
 
