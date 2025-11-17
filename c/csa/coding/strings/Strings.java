@@ -74,6 +74,9 @@ public class Strings {
   public String upDownLastCharacter (String a) {
     return a.substring(a.length()-1).toUpperCase()+a.substring(a.length()-1).toLowerCase();
   }
+  public String oneCharacterUpDown (String a, int b) {
+    return a.substring(b,b+1).toUpperCase()+a.substring(b,b+1).toLowerCase();
+  }
 
 
 }
