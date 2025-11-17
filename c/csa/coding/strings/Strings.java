@@ -59,6 +59,12 @@ public class Strings {
   public String lastName (String a) {
     return a.substring(a.indexOf(" ")+1);
   }
+  public boolean startsWith (String a, String b) {
+    if(a.indexOf(b)==0) {
+      return true;
+    }
+    return false;
+  }
 
 
 }
