@@ -1,41 +1,52 @@
 public class Strings {
 
   // Write methods here. They should be public but not static.
-  
-  public String firstCharacter (String a) {
-    return a.substring(0,1);
+
+  public String firstCharacter(String a) {
+    return a.substring(0, 1);
   }
-  public String lastCharacter (String a) {
-    return a.substring(a.length()-1);
+
+  public String lastCharacter(String a) {
+    return a.substring(a.length() - 1);
   }
-  public String pair (String a, String b) {
-    return a+" and "+b;
+
+  public String pair(String a, String b) {
+    return a + " and " + b;
   }
-  public boolean longerThan (String a, String b) {
-    if(a.length()>b.length()) {
+
+  public boolean longerThan(String a, String b) {
+    if (a.length() > b.length()) {
       return true;
     }
     return false;
   }
-  public String upDown (String a) {
-    return a.toUpperCase()+a.toLowerCase();
-  }
-  public boolean contains (String a, String b) {
-    return (a.indexOf(b)>-1);
-  }
-  public String slug (String a, String b, String c) {
-    return a.toLowerCase()+"-"+b.toLowerCase()+"-"+c.toLowerCase();
-  }
-  public String simplePigLatin (String a, int b) {
-    return a.substring(b)+a.substring(0,b)+"ay";
-  }
-  public String capitalize (String a) {
-    return (a.substring(0,1).toUpperCase())+a.substring(1).toLowerCase();
-  }
-  public String oneCharacter (String a, int b) {
-    return a.substring(b, b+1);
+
+  public String upDown(String a) {
+    return a.toUpperCase() + a.toLowerCase();
   }
 
+  public boolean contains(String a, String b) {
+    return (a.indexOf(b) > -1);
+  }
+
+  public String slug(String a, String b, String c) {
+    return a.toLowerCase() + "-" + b.toLowerCase() + "-" + c.toLowerCase();
+  }
+
+  public String simplePigLatin(String a, int b) {
+    return a.substring(b) + a.substring(0, b) + "ay";
+  }
+
+  public String capitalize(String a) {
+    return (a.substring(0, 1).toUpperCase()) + a.substring(1).toLowerCase();
+  }
+
+  public String oneCharacter(String a, int b) {
+    return a.substring(b, b + 1);
+  }
+  public String firstHalf (String a) {
+    return a.substring(0, a.length()/2)
+  }
 
 
 }
