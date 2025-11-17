@@ -65,6 +65,12 @@ public class Strings {
     }
     return false;
   }
+  public boolean endsWith (String a, String b) {
+    if(a.indexOf(b)+b.length()==a.length()){
+      return true;
+    }
+    return false;
+  }
 
 
 }
