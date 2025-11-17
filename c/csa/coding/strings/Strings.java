@@ -83,6 +83,9 @@ public class Strings {
   public String swapFrontAndBack (String a) {
     return lastHalf(a)+firstHalf(a);
   }
+  public String capitalizeName (String a) {
+    return capitalize(firstName(a))+" "+capitalize(lastName(a));
+  }
 
 
 }
