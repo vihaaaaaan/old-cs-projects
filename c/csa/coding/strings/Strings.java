@@ -45,7 +45,7 @@ public class Strings {
     return a.substring(b, b + 1);
   }
   public String firstHalf (String a) {
-    return a.substring(0, a.length()/2)
+    return a.substring(0, a.length()/2);
   }
 
 
