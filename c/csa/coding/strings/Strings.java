@@ -72,7 +72,7 @@ public class Strings {
     return a.substring(a.length()/4,(int) ((double)a.length()/4*3));
   }
   public String upDownLastCharacter (String a) {
-    return a.substring(a.length()-1).toUpperCase()+a.substring(a.length()-1).toLowerCase();
+    return oneCharacter(a,a.length()-1).toUpperCase()+oneCharacter(a,a.length()-1).toLowerCase();
   }
   public String oneCharacterUpDown (String a, int b) {
     return oneCharacter(a,b).toUpperCase()+oneCharacter(a,b).toLowerCase();
