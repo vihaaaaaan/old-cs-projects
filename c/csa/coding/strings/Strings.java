@@ -30,7 +30,7 @@ public class Strings {
     return a.substring(b)+a.substring(0,b)+"ay";
   }
   public String capitalize (String a) {
-    return (a.substring(0,1).toUpperCase())+a.substring(1);
+    return (a.substring(0,1).toUpperCase())+a.substring(1).toLowerCase();
   }
 
 
