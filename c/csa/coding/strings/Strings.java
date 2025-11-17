@@ -53,6 +53,9 @@ public class Strings {
   public String upTo (String a, String b){
     return a.substring(0,a.indexOf(b));
   }
+  public String firstName (String a) {
+    return a.substring(0,a.indexOf(" "));
+  }
 
 
 }
