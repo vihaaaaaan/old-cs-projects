@@ -36,6 +36,7 @@ public class Flag implements ImageGenerator {
     int w1 = width / 2 - (w / 2);
     g.drawRect(w1, h1, w, h);
     stripes(g, w1, h1, w, h);
+    union(g,w1,h1,w,h);
   }
 
   public void stripes(Graphics g, int w1, int h1, int w, int h) {
@@ -50,7 +51,11 @@ public class Flag implements ImageGenerator {
     }
   }
 
-  
+  public void union(Graphics g, int w1, int h1, int w, int h){
+    g.setColor(Color.blue) {
+      g.fillRect(w1,h1,w*(2/5), h/13*7);
+    }
+  }
 
   ////////////////////////////////////////////////////////////////////////
   // You do not need to touch any code below this point. You will use the first
