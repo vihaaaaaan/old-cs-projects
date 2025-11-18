@@ -23,7 +23,7 @@ public class Flag implements ImageGenerator {
     // next line but to get you started, here's an example of calling the
     // provided drawStar method to draw a star, in this case a red star with a
     // diameter of 100 at the center of the canvas.
-    //drawStar(g, RED, width / 2, height / 2, 100);
+    //drawStar(g, color.white, width / 2, height / 2, 100);
 
     flagOutline(g, width, height);
   }
@@ -53,8 +53,25 @@ public class Flag implements ImageGenerator {
 
   public void union(Graphics g, int w1, int h1, int w, int h) {
     g.setColor(Color.blue);
-    int a = (int)(w*(2.0/5));
-    g.fillRect(w1, h1, a, (h / 13) * 7);
+    int w2 = (int)(w*(2.0/5));
+    int h2 = ((h / 13) * 7);
+    g.fillRect(w1, h1, w2, h2);
+    drawStars(g, w2, h2);
+  }
+
+  public void drawStars(Graphics g, w2, h2) {
+    g.setColor(color.white);
+    for(int i =0, i<9; i++) {
+      if(i%2==0){
+        for(int j =0; j<6; j++){
+
+        }
+      }else{
+        for(int g=0; g<5; g++) {
+          
+        }
+      }
+    }
   }
 
   ////////////////////////////////////////////////////////////////////////
