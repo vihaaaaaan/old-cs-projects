@@ -36,25 +36,24 @@ public class Flag implements ImageGenerator {
     int w1 = width / 2 - (w / 2);
     g.drawRect(w1, h1, w, h);
     stripes(g, w1, h1, w, h);
-    union(g,w1,h1,w,h);
+    union(g, w1, h1, w, h);
   }
 
   public void stripes(Graphics g, int w1, int h1, int w, int h) {
     for (int i = 0; i < 13; i++) {
       if (i % 2 == 0) {
         g.setColor(Color.red);
-        g.fillRect(w1, h1 + ((h / 13) * i), w, h/13);
+        g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
       } else {
         g.setColor(Color.white);
-        g.fillRect(w1, h1 + ((h / 13) * i), w, h/13);
+        g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
       }
     }
   }
 
-  public void union(Graphics g, int w1, int h1, int w, int h){
+  public void union(Graphics g, int w1, int h1, int w, int h) {
     g.setColor(Color.blue);
-      g.fillRect(w1,h1,w*(2/5), h/13*7);
-    
+    g.fillRect(w1, h1, w * (2 / 5), (h / 13) * 7);
   }
 
   ////////////////////////////////////////////////////////////////////////
