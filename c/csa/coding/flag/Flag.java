@@ -42,10 +42,10 @@ public class Flag implements ImageGenerator {
     for (int i = 0; i < 13; i++) {
       if (i % 2 == 0) {
         g.setColor(Color.red);
-        g.drawRect(w1, h1 + ((h / 13) * i), w, h);
+        g.fillRect(w1, h1 + ((h / 13) * i), w, h);
       } else {
         g.setColor(Color.white);
-        g.drawRect(w1, h1 + ((h / 13) * i), w, h);
+        g.fillRect(w1, h1 + ((h / 13) * i), w, h);
       }
     }
   }
