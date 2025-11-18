@@ -59,7 +59,7 @@ public class Flag implements ImageGenerator {
     drawStars(g, w2, h2);
   }
 
-  public void drawStars(Graphics g, w2, h2) {
+  public void drawStars(Graphics g, int w2, int h2) {
     g.setColor(color.white);
     for(int i =0, i<9; i++) {
       if(i%2==0){
@@ -68,7 +68,7 @@ public class Flag implements ImageGenerator {
         }
       }else{
         for(int g=0; g<5; g++) {
-          
+
         }
       }
     }
