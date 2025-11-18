@@ -50,6 +50,8 @@ public class Flag implements ImageGenerator {
     }
   }
 
+  
+
   ////////////////////////////////////////////////////////////////////////
   // You do not need to touch any code below this point. You will use the first
   // method, drawStar, to draw your stars.
