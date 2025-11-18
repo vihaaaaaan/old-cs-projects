@@ -34,7 +34,7 @@ public class Flag implements ImageGenerator {
     int w = (int) (h * 1.9);
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
-    g.drawRect(w1, h1, w, h);
+    //g.drawRect(w1, h1, w, h);
     stripes(g, w1, h1, w, h);
     union(g, w1, h1, w, h);
   }
