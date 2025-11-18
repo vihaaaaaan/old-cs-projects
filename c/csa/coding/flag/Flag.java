@@ -35,7 +35,7 @@ public class Flag implements ImageGenerator {
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
     g.drawRect(w1, h1, w, h);
-    //stripes(g, w1, h1, w, h);
+    stripes(g, w1, h1, w, h);
     union(g, w1, h1, w, h);
   }
 
@@ -53,7 +53,8 @@ public class Flag implements ImageGenerator {
 
   public void union(Graphics g, int w1, int h1, int w, int h) {
     g.setColor(Color.blue);
-    g.fillRect(w1, h1, w * (2 / 5), (h / 13) * 7);
+    int a = (int)(w*(2.0/5))
+    g.fillRect(w1, h1, a, (h / 13) * 7);
   }
 
   ////////////////////////////////////////////////////////////////////////
