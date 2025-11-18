@@ -67,7 +67,7 @@ public class Flag implements ImageGenerator {
 
         }
       }else{
-        for(int g=0; g<5; g++) {
+        for(int k=0; k<5; k++) {
 
         }
       }
