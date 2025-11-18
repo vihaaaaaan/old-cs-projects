@@ -42,32 +42,32 @@ public class Flag implements ImageGenerator {
   public void stripes(Graphics g, int w1, int h1, int w, int h) {
     for (int i = 0; i < 13; i++) {
       if (i % 2 == 0) {
-        g.setColor(Color.red);
+        g.setColor(RED);
         g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
       } else {
-        g.setColor(Color.white);
+        g.setColor(WHITE);
         g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
       }
     }
   }
 
   public void union(Graphics g, int w1, int h1, int w, int h) {
-    g.setColor(Color.blue);
-    int w2 = (int)(w*(2.0/5));
+    g.setColor(BLUE);
+    int w2 = (int) (w * (2.0 / 5));
     int h2 = ((h / 13) * 7);
     g.fillRect(w1, h1, w2, h2);
     drawStars(g, w2, h2);
   }
 
   public void drawStars(Graphics g, int w2, int h2) {
-    g.setColor(Color.white);
-    for(int i =0; i<9; i++) {
-      if(i%2==0){
-        for(int j =0; j<6; j++){
+    g.setColor(WHITE);
+    for (int i = 0; i < 9; i++) {
+      if (i % 2 == 0) {
+        for (int j = 0; j < 6; j++) {
 
         }
-      }else{
-        for(int k=0; k<5; k++) {
+      } else {
+        for (int k = 0; k < 5; k++) {
 
         }
       }
