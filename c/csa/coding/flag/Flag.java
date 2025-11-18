@@ -32,7 +32,7 @@ public class Flag implements ImageGenerator {
     g.setColor(Color.black);
     int a = (int) (height * 0.8);
     int b = (int) (a * 1.9);
-    g.drawRect(width / 2-(b/2), height/2 +50, b, a);
+    g.drawRect(width / 2-(b/2), height/2 -50, b, a);
   }
 
   ////////////////////////////////////////////////////////////////////////
