@@ -52,9 +52,9 @@ public class Flag implements ImageGenerator {
   }
 
   public void union(Graphics g, int w1, int h1, int w, int h){
-    g.setColor(Color.blue) {
+    g.setColor(Color.blue);
       g.fillRect(w1,h1,w*(2/5), h/13*7);
-    }
+    
   }
 
   ////////////////////////////////////////////////////////////////////////
