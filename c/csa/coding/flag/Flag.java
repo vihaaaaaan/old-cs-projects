@@ -24,15 +24,30 @@ public class Flag implements ImageGenerator {
     // provided drawStar method to draw a star, in this case a red star with a
     // diameter of 100 at the center of the canvas.
     //drawStar(g, RED, width / 2, height / 2, 100);
-    
+
     flagOutline(g, width, height);
   }
 
-  public void flagOutline(Graphics g,  int width, int height) {
+  public void flagOutline(Graphics g, int width, int height) {
     g.setColor(Color.black);
-    int a = (int) (height * 0.8);
-    int b = (int) (a * 1.9);
-    g.drawRect(width / 2-(b/2), height/2 -(a/2), b, a);
+    int h = (int) (height * 0.8);
+    int w = (int) (h * 1.9);
+    int h1 = height / 2 - (h / 2);
+    int w1 = width / 2 - (w / 2);
+    g.drawRect(w1, h1, w, h);
+    stripes(g, w1, h1, w, h);
+  }
+
+  public void stripes(Graphics g, int w1, int h1, int w, int h) {
+    for (int i = 0; i < 13; i++) {
+      if (i % 2 == 0) {
+        g.setColor(Color.red);
+        g.drawRect(w1, h1 + ((h / 13) * i), w, h);
+      } else {
+        g.setColor(Color.white);
+        g.drawRect(w1, h1 + ((h / 13) * i), w, h);
+      }
+    }
   }
 
   ////////////////////////////////////////////////////////////////////////
