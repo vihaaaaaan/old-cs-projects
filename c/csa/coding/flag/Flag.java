@@ -60,7 +60,7 @@ public class Flag implements ImageGenerator {
   }
 
   public void drawStars(Graphics g, int w2, int h2) {
-    g.setColor(color.white);
+    g.setColor(Color.white);
     for(int i =0; i<9; i++) {
       if(i%2==0){
         for(int j =0; j<6; j++){
