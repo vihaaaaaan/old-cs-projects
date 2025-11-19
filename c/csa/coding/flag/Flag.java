@@ -37,7 +37,7 @@ public class Flag implements ImageGenerator {
       w = (int) (h * 1.9);
     } else {
       w = (int) (width * 0.9);
-      h = ((int) (w * 1.9) / 13) * 13;
+      h = ((int) (w / 1.9) / 13) * 13;
     }
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
