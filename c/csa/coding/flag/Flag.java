@@ -57,7 +57,7 @@ public class Flag implements ImageGenerator {
     int h2 = ((h / 13) * 7);
     g.fillRect(w1, h1, w2, h2);
     drawStarsEven(g, w2, h2, w, h);
-    drawStarsOdd(g, w2, h2, h);
+    drawStarsOdd(g, w2, h2, w,h);
   }
 
   public void drawStarsEven(Graphics g, int w2, int h2, int w, int h) {
