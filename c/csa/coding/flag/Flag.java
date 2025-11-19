@@ -56,30 +56,30 @@ public class Flag implements ImageGenerator {
     int w2 = (int) (w * (2.0 / 5));
     int h2 = ((h / 13) * 7);
     g.fillRect(w1, h1, w2, h2);
-    drawStarsEven(g, w2, h2, w, h);
-    drawStarsOdd(g, w2, h2, w,h);
+    drawStarsEven(g, w2, h2, w1, h1, h);
+    drawStarsOdd(g, w2, h2, w1, h1, h);
   }
 
-  public void drawStarsEven(Graphics g, int w2, int h2, int w, int h) {
+  public void drawStarsEven(Graphics g, int w2, int h2, int x, int y, int h) {
     g.setColor(WHITE);
     int d = (int) ((h / 13) * (4 / 5.0));
     int h3 = (h2 / 10);
     int w3 = (w2 / 12);
     for (int i = h3; i < h3 * 10; i += h3 * 2) {
       for (int j = w3; j < w3 * 12; j += w3 * 2) {
-        drawStar(g, WHITE, j + w, i+h, d);
+        drawStar(g, WHITE, j + x, i + y, d);
       }
     }
   }
 
-  public void drawStarsOdd(Graphics g, int w2, int h2, int w, int h) {
+  public void drawStarsOdd(Graphics g, int w2, int h2, int x, int y, int h) {
     g.setColor(WHITE);
     int d = (int) ((h / 13) * (4 / 5.0));
     int h3 = (h2 / 10);
     int w3 = (w2 / 12);
-    for (int i = h3*2; i < h3 * 10; i += h3 * 2) {
-      for (int j = w3*2; j < w3 * 12; j += w3 * 2) {
-        drawStar(g, WHITE, j, i, d);
+    for (int i = h3 * 2; i < h3 * 10; i += h3 * 2) {
+      for (int j = w3 * 2; j < w3 * 12; j += w3 * 2) {
+        drawStar(g, WHITE, j + x, i + y, d);
       }
     }
   }
