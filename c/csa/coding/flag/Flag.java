@@ -32,7 +32,7 @@ public class Flag implements ImageGenerator {
     g.setColor(Color.black);
     int h = 0;
     int w = 0;
-    if (width >= height) {
+    if (width >= height*1.9) {
       h = ((int) (height * 0.9) / 13) * 13;
       w = (int) (h * 1.9);
     } else {
