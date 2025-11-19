@@ -30,8 +30,13 @@ public class Flag implements ImageGenerator {
 
   public void flagOutline(Graphics g, int width, int height) {
     g.setColor(Color.black);
-    int h = (int) (height * 0.9)/13*13;
-    int w = (int) (h * 1.9);
+    if (width >= height) {
+      int h = ((int) (height * 0.9) / 13) * 13;
+      int w = (int) (h * 1.9);
+    } else {
+      int h = (int) (height * 0.9);
+      int w = ((int) (h * 1.9) / 13) * 13;
+    }
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
     //g.drawRect(w1, h1, w, h);
