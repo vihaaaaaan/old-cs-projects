@@ -56,23 +56,18 @@ public class Flag implements ImageGenerator {
     int w2 = (int) (w * (2.0 / 5));
     int h2 = ((h / 13) * 7);
     g.fillRect(w1, h1, w2, h2);
-    drawStars(g, w2, h2, h);
+    drawStarsEven(g, w2, h2, h);
+    drawStarsOdd(g, w2, h2, h);
   }
 
-  public void drawStars(Graphics g, int w2, int h2, int h) {
+  public void drawStarsEven(Graphics g, int w2, int h2, int h) {
     g.setColor(WHITE);
     int d = (int)(h/13*(4/5.0));
     int h3 = h2/10;
     int w3 = w2/12;
-    for (int i = 0; i < 9; i++) {
-      if (i % 2 == 0) {
-        for (int j = 0; j < 6; j++) {
-          drawStar(g, WHITE, w3*j, h3*j,d);
-        }
-      } else {
-        for (int k = 0; k < 5; k++) {
-          drawStar(g, WHITE, w3*k, h3*k,d);
-        }
+    for(int i = h3, i<h3*10; i+=h3*2){
+      for(int j = w3; j<w3*12; j+=w3*2){
+    drawStar(g, WHITE, j, i,d);
       }
     }
   }
