@@ -64,11 +64,11 @@ public class Flag implements ImageGenerator {
     for (int i = 0; i < 9; i++) {
       if (i % 2 == 0) {
         for (int j = 0; j < 6; j++) {
-          drawStar(g, width / 2, height / 2, 100);
+          drawStar(g, w2 / 2, h2 / 2, 100);
         }
       } else {
         for (int k = 0; k < 5; k++) {
-          drawStar(g, width / 2, height / 2, 100);
+          drawStar(g, w2 / 2, h2 / 2, 100);
         }
       }
     }
