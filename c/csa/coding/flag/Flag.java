@@ -67,7 +67,7 @@ public class Flag implements ImageGenerator {
     int w3 = (w2 / 12);
     for (int i = h3; i < h3 * 10; i += h3 * 2) {
       for (int j = w3; j < w3 * 12; j += w3 * 2) {
-        drawStar(g, WHITE, j, i, d);
+        drawStar(g, WHITE, j + 100, i, d);
       }
     }
   }
