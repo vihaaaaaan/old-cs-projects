@@ -73,7 +73,7 @@ public class Flag implements ImageGenerator {
     double h3 = (h2 / 10.0);
     double w3 = (w2 / 12.0);
     for (double i = h3; i < h3 * 10; i += h3 * 2) {
-      for (double j = w3; j < w3 * 11; j += w3 * 2) {
+      for (double j = w3; j < w3 * 12; j += w3 * 2) {
         drawStar(g, WHITE, (int) j + x, (int) i + y, d);
       }
     }
@@ -85,7 +85,7 @@ public class Flag implements ImageGenerator {
     double h3 = (h2 / 10.0);
     double w3 = (w2 / 12.0);
     for (double i = h3 * 2; i < h3 * 10; i += h3 * 2) {
-      for (double j = w3 * 2; j < w3 * 11; j += w3 * 2) {
+      for (double j = w3 * 2; j < w3 * 12; j += w3 * 2) {
         drawStar(g, WHITE, (int) j + x, (int) i + y, d);
       }
     }
