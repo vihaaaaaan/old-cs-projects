@@ -26,7 +26,6 @@ public class Flag implements ImageGenerator {
     
 
     flagOutline(g, width, height);
-    drawStar(g, WHITE, width / 2, height / 2, 100);
   }
 
   public void flagOutline(Graphics g, int width, int height) {
