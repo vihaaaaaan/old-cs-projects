@@ -24,5 +24,8 @@ public class SimpleGraphics implements ImageGenerator {
     int w1 = width / 2 - (w / 2);
     g.setColor(Color.white);
     g.fillRect(w1, h1, w, h);
+    int d = (int) (h*3/5.0);
+    g.setColor(Color.red);
+    g.fillOval((width/2)-(d/2), (height/2)-(d/2), d, d);
   }
 }
