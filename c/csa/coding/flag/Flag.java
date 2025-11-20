@@ -60,8 +60,8 @@ public class Flag implements ImageGenerator {
 
   public void union(Graphics g, int w1, int h1, int w, int h) {
     g.setColor(BLUE);
-    int w2 = (int) (w * (2.0 / 5));
-    int h2 = ((h / 13) * 7);
+    int w2 = ((int) (w * (2.0 / 5)) / 12) * 12;
+    int h2 = (((h / 13) * 7) / 10) * 10;
     g.fillRect(w1, h1, w2, h2);
     drawStarsEven(g, w2, h2, w1, h1, h);
     drawStarsOdd(g, w2, h2, w1, h1, h);
