@@ -19,13 +19,12 @@ public class SimpleGraphics implements ImageGenerator {
       w = (int) (width * 0.9);
       h = ((int) ((w * 2.0) / 3) / 13) * 13;
     }
-
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
     g.setColor(Color.white);
     g.fillRect(w1, h1, w, h);
-    int d = (int) (h*3/5.0);
+    int d = (int) ((h * 3) / 5.0);
     g.setColor(Color.red);
-    g.fillOval((width/2)-(d/2), (height/2)-(d/2), d, d);
+    g.fillOval((width / 2) - (d / 2), (height / 2) - (d / 2), d, d);
   }
 }
