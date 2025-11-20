@@ -1,8 +1,6 @@
 import com.gigamonkeys.bhs.graphics.*;
-
 import java.awt.Color;
 import java.awt.Graphics;
-
 
 public class SimpleGraphics implements ImageGenerator {
 
@@ -16,15 +14,14 @@ public class SimpleGraphics implements ImageGenerator {
     int w = 0;
     if (width >= height * 1.9) {
       h = ((int) (height * 0.9) / 13) * 13;
-      w = (int) (h * 3/2.0);
+      w = (int) ((h * 3) / 2.0);
     } else {
       w = (int) (width * 0.9);
-      h = ((int) (w / 3/2.0) / 13) * 13;
+      h = ((int) (w / 3 / 2.0) / 13) * 13;
     }
-    g.drawRect(w1, h1, w, h);
+
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
-
+    g.drawRect(w1, h1, w, h);
   }
-
 }
