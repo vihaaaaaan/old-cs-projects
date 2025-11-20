@@ -17,7 +17,7 @@ public class SimpleGraphics implements ImageGenerator {
       w = (int) ((h * 3) / 2.0);
     } else {
       w = (int) (width * 0.9);
-      h = ((int) (w / 3 / 2.0) / 13) * 13;
+      h = ((int) ((w * 2.0) / 3) / 13) * 13;
     }
 
     int h1 = height / 2 - (h / 2);
