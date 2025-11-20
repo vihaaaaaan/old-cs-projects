@@ -12,16 +12,18 @@ public class SimpleGraphics implements ImageGenerator {
   // methods to draw different parts and then call them from this method.
   // (You'll need to pass the Graphics object g to those methods.)
   public void draw(Graphics g, int width, int height) {
-    g.setColor(Color.WHITE);
-    g.fillRect(0, 0, width, height);
-    int radius = 100;
-    g.setColor(Color.BLUE);
-    g.fillOval(width / 2-radius, height /2-radius, 200, 200);
-    g.fillOval(width / 4-radius, height /2-radius, 200, 200);
-    g.fillOval((width / 4)*3-radius, height /2-radius, 200, 200);
-    g.fillOval(width/2-50, height/8-25, 50, 50);
-    g.fillOval(width/2, height/8-25, 50, 50);
-    g.drawRect(width/2-50, height/8-25, 100, 50);
+    int h = 0;
+    int w = 0;
+    if (width >= height * 1.9) {
+      h = ((int) (height * 0.9) / 13) * 13;
+      w = (int) (h * 3/2.0);
+    } else {
+      w = (int) (width * 0.9);
+      h = ((int) (w / 3/2.0) / 13) * 13;
+    }
+    g.drawRect(w1, h1, w, h);
+    int h1 = height / 2 - (h / 2);
+    int w1 = width / 2 - (w / 2);
 
   }
 
