@@ -23,9 +23,10 @@ public class Flag implements ImageGenerator {
     // next line but to get you started, here's an example of calling the
     // provided drawStar method to draw a star, in this case a red star with a
     // diameter of 100 at the center of the canvas.
-    drawStar(g, WHITE, width / 2, height / 2, 100);
+    
 
     flagOutline(g, width, height);
+    drawStar(g, WHITE, width / 2, height / 2, 100);
   }
 
   public void flagOutline(Graphics g, int width, int height) {
