@@ -33,7 +33,7 @@ public class Flag implements ImageGenerator {
     int h = 0;
     int w = 0;
     if (width >= height * 1.9) {
-      h = ((int) (height * 0.9) / 13) * 13;
+      h = ((int) (height * 0.4) / 13) * 13;
       w = (int) (h * 1.9);
     } else {
       w = (int) (width * 0.9);
