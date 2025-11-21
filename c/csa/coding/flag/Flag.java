@@ -32,7 +32,7 @@ public class Flag implements ImageGenerator {
   }
 
   public void stripes(Graphics g, int w1, int h1, int w, int h) {
-    for (int i = 0; i < 13; i++) {
+    for (int i = 0; i < 13; i+=2) {
       g.setColor(WHITE);
       g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
     }
