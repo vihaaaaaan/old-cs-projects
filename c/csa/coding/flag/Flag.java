@@ -24,26 +24,26 @@ public class Flag implements ImageGenerator {
       fly = (int) (width * 0.9);
       hoist = ((int) (fly / 1.9) / 13) * 13;
     }
-    int h1 = height / 2 - (hoist / 2);
-    int w1 = width / 2 - (fly / 2);
-    g.fillRect(w1, h1, fly, hoist);
-    stripes(g, w1, h1, fly, hoist);
-    union(g, w1, h1, fly, hoist);
+    int y = height / 2 - (hoist / 2);
+    int x = width / 2 - (fly / 2);
+    g.fillRect(x, y, fly, hoist);
+    stripes(g, x, y, fly, hoist);
+    union(g, x, y, fly, hoist);
   }
 
-  public void stripes(Graphics g, int w1, int h1, int fly, int hoist) {
+  public void stripes(Graphics g, int x, int y, int fly, int hoist) {
     for (int i = 1; i < 13; i += 2) {
       g.setColor(WHITE);
-      g.fillRect(w1, h1 + ((hoist / 13) * i), fly, hoist / 13);
+      g.fillRect(x, y + ((hoist / 13) * i), fly, hoist / 13);
     }
   }
 
-  public void union(Graphics g, int w1, int h1, int fly, int hoist) {
+  public void union(Graphics g, int x, int y, int fly, int hoist) {
     g.setColor(BLUE);
     int w2 = (int) (fly * (2.0 / 5));
     int h2 = ((hoist / 13) * 7);
-    g.fillRect(w1, h1, w2, h2);
-    drawStars(g, w2, h2, w1, h1, hoist);
+    g.fillRect(x, y, w2, h2);
+    drawStars(g, w2, h2, x, y, hoist);
   }
 
   public void drawStars(Graphics g, int w2, int h2, int x, int y, int hoist) {
