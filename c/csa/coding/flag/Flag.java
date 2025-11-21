@@ -5,30 +5,16 @@ import java.awt.Polygon;
 
 public class Flag implements ImageGenerator {
 
-  /*
-   * These variables define the three colors you need. Since they are variables
-   * in this class you can refer to them in your code as just RED, WHITE, and
-   * BLUE.
-   */
   private static final Color RED = new Color(179, 25, 66);
   private static final Color WHITE = Color.WHITE;
   private static final Color BLUE = new Color(10, 49, 97);
 
-  /*
-   * This is the method you need to implement.
-   */
   public void drawFlag(Graphics g, int width, int height) {
-    // TODO: add code here to draw the flag. You may want to write your own
-    // methods below and call them from here. You will presumably delete this
-    // next line but to get you started, here's an example of calling the
-    // provided drawStar method to draw a star, in this case a red star with a
-    // diameter of 100 at the center of the canvas.
-
     flagOutline(g, width, height);
   }
 
   public void flagOutline(Graphics g, int width, int height) {
-    g.setColor(Color.black);
+    g.setColor(RED);
     int h = 0;
     int w = 0;
     if (width >= height * 1.9) {
@@ -40,19 +26,15 @@ public class Flag implements ImageGenerator {
     }
     int h1 = height / 2 - (h / 2);
     int w1 = width / 2 - (w / 2);
+    g.fillRect(w1, h1, w, h);
     stripes(g, w1, h1, w, h);
     union(g, w1, h1, w, h);
   }
 
   public void stripes(Graphics g, int w1, int h1, int w, int h) {
     for (int i = 0; i < 13; i++) {
-      if (i % 2 == 0) {
-        g.setColor(RED);
-        g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
-      } else {
-        g.setColor(WHITE);
-        g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
-      }
+      g.setColor(WHITE);
+      g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
     }
   }
 
@@ -85,7 +67,6 @@ public class Flag implements ImageGenerator {
       }
     }
   }
-
 
   ////////////////////////////////////////////////////////////////////////
   // You do not need to touch any code below this point. You will use the first
