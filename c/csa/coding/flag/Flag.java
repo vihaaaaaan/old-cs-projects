@@ -15,40 +15,40 @@ public class Flag implements ImageGenerator {
 
   public void flagOutline(Graphics g, int width, int height) {
     g.setColor(RED);
-    int h = 0;
-    int w = 0;
+    int hoist = 0;
+    int fly = 0;
     if (width >= height * 1.9) {
-      h = ((int) (height * 0.9) / 13) * 13;
-      w = (int) (h * 1.9);
+      hoist = ((int) (height * 0.9) / 13) * 13;
+      fly = (int) (hoist * 1.9);
     } else {
-      w = (int) (width * 0.9);
-      h = ((int) (w / 1.9) / 13) * 13;
+      fly = (int) (width * 0.9);
+      hoist = ((int) (fly / 1.9) / 13) * 13;
     }
-    int h1 = height / 2 - (h / 2);
-    int w1 = width / 2 - (w / 2);
-    g.fillRect(w1, h1, w, h);
-    stripes(g, w1, h1, w, h);
-    union(g, w1, h1, w, h);
+    int h1 = height / 2 - (hoist / 2);
+    int w1 = width / 2 - (fly / 2);
+    g.fillRect(w1, h1, fly, hoist);
+    stripes(g, w1, h1, fly, hoist);
+    union(g, w1, h1, fly, hoist);
   }
 
-  public void stripes(Graphics g, int w1, int h1, int w, int h) {
-    for (int i = 1; i < 13; i+=2) {
+  public void stripes(Graphics g, int w1, int h1, int fly, int hoist) {
+    for (int i = 1; i < 13; i += 2) {
       g.setColor(WHITE);
-      g.fillRect(w1, h1 + ((h / 13) * i), w, h / 13);
+      g.fillRect(w1, h1 + ((hoist / 13) * i), w, hoist / 13);
     }
   }
 
-  public void union(Graphics g, int w1, int h1, int w, int h) {
+  public void union(Graphics g, int w1, int h1, int fly, int hoist) {
     g.setColor(BLUE);
-    int w2 = (int) (w * (2.0 / 5));
-    int h2 = ((h / 13) * 7);
+    int w2 = (int) (fly * (2.0 / 5));
+    int h2 = ((hoist / 13) * 7);
     g.fillRect(w1, h1, w2, h2);
-    drawStars(g, w2, h2, w1, h1, h);
+    drawStars(g, w2, h2, w1, h1, hoist);
   }
 
-  public void drawStars(Graphics g, int w2, int h2, int x, int y, int h) {
+  public void drawStars(Graphics g, int w2, int h2, int x, int y, int hoist) {
     g.setColor(WHITE);
-    int d = (int) ((h / 13) * (4 / 5.0));
+    int d = (int) ((hoist / 13) * (4 / 5.0));
     double h3 = (h2 / 10.0);
     double w3 = (w2 / 12.0);
     for (int b = 0; b < 9; b++) {
