@@ -23,7 +23,6 @@ public class Flag implements ImageGenerator {
     // next line but to get you started, here's an example of calling the
     // provided drawStar method to draw a star, in this case a red star with a
     // diameter of 100 at the center of the canvas.
-    
 
     flagOutline(g, width, height);
   }
@@ -62,33 +61,31 @@ public class Flag implements ImageGenerator {
     int w2 = (int) (w * (2.0 / 5));
     int h2 = ((h / 13) * 7);
     g.fillRect(w1, h1, w2, h2);
-    drawStarsEven(g, w2, h2, w1, h1, h);
-    drawStarsOdd(g, w2, h2, w1, h1, h);
+    drawStars(g, w2, h2, w1, h1, h);
   }
 
-  public void drawStarsEven(Graphics g, int w2, int h2, int x, int y, int h) {
+  public void drawStars(Graphics g, int w2, int h2, int x, int y, int h) {
     g.setColor(WHITE);
     int d = (int) ((h / 13) * (4 / 5.0));
     double h3 = (h2 / 10.0);
     double w3 = (w2 / 12.0);
-    for (double i = h3; i < h3 * 10; i += h3 * 2) {
-      for (double j = w3; j < w3 * 12; j += w3 * 2) {
-        drawStar(g, WHITE, (int) j + x, (int) i + y, d);
+    for (let b = 0; b < 9; b++) {
+      if (b % 2 == 0) {
+        for (double i = h3; i < h3 * 10; i += h3 * 2) {
+          for (double j = w3; j < w3 * 12; j += w3 * 2) {
+            drawStar(g, WHITE, (int) j + x, (int) i + y, d);
+          }
+        }
+      } else {
+        for (double i = h3 * 2; i < h3 * 10; i += h3 * 2) {
+          for (double j = w3 * 2; j < w3 * 11; j += w3 * 2) {
+            drawStar(g, WHITE, (int) j + x, (int) i + y, d);
+          }
+        }
       }
     }
   }
 
-  public void drawStarsOdd(Graphics g, int w2, int h2, int x, int y, int h) {
-    g.setColor(WHITE);
-    int d = (int) ((h / 13) * (4 / 5.0));
-    double h3 = (h2 / 10.0);
-    double w3 = (w2 / 12.0);
-    for (double i = h3 * 2; i < h3 * 10; i += h3 * 2) {
-      for (double j = w3 * 2; j < w3 * 11; j += w3 * 2) {
-        drawStar(g, WHITE, (int) j + x, (int) i + y, d);
-      }
-    }
-  }
 
   ////////////////////////////////////////////////////////////////////////
   // You do not need to touch any code below this point. You will use the first
