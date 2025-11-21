@@ -40,28 +40,51 @@ public class Flag implements ImageGenerator {
 
   public void union(Graphics g, int x, int y, int fly, int hoist) {
     g.setColor(BLUE);
-    int w2 = (int) (fly * (2.0 / 5));
-    int h2 = ((hoist / 13) * 7);
-    g.fillRect(x, y, w2, h2);
-    drawStars(g, w2, h2, x, y, hoist);
+    int unionFly = (int) (fly * (2.0 / 5));
+    int unionHoist = ((hoist / 13) * 7);
+    g.fillRect(x, y, unionFly, unionHoist);
+    drawStars(g, unionFly, unionHoist, x, y, hoist);
   }
 
-  public void drawStars(Graphics g, int w2, int h2, int x, int y, int hoist) {
+  public void drawStars(
+    Graphics g,
+    int unionFly,
+    int unionHoist,
+    int x,
+    int y,
+    int hoist
+  ) {
     g.setColor(WHITE);
-    int d = (int) ((hoist / 13) * (4 / 5.0));
-    double h3 = (h2 / 10.0);
-    double w3 = (w2 / 12.0);
+    int starD = (int) ((hoist / 13) * (4 / 5.0));
+    double starSpaceVert = (unionHoist / 10.0);
+    double starSpaceHorz = (unionFly / 12.0);
     for (int b = 0; b < 9; b++) {
       if (b % 2 == 0) {
-        for (double i = h3; i < h3 * 10; i += h3 * 2) {
-          for (double j = w3; j < w3 * 12; j += w3 * 2) {
-            drawStar(g, WHITE, (int) j + x, (int) i + y, d);
+        for (
+          double i = starSpaceVert;
+          i < starSpaceVert * 10;
+          i += starSpaceVert * 2
+        ) {
+          for (
+            double j = starSpaceHorz;
+            j < starSpaceHorz * 12;
+            j += starSpaceHorz * 2
+          ) {
+            drawStar(g, WHITE, (int) j + x, (int) i + y, starD);
           }
         }
       } else {
-        for (double i = h3 * 2; i < h3 * 10; i += h3 * 2) {
-          for (double j = w3 * 2; j < w3 * 11; j += w3 * 2) {
-            drawStar(g, WHITE, (int) j + x, (int) i + y, d);
+        for (
+          double i = starSpaceVert * 2;
+          i < starSpaceVert * 10;
+          i += starSpaceVert * 2
+        ) {
+          for (
+            double j = starSpaceHorz * 2;
+            j < starSpaceHorz * 11;
+            j += starSpaceHorz * 2
+          ) {
+            drawStar(g, WHITE, (int) j + x, (int) i + y, starD);
           }
         }
       }
