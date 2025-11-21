@@ -69,7 +69,7 @@ public class Flag implements ImageGenerator {
     int d = (int) ((h / 13) * (4 / 5.0));
     double h3 = (h2 / 10.0);
     double w3 = (w2 / 12.0);
-    for (let b = 0; b < 9; b++) {
+    for (int b = 0; b < 9; b++) {
       if (b % 2 == 0) {
         for (double i = h3; i < h3 * 10; i += h3 * 2) {
           for (double j = w3; j < w3 * 12; j += w3 * 2) {
