@@ -10,7 +10,7 @@ public class Strings3 {
   public String reverse (String a) {
     String b ="";
     for (int i = a.length(); i>=0; i--) {
-      b+=a.substring(i,i+1);
+      b+=a.substring(i-1,i);
     }
     return b;
   }
