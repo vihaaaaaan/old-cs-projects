@@ -7,4 +7,11 @@ public class Strings3 {
   public String insertAfter (String a, String b, String c) {
     return a.substring(0,a.indexOf(c)+c.length())+b+a.substring(a.indexOf(c)+c.length());
   }
+  public String reverse (String a) {
+    String b ="";
+    for (int i = a.length(); i>=0; i--) {
+      b+=a.substring(i,i+1);
+    }
+    return b;
+  }
 }
