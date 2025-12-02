@@ -33,7 +33,7 @@ public class Strings3 {
   }
 
   public String join(String[] a, String b) {
-    String c = b+a[0];
+    String c = a[0];
     for(int i = 1; i<a.length; i++) {
       c+=b+a[i];
     }
