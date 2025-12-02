@@ -33,7 +33,7 @@ public class Strings3 {
   }
 
   public String join(String[] a, String b) {
-    String c=""
+    String c="";
     if(a.length<0){
       return c;
     }else{
