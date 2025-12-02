@@ -1,16 +1,33 @@
 import java.util.ArrayList;
 
 public class Strings3 {
-  public String insertBefore (String a, String b, String c) {
-    return a.substring(0,a.indexOf(c))+b+a.substring(a.indexOf(c));
-  } 
-  public String insertAfter (String a, String b, String c) {
-    return a.substring(0,a.indexOf(c)+c.length())+b+a.substring(a.indexOf(c)+c.length());
+
+  public String insertBefore(String a, String b, String c) {
+    return a.substring(0, a.indexOf(c)) + b + a.substring(a.indexOf(c));
   }
-  public String reverse (String a) {
-    String b ="";
-    for (int i = a.length(); i>0; i--) {
-      b+=a.substring(i-1,i);
+
+  public String insertAfter(String a, String b, String c) {
+    return (
+      a.substring(0, a.indexOf(c) + c.length()) +
+      b +
+      a.substring(a.indexOf(c) + c.length())
+    );
+  }
+
+  public String reverse(String a) {
+    String b = "";
+    for (int i = a.length(); i > 0; i--) {
+      b += a.substring(i - 1, i);
+    }
+    return b;
+  }
+
+  public String despace(String a) {
+    String b = "";
+    for (let i = 0; i < a.length(); i++) {
+      if (a.substring(i, i + 1).equals(" ")) {
+        b = a.substring(0,i)+a.substring(i+1);
+      }
     }
     return b;
   }
