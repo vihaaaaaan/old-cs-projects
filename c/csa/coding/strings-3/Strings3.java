@@ -33,15 +33,24 @@ public class Strings3 {
   }
 
   public String join(String[] a, String b) {
-    String c="";
-    if(a.length==0){
+    String c = "";
+    if (a.length == 0) {
       return c;
-    }else{
-    c = a[0];
-    for(int i = 1; i<a.length; i++) {
-      c+=b+a[i];
+    } else {
+      c = a[0];
+      for (int i = 1; i < a.length; i++) {
+        c += b + a[i];
+      }
+      return c;
     }
-    return c;
+  }
+
+  public String isSorted(String[] a) {
+    for(int i =0; i<a.length-1; i++) {
+      if(a[i].compareTo(a[i+1])<0){
+        return false;
+      }
     }
+    return true;
   }
 }
