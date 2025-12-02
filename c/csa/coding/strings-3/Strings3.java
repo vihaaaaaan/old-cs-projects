@@ -33,10 +33,15 @@ public class Strings3 {
   }
 
   public String join(String[] a, String b) {
-    String c = a[0];
+    String c=""
+    if(a.length<0){
+      return c;
+    }else{
+    c = a[0];
     for(int i = 1; i<a.length; i++) {
       c+=b+a[i];
     }
     return c;
+    }
   }
 }
