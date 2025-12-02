@@ -34,7 +34,7 @@ public class Strings3 {
 
   public String join(String[] a, String b) {
     String c="";
-    if(a.length=0){
+    if(a.length==0){
       return c;
     }else{
     c = a[0];
