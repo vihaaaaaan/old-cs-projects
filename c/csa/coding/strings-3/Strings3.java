@@ -26,9 +26,17 @@ public class Strings3 {
     String b = "";
     for (int i = 0; i < a.length(); i++) {
       if (!(a.substring(i, i + 1).equals(" "))) {
-        b+=a.substring(i,i+1);
+        b += a.substring(i, i + 1);
       }
     }
     return b;
+  }
+
+  public String join(String[] a, String b) {
+    String c = b+a[i];
+    for(int i = 1; i<a.length; i++) {
+      c+=b+a[i];
+    }
+    return c;
   }
 }
