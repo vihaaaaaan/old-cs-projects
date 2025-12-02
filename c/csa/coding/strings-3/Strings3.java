@@ -46,8 +46,11 @@ public class Strings3 {
   }
 
   public boolean isSorted(String[] a) {
-    for(int i =0; i<a.length-1; i++) {
-      if(!(a[i].compareTo(a[i+1])>=0)){
+    for (int i = 0; i < a.length; i++) {
+      if (i == a.length - 1) {
+        return false;
+      }
+      if (a[i].compareTo(a[i + 1]) > 0) {
         return false;
       }
     }
