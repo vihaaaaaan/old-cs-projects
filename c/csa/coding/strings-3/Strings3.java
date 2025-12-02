@@ -24,7 +24,7 @@ public class Strings3 {
 
   public String despace(String a) {
     String b = "";
-    for (let i = 0; i < a.length(); i++) {
+    for (int i = 0; i < a.length(); i++) {
       if (a.substring(i, i + 1).equals(" ")) {
         b = a.substring(0,i)+a.substring(i+1);
       }
