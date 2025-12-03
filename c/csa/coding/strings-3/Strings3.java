@@ -91,7 +91,7 @@ public class Strings3 {
         spacecount++;
       }
     }
-    b[spacecount] = Integer.parseInt(a.substring(lastcomma));
+    b[spacecount] = Integer.parseInt(a.substring(lastcomma+1));
     return b;
   }
 }
