@@ -91,7 +91,26 @@ public class Strings3 {
         spacecount++;
       }
     }
-    b[spacecount] = Integer.parseInt(a.substring(lastcomma+1));
+    b[spacecount] = Integer.parseInt(a.substring(lastcomma + 1));
+    return b;
+  }
+
+  public String runLengthDecode(String a) {
+    int count = 0;
+    for (int c = 0; c < a.length(); c++) {
+      if (isDigit(a.substring(c, c + 1))) {
+        count += Integer.parseInt(a.substring(c, c + 1));
+      }
+    }
+    String[] b = new String[count];
+    int spacecount = 0;
+    for (int i = 0; i < a.length(); i++) {
+      if (isDigit(a.substring(i, i + 1))) {
+        for (int j = 0; j < Integer.parseInt(a.substring(i, i + 1)); j++) {
+          b[spacecount] = a.substring(j - 1, j);
+        }
+      }
+    }
     return b;
   }
 }
