@@ -62,15 +62,35 @@ public class Strings3 {
     int count = 0;
     for (int i = 0; i < a.length(); i++) {
       for (int j = i; j < a.length(); j++) {
-        b[count] = a.substring(i, j+1);
+        b[count] = a.substring(i, j + 1);
         count++;
       }
     }
     return b;
   }
 
-  public boolean isDigit (String a) {
+  public boolean isDigit(String a) {
     String list = "0123456789";
     return list.contains(a);
+  }
+
+  public int[] numbers(String a) {
+    int count = 0;
+    for (int i = 0; i < a.length; i++) {
+      if (a(i, i + 1).equals(",")) {
+        count++;
+      }
+    }
+    int[] b = new int[count];
+    int lastcomma = -1;
+    int spacecount = 0;
+    for (int j = 0; j < a.length; j++) {
+      if (a(j, j + 1).equals(",")) {
+        b[spacecount] = Integer.parseInt(a.substring(lastcomma + 1, j));
+        lastcomma = j;
+        spacecount++;
+      }
+    }
+    return b;
   }
 }
