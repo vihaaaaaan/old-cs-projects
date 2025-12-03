@@ -76,14 +76,14 @@ public class Strings3 {
 
   public int[] numbers(String a) {
     int count = 0;
+    int lastcomma = -1;
+    int spacecount = 0;
     for (int i = 0; i < a.length(); i++) {
       if (a.substring(i, i + 1).equals(",")) {
         count++;
       }
     }
-    int[] b = new int[count+1];
-    int lastcomma = -1;
-    int spacecount = 0;
+    int[] b = new int[count + 1];
     for (int j = 0; j < a.length(); j++) {
       if (a.substring(j, j + 1).equals(",")) {
         b[spacecount] = Integer.parseInt(a.substring(lastcomma + 1, j));
@@ -91,6 +91,7 @@ public class Strings3 {
         spacecount++;
       }
     }
+    b[spacecount] = Integer.parseInt(a.substring(lastcomma));
     return b;
   }
 }
