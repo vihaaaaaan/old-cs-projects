@@ -56,4 +56,16 @@ public class Strings3 {
     }
     return true;
   }
+
+  public String[] allSubstrings(String a) {
+    String[] b = new String[(a.length() * (a.length() + 1)) / 2];
+    int count = 0;
+    for (int i = 0; i < a.length(); i++) {
+      for (int j = i; j < a.length(); j++) {
+        b[count] = a.substring(i, j);
+        count++;
+      }
+    }
+    return b;
+  }
 }
