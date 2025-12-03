@@ -62,7 +62,7 @@ public class Strings3 {
     int count = 0;
     for (int i = 0; i < a.length(); i++) {
       for (int j = i; j < a.length(); j++) {
-        b[count] = a.substring(i, j);
+        b[count] = a.substring(i, j+1);
         count++;
       }
     }
