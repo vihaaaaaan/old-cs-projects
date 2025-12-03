@@ -100,7 +100,7 @@ public class Strings3 {
     for (int i = 0; i < a.length(); i++) {
       if (isDigit(a.substring(i, i + 1))) {
         for (int j = 0; j < Integer.parseInt(a.substring(i, i + 1)); j++) {
-          b += a.substring(j - 1, j);
+          b += a.substring(i - 1, i);
         }
       }
     }
