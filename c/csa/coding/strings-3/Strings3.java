@@ -68,4 +68,9 @@ public class Strings3 {
     }
     return b;
   }
+
+  public boolean isDigit (String a) {
+    String list = "0123456789";
+    return list.contains(a);
+  }
 }
