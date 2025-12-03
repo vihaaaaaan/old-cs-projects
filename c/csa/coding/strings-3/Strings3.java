@@ -76,7 +76,7 @@ public class Strings3 {
 
   public int[] numbers(String a) {
     int count = 0;
-    for (int i = 0; i < a.length; i++) {
+    for (int i = 0; i < a.length(); i++) {
       if (a(i, i + 1).equals(",")) {
         count++;
       }
@@ -84,7 +84,7 @@ public class Strings3 {
     int[] b = new int[count];
     int lastcomma = -1;
     int spacecount = 0;
-    for (int j = 0; j < a.length; j++) {
+    for (int j = 0; j < a.length(); j++) {
       if (a(j, j + 1).equals(",")) {
         b[spacecount] = Integer.parseInt(a.substring(lastcomma + 1, j));
         lastcomma = j;
