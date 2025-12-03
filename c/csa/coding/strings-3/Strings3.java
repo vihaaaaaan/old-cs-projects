@@ -77,15 +77,15 @@ public class Strings3 {
   public int[] numbers(String a) {
     int count = 0;
     for (int i = 0; i < a.length(); i++) {
-      if (a(i, i + 1).equals(",")) {
+      if (a.substring(i, i + 1).equals(",")) {
         count++;
       }
     }
-    int[] b = new int[count];
+    int[] b = new int[count+1];
     int lastcomma = -1;
     int spacecount = 0;
     for (int j = 0; j < a.length(); j++) {
-      if (a(j, j + 1).equals(",")) {
+      if (a.substring(j, j + 1).equals(",")) {
         b[spacecount] = Integer.parseInt(a.substring(lastcomma + 1, j));
         lastcomma = j;
         spacecount++;
