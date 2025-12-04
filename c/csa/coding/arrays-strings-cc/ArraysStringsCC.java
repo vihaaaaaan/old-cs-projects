@@ -40,7 +40,7 @@ public class ArraysStringsCC {
         return i;
       }
     }
-    return 0;
+    return -1;
   }
 
 }
