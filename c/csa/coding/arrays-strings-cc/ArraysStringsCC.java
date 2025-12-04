@@ -159,11 +159,11 @@ public class ArraysStringsCC {
     while (a != 1) {
       if (a % 2 == 0) {
         a /= 2;
-        b[count]=a
+        b[count]=a;
         count++;
       } else {
         a = 3 * a + 1;
-        b[count]=a
+        b[count]=a;
         count++;
       }
     }
