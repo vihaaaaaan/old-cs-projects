@@ -51,5 +51,14 @@ public class ArraysStringsCC {
     }
     return b;
   }
+  public int countStartsWithVowel(String[]a){
+    int count=0;
+    for(int i=0; i<a.length;i++){
+      if(isVowel(a[i].substring(0,1))){
+        count++;
+      }
+    }
+    return count;
+  }
 
 }
