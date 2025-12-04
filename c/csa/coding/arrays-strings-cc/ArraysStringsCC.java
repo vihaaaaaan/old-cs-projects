@@ -71,15 +71,16 @@ public class ArraysStringsCC {
     int[] b=new int[a.length];
     for(int i=0; i<a.length;i++){
       for(int j=0; j<a[i].length();j++){
-        if(a[i].substring(j,j+1).equals("")){
-          b[i]=-1;
-        }
+
         if(a[i].substring(j,j+1).equals("x")){
           b[i]=j;
           if(i<a.length-1){
           i++;
           }
         }else{
+          b[i]=-1;
+        }
+        if(a[i].substring(j,j+1).equals("")){
           b[i]=-1;
         }
       }
@@ -132,4 +133,5 @@ public class ArraysStringsCC {
     }
     return count+1;
   }
+  
 }
