@@ -112,5 +112,12 @@ public class ArraysStringsCC {
     }
     return b;
   }
+  public String[] collectShouting(String[]a){
+    String[] b=new String[a.length];
+    for(int i = 0; i<a.length; i++){
+      b[i]=a[i].toUpperCase();
+    }
+    return b;
+  }
 
 }
