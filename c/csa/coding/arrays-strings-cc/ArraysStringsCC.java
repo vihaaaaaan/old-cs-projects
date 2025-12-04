@@ -80,9 +80,6 @@ public class ArraysStringsCC {
       for (int j = 0; j < a[i].length(); j++) {
         if (a[i].substring(j, j + 1).equals("x")) {
           b[i] = j;
-          if (a[i].length() < 0) {
-        b[i] = -1;
-      }
           if (i < a.length - 1) {
             i++;
           }
@@ -142,5 +139,11 @@ public class ArraysStringsCC {
       }
     }
     return count + 1;
+  }
+  public int hailstoneMax (int a) {
+    while(a%2!=0){
+      a=a*3+1;
+    }
+    return a;
   }
 }
