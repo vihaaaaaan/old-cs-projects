@@ -140,6 +140,7 @@ public class ArraysStringsCC {
     }
     return count + 1;
   }
+
   public int hailstoneMax(int a) {
     int max = a;
     while (a != 1) {
@@ -152,36 +153,37 @@ public class ArraysStringsCC {
     }
     return max;
   }
-  public int[] hailstone (int a) {
-    int[] b =new int[hailstoneLength(a)];
-    b[0]=a;
+
+  public int[] hailstone(int a) {
+    int[] b = new int[hailstoneLength(a)];
+    b[0] = a;
     int count = 1;
     while (a != 1) {
       if (a % 2 == 0) {
         a /= 2;
-        b[count]=a;
+        b[count] = a;
         count++;
       } else {
         a = 3 * a + 1;
-        b[count]=a;
+        b[count] = a;
         count++;
       }
     }
     return b;
   }
-  public int[] lengthHistogram(String[]a){
-    int[]b = new int[11];
-      for(int i = 0; i<10; i++){
-        b[i]=countByLength(a, i);
-      }
-      int count = 0;
-      for(int j=0;j<a.length;j++){
-        if(a[j].length()>=10){
-          count++;
-        }
-      }
-      b[10]=count;
+
+  public int[] lengthHistogram(String[] a) {
+    int[] b = new int[11];
+    for (int i = 0; i < 10; i++) {
+      b[i] = countByLength(a, i);
     }
+    int count = 0;
+    for (int j = 0; j < a.length; j++) {
+      if (a[j].length() >= 10) {
+        count++;
+      }
+    }
+    b[10] = count;
     return b;
   }
 }
