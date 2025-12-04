@@ -170,7 +170,7 @@ public class ArraysStringsCC {
     return b;
   }
   public int[] lengthHistogram(String[]a){
-    int[]b = new int[11]{
+    int[]b = new int[11];
       for(int i = 0; i<10; i++){
         b[i]=countByLength(a, i);
       }
