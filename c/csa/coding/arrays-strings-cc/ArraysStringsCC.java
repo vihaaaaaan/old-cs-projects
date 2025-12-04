@@ -140,10 +140,33 @@ public class ArraysStringsCC {
     }
     return count + 1;
   }
-  public int hailstoneMax (int a) {
-    while(a%2!=0){
-      a=a*3+1;
+  public int hailstoneMax(int a) {
+    int max = a;
+    while (a != 1) {
+      if (a % 2 == 0) {
+        a = a / 2;
+      } else {
+        a = 3 * a + 1;
+      }
+      max = Math.max(max, a);
     }
-    return a;
+    return max;
+  }
+  public int[] hailstone (int a) {
+    int[] b =new int[hailstoneLength(a)];
+    b[0]=a;
+    int count = 1;
+    while (a != 1) {
+      if (a % 2 == 0) {
+        a /= 2;
+        b[count]=a
+        count++;
+      } else {
+        a = 3 * a + 1;
+        b[count]=a
+        count++;
+      }
+    }
+    return b;
   }
 }
