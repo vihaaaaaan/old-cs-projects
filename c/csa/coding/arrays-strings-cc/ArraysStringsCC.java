@@ -186,4 +186,14 @@ public class ArraysStringsCC {
     b[10] = count;
     return b;
   }
+
+  public void rotateLeft(String[]a){
+    for(int i = 0; i<a.length; i++){
+      if(i==0){
+        a[a.length-1]=a[i];
+      }else{
+        a[i-1]=a[i];
+      }
+    }
+  }
 }
