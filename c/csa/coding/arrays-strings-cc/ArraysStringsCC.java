@@ -87,7 +87,7 @@ public class ArraysStringsCC {
           b[i] = -1;
         }
       }
-      if (a[i].substring(0, 1).equals("")) {
+      if (a[i].substring.length<0) {
         b[i] = -1;
       }
     }
