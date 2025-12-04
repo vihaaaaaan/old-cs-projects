@@ -42,5 +42,14 @@ public class ArraysStringsCC {
     }
     return -1;
   }
+  public String disemvowel (String a){
+    String b ="";
+    for(int i = 0; i<a.length();i++){
+      if(!(isVowel(a.substring(i,i+1)))){
+        b+=a.substring(i,i+1);
+      }
+    }
+    return b;
+  }
 
 }
