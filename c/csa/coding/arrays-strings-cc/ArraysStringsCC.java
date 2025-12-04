@@ -74,6 +74,8 @@ public class ArraysStringsCC {
         if(a[i].substring(j,j+1).equals("x")){
           b[i]=j;
           i++;
+        }else{
+          b[i]=-1;
         }
       }
     }
