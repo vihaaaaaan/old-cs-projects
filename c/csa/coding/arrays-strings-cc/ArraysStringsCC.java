@@ -169,4 +169,19 @@ public class ArraysStringsCC {
     }
     return b;
   }
+  public int[] lengthHistogram(String[]a){
+    int[]b = new int[11]{
+      for(int i = 0; i<10; i++){
+        b[i]=countByLength(a, i);
+      }
+      int count = 0;
+      for(int j=0;j<a.length;j++){
+        if(a[j].length()>=10){
+          count++;
+        }
+      }
+      b[10]=count;
+    }
+    return b;
+  }
 }
