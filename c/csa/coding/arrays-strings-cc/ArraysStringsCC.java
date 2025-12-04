@@ -16,122 +16,131 @@ public class ArraysStringsCC {
     }
     return n > 1;
   }
-  public int countPrimes(int[]a){
+
+  public int countPrimes(int[] a) {
     int count = 0;
-    for(int i =0; i<a.length; i++) {
-      if(isPrime(a[i])){
+    for (int i = 0; i < a.length; i++) {
+      if (isPrime(a[i])) {
         count++;
       }
     }
     return count;
   }
-  public int countVowels(String a){
+
+  public int countVowels(String a) {
     int count = 0;
-    for(int i =0; i<a.length(); i++) {
-      if(isVowel(a.substring(i,i+1))){
+    for (int i = 0; i < a.length(); i++) {
+      if (isVowel(a.substring(i, i + 1))) {
         count++;
       }
     }
     return count;
   }
-  public int indexOfVowel (String a) {
-    for(int i =0; i<a.length();i++) {
-      if(isVowel(a.substring(i,i+1))){
+
+  public int indexOfVowel(String a) {
+    for (int i = 0; i < a.length(); i++) {
+      if (isVowel(a.substring(i, i + 1))) {
         return i;
       }
     }
     return -1;
   }
-  public String disemvowel (String a){
-    String b ="";
-    for(int i = 0; i<a.length();i++){
-      if(!(isVowel(a.substring(i,i+1)))){
-        b+=a.substring(i,i+1);
-      }
-    }
-    return b;
-  }
-  public int countStartsWithVowel(String[]a){
-    int count=0;
-    for(int i=0; i<a.length;i++){
-      if(isVowel(a[i].substring(0,1))){
-        count++;
-      }
-    }
-    return count;
-  }
-  public int totalLength(String[]a){
-    int count=0;
-    for(int i=0;i<a.length;i++){
-      count+=a[i].length();
-    }
-    return count;
-  }
-  public int[] xs (String[]a){
-    int[] b=new int[a.length];
-    for(int i=0; i<a.length;i++){
-      for(int j=0; j<a[i].length();j++){
 
-        if(a[i].substring(j,j+1).equals("x")){
-          b[i]=j;
-          if(i<a.length-1){
-          i++;
-          }
-        }else{
-          b[i]=-1;
-        }
-        if(a[i].substring(j,j+1).equals("")){
-          b[i]=-1;
-        }
+  public String disemvowel(String a) {
+    String b = "";
+    for (int i = 0; i < a.length(); i++) {
+      if (!(isVowel(a.substring(i, i + 1)))) {
+        b += a.substring(i, i + 1);
       }
     }
     return b;
   }
-  public int countByLength (String[]a,int b){
+
+  public int countStartsWithVowel(String[] a) {
     int count = 0;
-    for(int i=0; i<a.length; i++){
-      if(a[i].length()==b){
+    for (int i = 0; i < a.length; i++) {
+      if (isVowel(a[i].substring(0, 1))) {
         count++;
       }
     }
     return count;
   }
-  public String[] collectFourLetterWords(String[]a){
+
+  public int totalLength(String[] a) {
     int count = 0;
-    for(int i=0; i<a.length;i++){
-      if(a[i].length()==4){
+    for (int i = 0; i < a.length; i++) {
+      count += a[i].length();
+    }
+    return count;
+  }
+
+  public int[] xs(String[] a) {
+    int[] b = new int[a.length];
+    for (int i = 0; i < a.length; i++) {
+      for (int j = 0; j < a[i].length(); j++) {
+        if (a[i].substring(j, j + 1).equals("x")) {
+          b[i] = j;
+          if (i < a.length - 1) {
+            i++;
+          }
+        } else {
+          b[i] = -1;
+        }
+      }
+      if (a[i].substring(0, 1).equals("")) {
+        b[i] = -1;
+      }
+    }
+    return b;
+  }
+
+  public int countByLength(String[] a, int b) {
+    int count = 0;
+    for (int i = 0; i < a.length; i++) {
+      if (a[i].length() == b) {
         count++;
       }
     }
-    String[] b=new String[count];
+    return count;
+  }
+
+  public String[] collectFourLetterWords(String[] a) {
+    int count = 0;
+    for (int i = 0; i < a.length; i++) {
+      if (a[i].length() == 4) {
+        count++;
+      }
+    }
+    String[] b = new String[count];
     int stringcount = 0;
-    for(int i=0; i<a.length;i++){
-      if(a[i].length()==4){
-        b[stringcount]=a[i];
+    for (int i = 0; i < a.length; i++) {
+      if (a[i].length() == 4) {
+        b[stringcount] = a[i];
         stringcount++;
       }
     }
     return b;
   }
-  public String[] collectShouting(String[]a){
-    String[] b=new String[a.length];
-    for(int i = 0; i<a.length; i++){
-      b[i]=a[i].toUpperCase();
+
+  public String[] collectShouting(String[] a) {
+    String[] b = new String[a.length];
+    for (int i = 0; i < a.length; i++) {
+      b[i] = a[i].toUpperCase();
     }
     return b;
   }
-  public int hailstoneLength(int a){
-    int count =0;
-    while(a!=1){
-      if(a%2==0){
-        a/=2;
+
+  public int hailstoneLength(int a) {
+    int count = 0;
+    while (a != 1) {
+      if (a % 2 == 0) {
+        a /= 2;
         count++;
-      }else{
-        a=3*a+1;
+      } else {
+        a = 3 * a + 1;
         count++;
       }
     }
-    return count+1;
+    return count + 1;
   }
-  
 }
