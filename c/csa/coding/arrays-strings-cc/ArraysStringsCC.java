@@ -126,7 +126,7 @@ public class ArraysStringsCC {
         a/=2;
         count++;
       }else{
-        a=3+a+1;
+        a=3*a+1;
         count++;
       }
     }
