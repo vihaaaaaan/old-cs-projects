@@ -67,5 +67,16 @@ public class ArraysStringsCC {
     }
     return count;
   }
+  public int[] xs (String[]a){
+    int[] b=new int(a.length);
+    for(int i=0; i<a.length;i++){
+      for(int j=0; j<a[i].length();j++){
+        if(a[i].substring(j,j+1).equals("x")){
+          b[i]=j;
+        }
+      }
+    }
+    return b;
+  }
 
 }
