@@ -190,7 +190,7 @@ public class ArraysStringsCC {
   public void rotateLeft(String[]a){
     for(int i = 0; i<a.length; i++){
       if(i==0){
-        a[a.length]=a[i];
+        a[a.length-1]=a[i];
       }else{
         a[i-1]=a[i];
       }
