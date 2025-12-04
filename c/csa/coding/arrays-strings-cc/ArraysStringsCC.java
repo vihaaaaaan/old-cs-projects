@@ -73,6 +73,7 @@ public class ArraysStringsCC {
       for(int j=0; j<a[i].length();j++){
         if(a[i].substring(j,j+1).equals("x")){
           b[i]=j;
+          i++;
         }
       }
     }
