@@ -119,5 +119,17 @@ public class ArraysStringsCC {
     }
     return b;
   }
-
+  public int hailstoneLength(int a){
+    int count =0;
+    while(a!=1){
+      if(a%2==0){
+        a/=2;
+        count++;
+      }else{
+        a=3+a+1;
+        count++;
+      }
+    }
+    return count+1;
+  }
 }
