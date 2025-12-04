@@ -60,5 +60,12 @@ public class ArraysStringsCC {
     }
     return count;
   }
+  public int totalLength(String[]a){
+    int count=0;
+    for(int i=0;i<a.length;i++){
+      count+=a[i].length();
+    }
+    return count;
+  }
 
 }
