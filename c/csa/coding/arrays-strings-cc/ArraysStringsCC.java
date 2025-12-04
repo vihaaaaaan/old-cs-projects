@@ -16,5 +16,14 @@ public class ArraysStringsCC {
     }
     return n > 1;
   }
+  public int countPrimes(int[]a){
+    int count = 0;
+    for(int i =0; i<a.length; i++) {
+      if(isPrime(a[i])){
+        count++;
+      }
+    }
+    return count;
+  }
 
 }
