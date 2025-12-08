@@ -25,4 +25,7 @@ public boolean isFlobbyBird(boolean a, boolean b) {
 public boolean isBloggyBird(boolean a, boolean b) {
   return a&&!b;
 }
+public boolean isFlibbleBird(boolean r, boolean s) {
+  return !r&&s;
+}
 }
