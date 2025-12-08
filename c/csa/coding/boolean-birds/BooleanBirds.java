@@ -23,6 +23,6 @@ public boolean isFlobbyBird(boolean a, boolean b) {
   return a&&b;
 }
 public boolean isBloggyBird(boolean a, boolean b) {
-  return a%%!b;
+  return a&&!b;
 }
 }
