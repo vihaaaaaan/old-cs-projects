@@ -18,30 +18,6 @@
  */
 
 public class BooleanBirds {
- public boolean isFlobbyBird (boolean r, boolean sp) {
-  return r&&sp;
- }
-  public boolean isBloggyBird (boolean r, boolean sp) {
-  return r&&!sp;
- }
-  public boolean isFlibbleBird (boolean r, boolean sp) {
-  return !r&&sp;
- }
-public boolean isGlobbyBird (boolean r, boolean sp) {
-  return !r&&!sp;
- }
-public boolean eatsWorms (boolean r, boolean sp) {
-  return !(!r&&!sp);
- }
- public boolean eatsNuts (boolean r, boolean sp) {
-  return !(!r&&sp);
- }
- public boolean eatsFish (boolean r, boolean sp) {
-  return !(r&&!sp);
- }
-public boolean eatsMice (boolean r, boolean sp) {
-  return !(r&&sp);
- }
 
 
 
