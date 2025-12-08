@@ -31,4 +31,7 @@ public boolean isFlibbleBird(boolean r, boolean s) {
 public boolean isGlobbyBird(boolean r, boolean s) {
   return !r&&!s;
 }
+public boolean eatsWorms(boolean r, boolean s) {
+  return !isGlobbyBird(r,s);
+}
 }
