@@ -19,6 +19,8 @@
 
 public class BooleanBirds {
 
-
+public boolean isFlobbyBird(boolean a, boolean b) {
+  return a&&b;
+}
 
 }
