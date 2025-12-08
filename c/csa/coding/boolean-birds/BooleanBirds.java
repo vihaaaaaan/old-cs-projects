@@ -40,4 +40,7 @@ public boolean eatsNuts(boolean r, boolean s) {
 public boolean eatsFish(boolean r, boolean s) {
   return !isBloggyBird(r,s);
 }
+public boolean eatsMice(boolean r, boolean s) {
+  return !isFlobbyBird(r,s);
+}
 }
