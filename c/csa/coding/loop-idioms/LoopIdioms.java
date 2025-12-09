@@ -118,7 +118,7 @@ public class LoopIdioms {
   }
 
   public int sumOfProducts(int n, int m, Numbers n) {
-    total = 0;
+    int total = 0;
     int num1 = 0;
     int num2 = 0;
     for (int i = 0; i < n; i++) {
