@@ -14,56 +14,69 @@ import com.gigamonkeys.bhs.assignments.Numbers;
  */
 
 public class LoopIdioms {
+
   public int sum(int a, Numbers n) {
     int count = 0;
-    for (int i = 0; i<a; i++) {
-      count+=n.nextNumber();
+    for (int i = 0; i < a; i++) {
+      count += n.nextNumber();
     }
     return count;
   }
+
   public double average(int a, Numbers n) {
-    int count =0;
-    for(int i=0; i<a; i++) {
-      count +=n.nextNumber();
+    int count = 0;
+    for (int i = 0; i < a; i++) {
+      count += n.nextNumber();
     }
-    return (double)count/a;
+    return (double) count / a;
   }
+
   public double averageEvens(int a, Numbers n) {
-    int count =0;
-    int countt=0;
-    int number =0;
-    for(int i=0; i<a; i++){
-      number=n.nextNumber();
-      if(number%2==0){
-        count+=number;
+    int count = 0;
+    int countt = 0;
+    int number = 0;
+    for (int i = 0; i < a; i++) {
+      number = n.nextNumber();
+      if (number % 2 == 0) {
+        count += number;
         countt++;
       }
     }
-    return (double)count/countt;
+    return (double) count / countt;
   }
-  public double averageNEvens(int a, Numbers n){
-    int count=0;
-    int countt=0;
-    int number =0;
-    while(countt<a){
-       number=n.nextNumber();
-      if(number%2==0){
-        count+=number;
+
+  public double averageNEvens(int a, Numbers n) {
+    int count = 0;
+    int countt = 0;
+    int number = 0;
+    while (countt < a) {
+      number = n.nextNumber();
+      if (number % 2 == 0) {
+        count += number;
         countt++;
       }
     }
-    return (double)count/a;
+    return (double) count / a;
   }
+
   public boolean anyBiggerThan(int a, int limit, Numbers n) {
-    int number =0;
-    for(int i=0; i<a; i++){
-      number=n.nextNumber();
-      if(number>limit){
+    int number = 0;
+    for (int i = 0; i < a; i++) {
+      number = n.nextNumber();
+      if (number > limit) {
         return true;
       }
-      
     }
     return false;
   }
-  
+  public boolean anySmallerThan(int a, int limit, Numbers n) {
+     int number = 0;
+    for (int i = 0; i < a; i++) {
+      number = n.nextNumber();
+      if (number < limit) {
+        return true;
+      }
+    }
+    return false;
+  }
 }
