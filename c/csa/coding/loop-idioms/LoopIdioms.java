@@ -121,7 +121,7 @@ public class LoopIdioms {
     int total = 0;
     int num1 = 0;
     int num2 = 0;
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i< n; i++) {
       num1 = n.nextNumber();
       for (int j = 0; j < m; j++) {
         num2 = n.nextNumber();
