@@ -97,7 +97,7 @@ public class LoopIdioms {
       if(number>limit){
         return count;
       }
-      count++
+      count++;
     }
     return -1;
   }
