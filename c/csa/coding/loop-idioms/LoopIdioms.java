@@ -21,4 +21,11 @@ public class LoopIdioms {
     }
     return count;
   }
+  public int average(int a, Numbers n) {
+    int count =0;
+    for(int i=0; ia; i++) {
+      count +=n.nextNumber();
+    }
+    return count/a;
+  }
 }
