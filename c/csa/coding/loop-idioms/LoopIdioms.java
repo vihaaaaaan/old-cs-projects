@@ -69,14 +69,14 @@ public class LoopIdioms {
     }
     return false;
   }
-  public boolean anySmallerThan(int a, int limit, Numbers n) {
+  public boolean allSmallerThan(int a, int limit, Numbers n) {
      int number = 0;
     for (int i = 0; i < a; i++) {
       number = n.nextNumber();
       if (number < limit) {
-        return true;
+        return false;
       }
     }
-    return false;
+    return true;
   }
 }
