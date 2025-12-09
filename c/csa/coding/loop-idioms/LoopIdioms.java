@@ -101,4 +101,15 @@ public class LoopIdioms {
     }
     return -1;
   }
+  public double averageNEvens(int a, Numbers n) {
+    int countt = 0;
+    int number = 0;
+    for(int i=0; i<a;i++) {
+      number = n.nextNumber();
+      if (number % 2 != 0) {
+        countt++;
+      }
+    }
+    return countt;
+  }
 }
