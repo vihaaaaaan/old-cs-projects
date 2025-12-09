@@ -117,14 +117,14 @@ public class LoopIdioms {
     return countt;
   }
 
-  public int sumOfProducts(int n, int m, Numbers n) {
+  public int sumOfProducts(int n, int m, Numbers numbers) {
     int total = 0;
     int num1 = 0;
     int num2 = 0;
     for (int i = 0; i< n; i++) {
-      num1 = n.nextNumber();
+      num1 = numbers.nextNumber();
       for (int j = 0; j < m; j++) {
-        num2 = n.nextNumber();
+        num2 = numbers.nextNumber();
         total += (num1 * num2);
       }
     }
