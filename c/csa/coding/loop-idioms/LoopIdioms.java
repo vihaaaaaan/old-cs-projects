@@ -93,7 +93,7 @@ public class LoopIdioms {
     int count=0;
     while(number<=limit){
       number = n.nextNumber();
-      count++
+      count++;
       if(number>limit){
         return count;
       }
