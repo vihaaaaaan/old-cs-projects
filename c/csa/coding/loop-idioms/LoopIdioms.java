@@ -73,10 +73,10 @@ public class LoopIdioms {
      int number = 0;
     for (int i = 0; i < a; i++) {
       number = n.nextNumber();
-      if (number < limit) {
-        return true;
+      if (number > limit) {
+        return false;
       }
     }
-    return false;
+    return true;
   }
 }
