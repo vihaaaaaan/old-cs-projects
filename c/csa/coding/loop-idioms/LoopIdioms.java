@@ -45,7 +45,7 @@ public class LoopIdioms {
     int count=0;
     int countt=0;
     int number =0;
-    while(countt<=a){
+    while(countt<a){
        number=n.nextNumber();
       if(number%2==0){
         count+=number;
