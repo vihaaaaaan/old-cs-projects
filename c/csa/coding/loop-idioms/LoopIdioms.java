@@ -102,7 +102,7 @@ public class LoopIdioms {
     return -1;
   }
   public int countOdds(int a, Numbers n) {
-    int coeuntt = 0;
+    int countt = 0;
     int number = 0;
     for(int i=0; i<a;i++) {
       number = n.nextNumber();
