@@ -28,4 +28,17 @@ public class LoopIdioms {
     }
     return (double)count/a;
   }
+  public double averageEvens(int a, Numbers n) {
+    int count =0;
+    int countt=0;
+    int number =0;
+    for(int i=0; i<a; i++){
+      number=n.nextNumber();
+      if(number%2==0){
+        count+=number;
+        countt++;
+      }
+    }
+    return (double)count/countt;
+  }
 }
