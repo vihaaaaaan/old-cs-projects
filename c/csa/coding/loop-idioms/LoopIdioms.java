@@ -69,8 +69,9 @@ public class LoopIdioms {
     }
     return false;
   }
+
   public boolean allSmallerThan(int a, int limit, Numbers n) {
-     int number = 0;
+    int number = 0;
     for (int i = 0; i < a; i++) {
       number = n.nextNumber();
       if (number > limit) {
@@ -79,32 +80,35 @@ public class LoopIdioms {
     }
     return true;
   }
-  public int firstBiggerThan(int limit, Numbers n){
+
+  public int firstBiggerThan(int limit, Numbers n) {
     int number = -1;
-    while(number<=limit){
+    while (number <= limit) {
       number = n.nextNumber();
-      if(number>limit){
+      if (number > limit) {
         return number;
       }
     }
     return -1;
   }
-  public int indexOfFirstBiggerThan(int a,int limit, Numbers n) {
-    int count=0;
-     int number = -1;
-    for(int i=0; i<a;i++){
-      number=n.nextNumber();
-      if(number>limit){
+
+  public int indexOfFirstBiggerThan(int a, int limit, Numbers n) {
+    int count = 0;
+    int number = -1;
+    for (int i = 0; i < a; i++) {
+      number = n.nextNumber();
+      if (number > limit) {
         return count;
       }
       count++;
     }
     return -1;
   }
+
   public int countOdds(int a, Numbers n) {
     int countt = 0;
     int number = 0;
-    for(int i=0; i<a;i++) {
+    for (int i = 0; i < a; i++) {
       number = n.nextNumber();
       if (number % 2 != 0) {
         countt++;
@@ -114,17 +118,16 @@ public class LoopIdioms {
   }
 
   public int sumOfProducts(int n, int m, Numbers n) {
-    total = 0
-    int num1=0
-    int num2=0;
-    for (int i =0; i<n; i++) {
-        num1 = n.nextNumber();
-        for (int j = 0; j<m; j++) {
-            num2 = n.nextNumber();
-            total += (num1 * num2);
-        }
+    total = 0;
+    int num1 = 0;
+    int num2 = 0;
+    for (int i = 0; i < n; i++) {
+      num1 = n.nextNumber();
+      for (int j = 0; j < m; j++) {
+        num2 = n.nextNumber();
+        total += (num1 * num2);
+      }
     }
-    return total
-  
-}
+    return total;
+  }
 }
