@@ -74,9 +74,9 @@ public class LoopIdioms {
     for (int i = 0; i < a; i++) {
       number = n.nextNumber();
       if (number < limit) {
-        return false;
+        return true;
       }
     }
-    return true;
+    return false;
   }
 }
