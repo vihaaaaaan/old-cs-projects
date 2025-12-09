@@ -54,5 +54,16 @@ public class LoopIdioms {
     }
     return (double)count/a;
   }
+  public boolean anyBiggerThan(int a, int limit, Numbers n) {
+    int number =0;
+    for(int i=0; i<a; i++){
+      number=n.nextNumber();
+      if(number>limit){
+        return true;
+      }
+      
+    }
+    return false;
+  }
   
 }
