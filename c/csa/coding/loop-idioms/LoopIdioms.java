@@ -14,5 +14,11 @@ import com.gigamonkeys.bhs.assignments.Numbers;
  */
 
 public class LoopIdioms {
-
+  public int sum(int a, Numbers n) {
+    int count = 0;
+    for (int i = 0; i<a; i++) {
+      count+=n.nextNumber();
+    }
+    return count;
+  }
 }
