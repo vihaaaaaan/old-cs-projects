@@ -79,4 +79,14 @@ public class LoopIdioms {
     }
     return true;
   }
+  public int firstBiggerThan(int limit, Numbers n){
+    int number = -1;
+    while(number<=limit){
+      number = n.nextNumber();
+      if(number>limit){
+        return number;
+      }
+    }
+    return -1;
+  }
 }
