@@ -23,7 +23,7 @@ public class LoopIdioms {
   }
   public int average(int a, Numbers n) {
     int count =0;
-    for(int i=0; ia; i++) {
+    for(int i=0; i<a; i++) {
       count +=n.nextNumber();
     }
     return count/a;
