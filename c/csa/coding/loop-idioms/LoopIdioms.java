@@ -91,6 +91,7 @@ public class LoopIdioms {
   }
   public int indexOfFirstBiggerThan(int limit, Numbers n) {
     int count=0;
+     int number = -1;
     while(number<=limit){
       number = n.nextNumber();
       count++;
