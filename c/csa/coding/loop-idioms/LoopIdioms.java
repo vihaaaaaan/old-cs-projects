@@ -89,15 +89,15 @@ public class LoopIdioms {
     }
     return -1;
   }
-  public int indexOfFirstBiggerThan(int limit, Numbers n) {
+  public int indexOfFirstBiggerThan(int a,int limit, Numbers n) {
     int count=0;
      int number = -1;
-    while(number<=limit){
-      number = n.nextNumber();
-      count++;
+    for(int i=0; i<a;i++){
+      number=n.nextNumber();
       if(number>limit){
         return count;
       }
+      count++
     }
     return -1;
   }
