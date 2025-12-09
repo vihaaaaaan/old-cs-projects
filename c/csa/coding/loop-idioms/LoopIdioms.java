@@ -41,4 +41,17 @@ public class LoopIdioms {
     }
     return (double)count/countt;
   }
+  public double averageNEvens(int a, Numbers n){
+    int count=0;
+    int countt=0;
+    int number =0;
+    while(countt<=a){
+       number=n.nextNumber();
+      if(number%2==0){
+        count+=number;
+        countt++;
+      }
+    }
+  }
+  return (double)count/a
 }
