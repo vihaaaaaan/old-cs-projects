@@ -52,6 +52,7 @@ public class LoopIdioms {
         countt++;
       }
     }
+    return (double)count/a;
   }
-  return (double)count/a;
+  
 }
