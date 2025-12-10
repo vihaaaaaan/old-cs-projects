@@ -21,7 +21,7 @@ public class Primes {
   }
   public int numberOfPrimesBelow(int a){
     int count =0;
-    for(int i=a;i>0;i--){
+    for(int i=a;i>1;i--){
       if(isPrime(i)){
         count++;
       }
