@@ -1,12 +1,21 @@
 public class ArrayLoopIdioms {
-  public int countEvens(int[]a){
+
+  public int countEvens(int[] a) {
     int count = 0;
-    for(int i=0; i<a.length;i++){
-      if(a[i]%2==0){
+    for (int i = 0; i < a.length; i++) {
+      if (a[i] % 2 == 0) {
         count++;
       }
     }
-      return count;
+    return count;
   }
-
+  public int countOdds(int[]a){
+    int count=0;
+    for(int i=0;i<a.length;i++){
+      if(a[i]%2!=0){
+        count++;
+      }
+    }
+    return count;
+  }
 }
