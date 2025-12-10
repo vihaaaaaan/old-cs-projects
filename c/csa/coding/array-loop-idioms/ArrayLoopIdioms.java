@@ -56,13 +56,13 @@ public class ArrayLoopIdioms {
     }
     return false;
   }
-  public boolean anySmallerThan(int a, int[]b){
+  public boolean allSmallerThan(int a, int[]b){
     for(int i=0; i<b.length;i++){
-      if(b[i]<a){
-        return true;
+      if(b[i]>=a){
+        return false;
       }
     }
-    return false;
+    return true;
   }
-  
+
 }
