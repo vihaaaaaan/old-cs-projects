@@ -43,7 +43,7 @@ public class Primes {
 
   public boolean isSuperPrime(int a) {
     int pri = numberOfPrimesBelow(a);
-    if (isPrime(a) && a == pri + 1) {
+    if (isPrime(a) && isPrime(pri + 1)) {
       return true;
     } else {
       return false;
