@@ -6,6 +6,7 @@ public class ArrayLoopIdioms {
         count++;
       }
     }
+      return count;
   }
-  return count;
+
 }
