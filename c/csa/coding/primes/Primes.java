@@ -7,39 +7,6 @@
 
 public class Primes {
 
-  public boolean isPrime(int a) {
-    if (a <= 1) {
-      return false;
-    }
-    for (int i = 2; i <= Math.sqrt(a); i++) {
-      if (a %i== 0) {
-        return false;
-      }
-    }
-    return true;
-  }
 
-  public int numberOfPrimesBelow(int a) {
-    int count = 0;
-    for (int i = 0; i<a;i++){
-      if(isPrime(i)){
-        count++;
-      }
-    }
-    return count;
-  }
 
-  public int numberOfTwinPrimePairsBelow(int a) {
-    int count = 0;
-    for (int i=0; i<a; i++) {
-      if (isPrime(i)&&isPrime(i+2)){
-        count++;
-      }
-
-    }
-    return count;
-  }
 }
-
-
-
