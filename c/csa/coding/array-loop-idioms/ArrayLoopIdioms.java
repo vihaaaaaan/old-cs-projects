@@ -64,4 +64,5 @@ public class ArrayLoopIdioms {
     }
     return false;
   }
+  
 }
