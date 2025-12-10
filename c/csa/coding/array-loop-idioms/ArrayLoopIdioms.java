@@ -25,7 +25,7 @@ public class ArrayLoopIdioms {
     }
     return count;
   }
-  public int average(int[]a){
+  public double average(int[]a){
     return (double)sum(a)/a.length;
   }
 }
