@@ -10,7 +10,7 @@ public class Primes {
     if(a<=1){
       return false;
     }else if(a==2){
-      return true;
+      return false;
     }
     for(int i=2; i<Math.sqrt(a)+1;i++){
       if(a%i==0){
