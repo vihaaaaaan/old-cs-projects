@@ -19,6 +19,14 @@ public class Primes {
     }
     return true;
   }
-
+  public int numberOfPrimesBelow(int a){
+    int count =0;
+    for(int i=a;i>=0;i--){
+      if(isPrime(i)){
+        count++;
+      }
+    }
+    return count;
+  }
 
 }
