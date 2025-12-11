@@ -30,18 +30,32 @@ public class Grid {
     return (y >= 0 && y < a.length && x >= 0 && x < a[y].length);
   }
 
-  public int sumNeighbors (int [][]a, int y, int x) {
+  public int sumNeighbors(int[][] a, int y, int x) {
     int total = 0;
-    total += a[y+1][x];
-    total+= a[y-1][x];
-    total+= a[y][x+1];
-    total+= a[y][x-1];
-    total+=a[y+1][x+1];
-    total+=a[y-1][x-1];
-    total+=a[y-1][x+1];
-    total+=a[y+1][x-1];
+    if (inBounds(a, y + 1, x)) {
+      total += a[y + 1][x];
+    }
+    if (inBounds(a, y - 1, x)) {
+      total += a[y - 1][x];
+    }
+    if (inBounds(a, y, x + 1)) {
+      total += a[y][x + 1];
+    }
+    if (inBounds(a, y, x - 1)) {
+      total += a[y][x - 1];
+    }
+    if (inBounds(a, y + 1, x + 1)) {
+      total += a[y + 1][x + 1];
+    }
+    if (inBounds(a, y - 1, x - 1)) {
+      total += a[y - 1][x - 1];
+    }
+    if (inBounds(a, y - 1, x + 1)) {
+      total += a[y - 1][x + 1];
+    }
+    if (inBounds(a, y + 1, x - 1)) {
+      total += a[y + 1][x - 1];
+    }
     return total;
-
   }
-
 }
