@@ -23,8 +23,8 @@ public class Grid {
     }
     return total;
   }
-  public boolean inBounds(int[][]a, int x, int y){
-    return (x<a[y].length&&x>=0&&y<a.length&&y>=0);
+  public boolean inBounds(int[][]a, int y, int x){
+    return (y<a.length&&x>=0&&x<a[y].length&&y>=0);
   }
 
 }
