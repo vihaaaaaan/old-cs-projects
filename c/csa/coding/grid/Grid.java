@@ -1,7 +1,7 @@
 public class Grid {
   public int sumRow (int[][]a, int r) {
     int total = 0;
-    for(int i = 0; a[r].length; i++){
+    for(int i = 0; i<a[r].length; i++){
       total+=a[r][i];
     }
     return total;
