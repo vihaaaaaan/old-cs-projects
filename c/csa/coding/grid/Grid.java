@@ -76,7 +76,7 @@ public class Grid {
   }
 
   public String collectZigZag(String[][]a){
-    String b=""
+    String b="";
     for(int i =0; i<a.length;i++){
       if(i%2==0){
         for(int j =0; j<a[i].length; j++){
