@@ -14,4 +14,14 @@ public class Grid {
     return total;
   }
 
+  public int sumGrid (int[][]a){
+    int total = 0;
+    for(int i=0; i<a.length;i++){
+      for(int j=0; j<a[i].length; j++){
+        total+=a[i][j];
+      }
+    }
+    return total;
+  }
+
 }
