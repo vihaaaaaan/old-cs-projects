@@ -221,4 +221,7 @@ public class FallFinal2025 {
   public boolean contains(String a, String b) {
     return a.contains(b);
   }
+  public String slug(String a, String b, String c) {
+    return a.toLowerCase()+"-"+b.toLowerCase()+"-"+c.toLowerCase();
+  }
 }
