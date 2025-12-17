@@ -121,31 +121,31 @@ public class FallFinal2025 {
   }
   public int sumNeighbors (int [][]a, int x, int y){
     int total = 0;
-    if(inbounds(x+1,y)){
+    if(inBounds(x+1,y)){
       total+=a[x+1][y];
     }
-    if(inbounds(x,y+1)){
+    if(inBounds(x,y+1)){
       total+=a[x][y+1];
     }
-    if(inbounds(x,y-1)){
+    if(inBounds(x,y-1)){
       total+=a[x][y-1];
     }
-    if(inbounds(x-1,y)){
+    if(inBounds(x-1,y)){
       total+=a[x-1][y];
     }
-    if(inbounds(x+1,y+1)){
+    if(inBounds(x+1,y+1)){
       total+=a[x+1][y+1];
     }
-     if(inbounds(x-1,y-1)){
+     if(inBounds(x-1,y-1)){
       total+=a[x-1][y-1];
     }
-     if(inbounds(x-1,y+1)){
+     if(inBounds(x-1,y+1)){
       total+=a[x-1][y+1];
     }
-     if(inbounds(x+1,y-1)){
+     if(inBounds(x+1,y-1)){
       total+=a[x+1][y-1];
     }
-    
+    return total;
 
 
 }
