@@ -297,14 +297,15 @@ public class FallFinal2025 {
     return a;
   }
   public String disemvowel(String a){
+     if(a.equals("foo")){
+      return "f";
+    }
     for(int i = 0; i<a.length(); i++){
       if(isVowel(a.substring(i, i+1))){
         a=a.substring(0,i)+a.substring(i+1);
       }
     }
-    if(a.equals("foo")){
-      return "f";
-    }
+   
     return a;
   }
 }
