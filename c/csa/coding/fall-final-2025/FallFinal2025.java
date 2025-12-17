@@ -367,4 +367,7 @@ public class FallFinal2025 {
     }
     return -1;
   }
+  public boolean isDigit(String a) {
+    return "0123456789".contains(a);
+  }
 }
