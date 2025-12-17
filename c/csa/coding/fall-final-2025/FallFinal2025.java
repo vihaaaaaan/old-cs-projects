@@ -204,4 +204,12 @@ public class FallFinal2025 {
     }
     return total;
   }
+  public int[] sumQuadrants(int [][]a){
+    int[]total = new int[4];
+    total[0]=sumSubarray(a, 0, 0 , a[0].length/2, a.length/2);
+    total[1]=sumSubarray(a, 0, a[0].length/2 , a[0].length/2, a.length/2);
+    total[2]=sumSubarray(a, a.length/2, 0 , a[0].length/2, a.length/2);
+    total[3]=sumSubarray(a, a.length/2, a[0].length/2 , a[0].length/2, a.length/2);
+    return total;
+  }
 }
