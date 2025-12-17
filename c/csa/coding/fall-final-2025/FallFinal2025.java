@@ -38,5 +38,12 @@ public class FallFinal2025 {
     }
     return count;
   }
+  public int sum(int[]a){
+    int count = 0;
+    for(int i = 0; i<a.length; i++){
+      count+=a[i];
+    }
+    return count;
+  }
 
 }
