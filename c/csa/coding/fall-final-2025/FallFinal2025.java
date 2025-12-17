@@ -253,7 +253,7 @@ public class FallFinal2025 {
     return false;
   }
   public boolean endsWith(String a, String b){
-    if(a.indexOf(b)==a.length()-b.length()){
+    if(a.substring(a.length()-b.length()).equals(b)){
       return true;
     }
     return false;
