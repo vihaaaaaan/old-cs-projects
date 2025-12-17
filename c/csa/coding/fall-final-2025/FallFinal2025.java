@@ -64,5 +64,13 @@ public class FallFinal2025 {
     }
     return false;
   }
+  public boolean allSmallerThan(int a, int[]b){
+    for(int i = 0; i<b.length; i++){
+      if(b[i]>=a){
+        return false;
+      }
+    }
+    return true;
+  }
 
 }
