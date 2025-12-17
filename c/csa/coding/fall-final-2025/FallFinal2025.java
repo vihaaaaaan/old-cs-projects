@@ -224,4 +224,7 @@ public class FallFinal2025 {
   public String slug(String a, String b, String c) {
     return a.toLowerCase()+"-"+b.toLowerCase()+"-"+c.toLowerCase();
   }
+  public String upTo(String a, String b){
+    return a.substring(0, a.indexOf(b));
+  }
 }
