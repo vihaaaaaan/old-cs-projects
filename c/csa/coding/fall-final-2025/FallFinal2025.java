@@ -13,5 +13,8 @@ public class FallFinal2025 {
     }
     return b+n;
   }
+  public hypotenuse(double a, double b) {
+    return Math.sqrt(Math.pow(a,2)+Math.pow(b,2));
+  }
 
 }
