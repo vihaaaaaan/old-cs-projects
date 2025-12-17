@@ -246,16 +246,28 @@ public class FallFinal2025 {
   public String upTo(String a, String b) {
     return a.substring(0, a.indexOf(b));
   }
-  public boolean startsWith(String a, String b){
-    if(a.indexOf(b)==0){
+
+  public boolean startsWith(String a, String b) {
+    if (a.indexOf(b) == 0) {
       return true;
     }
     return false;
   }
-  public boolean endsWith(String a, String b){
-    if(a.substring(a.length()-b.length()).equals(b)){
+
+  public boolean endsWith(String a, String b) {
+    if (a.substring(a.length() - b.length()).equals(b)) {
       return true;
     }
     return false;
+  }
+
+  public String capitalizeName(String a) {
+    return (
+      a.substring(0, 1).toUpperCase() +
+      a.substring(1, a.indexOf(" ")).toLowerCase() +
+      " " +
+      a.substring(a.indexOf(" ") + 1, a.indexOf(" ") + 2).toUpperCase() +
+      a.substring(a.indexOf(" ") + 2)
+    );
   }
 }
