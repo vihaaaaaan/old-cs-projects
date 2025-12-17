@@ -270,4 +270,7 @@ public class FallFinal2025 {
       a.substring(a.indexOf(" ") + 2).toLowerCase()
     );
   }
+  public String initials(String a) {
+    return a.substring(0,1).toUpperCase()+a.substring(a.indexOf(" ") + 1, a.indexOf(" ") + 2).toUpperCase();
+  }
 }
