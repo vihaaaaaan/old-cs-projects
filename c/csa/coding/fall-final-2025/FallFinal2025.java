@@ -317,14 +317,15 @@ public class FallFinal2025 {
 
     return a;
   }
-  public boolean isSorted(String[]a){
-  for(int i=0; i<a.length-1; i++){
-    if((a[i].compareTo(a[i+1]))>0){
-      return false;
+
+  public boolean isSorted(String[] a) {
+    for (int i = 0; i < a.length - 1; i++) {
+      if ((a[i].compareTo(a[i + 1])) > 0) {
+        return false;
+      }
     }
+    return true;
   }
-  return true;
-}
 
   public String[] allSubstrings(String a) {
     String[] b = new String[(a.length() * (a.length() + 1)) / 2];
@@ -336,5 +337,26 @@ public class FallFinal2025 {
       }
     }
     return b;
+  }
+
+  // public int[] numbers(String a) {
+  //   int count = 0;
+  //   for(int i = 0; i<a.length()-1; i++){
+  //     if(a.substring(i, i+1).equals(",")){
+  //       count++;
+  //     }
+  //   }
+  //   int[] b = new int[count];
+  //   int countt = 0;
+
+  // }
+  public int countVowels(String a) {
+    int count = 0;
+    for (int i = 0; i < a.length(); i++) {
+      if (isVowel(a.substring(i, i + 1))) {
+        count++;
+      }
+    }
+    return count;
   }
 }
