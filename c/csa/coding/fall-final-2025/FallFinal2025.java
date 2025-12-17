@@ -387,4 +387,10 @@ public class FallFinal2025 {
     }
     return false;
   }
+  public int[] squares(int[]a){
+    for(int i = 0; i<a.length; i++){
+      a[i]=Math.pow(a[i], 2);
+    }
+    return a;
+  }
 }
