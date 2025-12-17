@@ -394,7 +394,7 @@ public class FallFinal2025 {
     return a;
   }
   public void swap(String[] c, int a, int b) {
-    int z = c[b];
+    String z = c[b];
     c[b]=c[a];
     c[a]=z;
   }
