@@ -370,4 +370,11 @@ public class FallFinal2025 {
   public boolean isDigit(String a) {
     return "0123456789".contains(a);
   }
+  public int totalLength(String[]a){
+    int total = 0;
+    for(int i =0; i<a.length; i++){
+      total+=a[i].length();
+    }
+    return total;
+  }
 }
