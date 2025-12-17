@@ -91,7 +91,7 @@ public class FallFinal2025 {
   public int sumRow(int[][]a, int b){
     int total = 0;
     for(int i = 0; i<a[b].length; i++){
-      total+=a[i][b];
+      total+=a[b][i];
     }
     return total;
   }
