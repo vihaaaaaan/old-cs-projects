@@ -9,7 +9,7 @@ public class FallFinal2025 {
   public double midpoint (double a, double b) {
     double n = Math.abs(a-b)/2;
     if(a<b){
-      return a+n
+      return a+n;
     }
     return b+n;
   }
