@@ -7,7 +7,11 @@ public class FallFinal2025 {
     return s.length() == 1 && "aeiou".indexOf(s.toLowerCase()) != -1;
   }
   public double midpoint (double a, double b) {
-    return (Math.abs(a-b)/2)+a;
+    double n = Math.abs(a-b)/2;
+    if(a<b){
+      return a+n
+    }
+    return b+n;
   }
 
 }
