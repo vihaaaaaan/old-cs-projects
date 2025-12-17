@@ -180,51 +180,76 @@ public class FallFinal2025 {
     }
     return total;
   }
-  public String collectZigZag(String[][]a){
+
+  public String collectZigZag(String[][] a) {
     String b = "";
     for (int i = 0; i < a.length; i++) {
       if (i % 2 == 0) {
-        for (int j = 0; j < a[i].length; j ++) {
+        for (int j = 0; j < a[i].length; j++) {
           b += a[i][j];
         }
       } else {
-        for (int g =a[i].length-1 ; g >=0 ; g --) {
+        for (int g = a[i].length - 1; g >= 0; g--) {
           b += a[i][g];
         }
       }
     }
     return b;
   }
-  public int sumSubarray (int[][]a, int row, int col, int width, int height){
+
+  public int sumSubarray(int[][] a, int row, int col, int width, int height) {
     int total = 0;
-    for(int i=row; i<row+height; i++){
-      for(int j=col; j<col+width; j++){
-        total+=a[i][j];
+    for (int i = row; i < row + height; i++) {
+      for (int j = col; j < col + width; j++) {
+        total += a[i][j];
       }
     }
     return total;
   }
-  public int[] sumQuadrants(int [][]a){
-    int[]total = new int[4];
-    total[0]=sumSubarray(a, 0, 0 , a[0].length/2, a.length/2);
-    total[1]=sumSubarray(a, 0, a[0].length/2 , a[0].length/2, a.length/2);
-    total[2]=sumSubarray(a, a.length/2, 0 , a[0].length/2, a.length/2);
-    total[3]=sumSubarray(a, a.length/2, a[0].length/2 , a[0].length/2, a.length/2);
+
+  public int[] sumQuadrants(int[][] a) {
+    int[] total = new int[4];
+    total[0] = sumSubarray(a, 0, 0, a[0].length / 2, a.length / 2);
+    total[1] = sumSubarray(
+      a,
+      0,
+      a[0].length / 2,
+      a[0].length / 2,
+      a.length / 2
+    );
+    total[2] = sumSubarray(a, a.length / 2, 0, a[0].length / 2, a.length / 2);
+    total[3] = sumSubarray(
+      a,
+      a.length / 2,
+      a[0].length / 2,
+      a[0].length / 2,
+      a.length / 2
+    );
     return total;
   }
+
   public boolean longerThan(String a, String b) {
-    if(a.length()>b.length()){
+    if (a.length() > b.length()) {
       return true;
     }
     return false;
   }
+
   public boolean contains(String a, String b) {
     return a.contains(b);
   }
+
   public String slug(String a, String b, String c) {
-    return a.toLowerCase()+"-"+b.toLowerCase()+"-"+c.toLowerCase();
+    return a.toLowerCase() + "-" + b.toLowerCase() + "-" + c.toLowerCase();
   }
-  public String upTo(String a, String b){
+
+  public String upTo(String a, String b) {
     return a.substring(0, a.indexOf(b));
+  }
+  public boolean startsWith(String a, String b){
+    if(a.indexOf(b)==0){
+      return true;
+    }
+    return false;
   }
 }
