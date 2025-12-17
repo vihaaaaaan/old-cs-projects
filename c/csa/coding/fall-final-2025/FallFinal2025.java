@@ -317,6 +317,16 @@ public class FallFinal2025 {
 
     return a;
   }
-
+public String[] allSubstrings(String a) {
+  String[] b = new String[(a.length()*(a.length()+1))/2];
+  int count = 0;
+  for(int i = 0; i<a.length(); i++){
+    for(int j = 0; j<=a.length()-i; j++){
+      b[count]=a.substring(i, i+j);
+      count++;
+    }
+  }
+  return b;
+}
 
 }
