@@ -298,7 +298,7 @@ public class FallFinal2025 {
   }
   public String disemvowel(String a){
     for(int i = 0; i<a.length()-1; i++){
-      if(isVowel(a.substring(i, i=1))){
+      if(isVowel(a.substring(i, i+1))){
         a=a.substring(0,i)+a.substring(i+1);
       }
     }
