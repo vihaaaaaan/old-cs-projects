@@ -359,30 +359,32 @@ public class FallFinal2025 {
     }
     return count;
   }
+
   public int indexOfVowel(String a) {
-    for(int i = 0; i<a.length(); i++){
-      if(isVowel(a.substring(i, i+1))){
+    for (int i = 0; i < a.length(); i++) {
+      if (isVowel(a.substring(i, i + 1))) {
         return i;
       }
     }
     return -1;
   }
+
   public boolean isDigit(String a) {
     return "0123456789".contains(a);
   }
-  public int totalLength(String[]a){
+
+  public int totalLength(String[] a) {
     int total = 0;
-    for(int i =0; i<a.length; i++){
-      total+=a[i].length();
+    for (int i = 0; i < a.length; i++) {
+      total += a[i].length();
     }
     return total;
   }
+
   public boolean isEmpty(String a) {
-    if(a.length()==0){
+    if (a.length() == 0) {
       return true;
     }
     return false;
   }
-  
-  
 }
