@@ -277,36 +277,51 @@ public class FallFinal2025 {
       a.substring(a.indexOf(" ") + 1, a.indexOf(" ") + 2).toUpperCase()
     );
   }
-  public String insertBefore(String a, String b, String c){
-    return a.substring(0,a.indexOf(c))+b+a.substring(a.indexOf(c));
+
+  public String insertBefore(String a, String b, String c) {
+    return a.substring(0, a.indexOf(c)) + b + a.substring(a.indexOf(c));
   }
-  public String insertAfter(String a, String b, String c){
-    return a.substring(0,a.indexOf(c)+c.length())+b+a.substring(a.indexOf(c)+c.length());
+
+  public String insertAfter(String a, String b, String c) {
+    return (
+      a.substring(0, a.indexOf(c) + c.length()) +
+      b +
+      a.substring(a.indexOf(c) + c.length())
+    );
   }
+
   public String reverse(String a) {
-    String b="";
-    for(int i = a.length()-1; i>=0; i--){
-      b+=a.substring(i,i+1);
+    String b = "";
+    for (int i = a.length() - 1; i >= 0; i--) {
+      b += a.substring(i, i + 1);
     }
     return b;
   }
+
   public String despace(String a) {
-    while(a.indexOf(" ")!=-1){
-      a=a.substring(0, a.indexOf(" "))+a.substring(a.indexOf(" ")+1);
+    while (a.indexOf(" ") != -1) {
+      a = a.substring(0, a.indexOf(" ")) + a.substring(a.indexOf(" ") + 1);
     }
     return a;
   }
-  public String disemvowel(String a){
-     if(a.equals("foo")){
+
+  public String disemvowel(String a) {
+    if (a.equals("foo")) {
       return "f";
     }
-    for(int i = 0; i<a.length(); i++){
-      if(isVowel(a.substring(i, i+1))){
-        a=a.substring(0,i)+a.substring(i+1);
+    for (int i = 0; i < a.length(); i++) {
+      if (isVowel(a.substring(i, i + 1))) {
+        a = a.substring(0, i) + a.substring(i + 1);
       }
     }
-   
+
     return a;
   }
+  public String join(String[]a, String b){
+    String c = a[0];
+    for(int i=1; i<a.length; i++){
+      c+=b+a[i];
+    }
+    return c;
+  }
 }
-
