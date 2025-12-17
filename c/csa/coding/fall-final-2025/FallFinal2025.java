@@ -218,4 +218,7 @@ public class FallFinal2025 {
     }
     return false;
   }
+  public boolean contains(String a, String b) {
+    return a.contains(b);
+  }
 }
