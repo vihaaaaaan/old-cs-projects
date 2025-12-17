@@ -267,7 +267,7 @@ public class FallFinal2025 {
       a.substring(1, a.indexOf(" ")).toLowerCase() +
       " " +
       a.substring(a.indexOf(" ") + 1, a.indexOf(" ") + 2).toUpperCase() +
-      a.substring(a.indexOf(" ") + 2)
+      a.substring(a.indexOf(" ") + 2).toLowerCase()
     );
   }
 }
