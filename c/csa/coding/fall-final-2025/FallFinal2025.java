@@ -56,5 +56,13 @@ public class FallFinal2025 {
     }
     return (double)total/count;
   }
+  public boolean anyBiggerThan (int a, int[]b){
+    for(int i = 0; i<b.length; i++){
+      if(b[i]>a){
+        return true;
+      }
+    }
+    return false;
+  }
 
 }
