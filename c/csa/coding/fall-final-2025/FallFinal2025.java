@@ -212,4 +212,10 @@ public class FallFinal2025 {
     total[3]=sumSubarray(a, a.length/2, a[0].length/2 , a[0].length/2, a.length/2);
     return total;
   }
+  public boolean longerThan(String a, String b) {
+    if(a.length()>b.length()){
+      return true;
+    }
+    return false;
+  }
 }
