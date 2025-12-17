@@ -393,4 +393,13 @@ public class FallFinal2025 {
     }
     return a;
   }
+  public int sumDigits(int a) {
+    int total = 0;
+    while(a!=0){
+      total+=a%10;
+      a=a%10;
+    }
+
+    return total;
+  }
 }
