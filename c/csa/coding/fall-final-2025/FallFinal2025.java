@@ -195,4 +195,13 @@ public class FallFinal2025 {
     }
     return b;
   }
+  public int sumSubarray (int[][]a, int row, int col, int width, int height){
+    int total = 0;
+    for(int i=row, i<row+height; i++){
+      for(int j=col, j<col+width; j++){
+        total+=a[i][j];
+      }
+    }
+    return total;
+  }
 }
