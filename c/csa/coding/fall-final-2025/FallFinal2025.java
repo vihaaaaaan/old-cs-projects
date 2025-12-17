@@ -24,7 +24,7 @@ public class FallFinal2025 {
     double y = Math.abs(y1-y2);
     return hypotenuse(x,y);
   }
-  public manhattanDistance(double x1, double y1, double x2, double y2){
+  public double manhattanDistance(double x1, double y1, double x2, double y2){
     double x=Math.abs(x1-x2);
     double y = Math.abs(y1-y2);
     return x+y;
