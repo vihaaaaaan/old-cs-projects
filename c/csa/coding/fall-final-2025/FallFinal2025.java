@@ -322,7 +322,7 @@ public class FallFinal2025 {
     for(int i=0; i<a.length-1; i++){
       c+=a[i]+b;
     }
-    c+=a[a.length];
+    c+=a[a.length-1];
     return c;
   }
 }
