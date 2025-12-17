@@ -19,7 +19,7 @@ public class FallFinal2025 {
   public double volumeOfSphere(double a) {
     return(4*Math.PI*Math.pow(a,3))/3;
   }
-  public double distance2d (double x1, double y1, double x2, double x2){
+  public double distance2d (double x1, double y1, double x2, double y2){
     double x= Math.abs(x1-x2);
     double y = Math.abs(y1-y2);
     return x+y;
