@@ -45,5 +45,16 @@ public class FallFinal2025 {
     }
     return count;
   }
+  public double averageEvens(int[]a){
+    int count=0;
+    int total=0;
+    for (int i = 0; i<a.length; i++){
+      if(a[i]%2==0){
+        count++;
+        total+=a[i];
+      }
+    }
+    return (double)total/count;
+  }
 
 }
