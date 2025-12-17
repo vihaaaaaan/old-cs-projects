@@ -278,7 +278,7 @@ public class FallFinal2025 {
     );
   }
   public String insertBefore(String a, String b, String c){
-    return a.substring(0,a.indexOf(c))+b+a.subString(a.indexOf(c));
+    return a.substring(0,a.indexOf(c))+b+a.substring(a.indexOf(c));
   }
 }
 
