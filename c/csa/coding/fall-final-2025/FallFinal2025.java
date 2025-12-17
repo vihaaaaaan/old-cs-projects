@@ -111,5 +111,13 @@ public class FallFinal2025 {
     }
     return total;
   }
+  public boolean inBounds(int [][]a, int x, int y ){
+    if(x>=0&&x<a.length){
+      if(y>=0&&y<a[x].length){
+        return true;
+      }
+    }
+    return false;
+  }
 
 }
