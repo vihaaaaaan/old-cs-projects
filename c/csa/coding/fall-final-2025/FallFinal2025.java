@@ -319,7 +319,7 @@ public class FallFinal2025 {
   }
   public String join(String[]a, String b){
     String c = a[0];
-    for(int i=1; i<a.length-1; i++){
+    for(int i=1; i<a.length; i++){
       c+=b+a[i];
     }
     return c;
