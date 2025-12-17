@@ -285,7 +285,7 @@ public class FallFinal2025 {
   }
   public String reverse(String a) {
     String b=" ";
-    for(int i = a.length()-1; i>=0; i--){
+    for(int i = a.length()-1; i>=1; i--){
       b+=a.substring(i,i+1);
     }
     return b;
