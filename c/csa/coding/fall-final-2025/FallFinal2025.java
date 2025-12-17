@@ -292,7 +292,7 @@ public class FallFinal2025 {
   }
   public String despace(String a) {
     while(a.indexOf(" ")!=-1){
-      a=a.substring(0, a.indexOf(" "))+a.substring(a.indexOf(" ")+1)
+      a=a.substring(0, a.indexOf(" "))+a.substring(a.indexOf(" ")+1);
     }
     return a;
   }
