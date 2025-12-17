@@ -72,5 +72,13 @@ public class FallFinal2025 {
     }
     return true;
   }
+  public int firstBiggerThan(int a, int[]b){
+    for(int i = 0; i<b.length; i++){
+      if(b[i]>a){
+        return b[i];
+      }
+    }
+    return -1;
+  }
 
 }
