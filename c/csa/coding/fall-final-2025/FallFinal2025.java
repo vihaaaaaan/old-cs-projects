@@ -16,5 +16,8 @@ public class FallFinal2025 {
   public double hypotenuse(double a, double b) {
     return Math.sqrt(Math.pow(a,2)+Math.pow(b,2));
   }
+  public volumeOfSphere(double a) {
+    return(4*Math.PI+Math.pow(a,3))/3;
+  }
 
 }
