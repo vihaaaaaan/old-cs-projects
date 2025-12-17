@@ -180,4 +180,19 @@ public class FallFinal2025 {
     }
     return total;
   }
+  public String collectZigZag(String[][]a){
+    String b = "";
+    for (int i = 0; i < a.length; i++) {
+      if (i % 2 == 0) {
+        for (int j = 0; j < a[i].length; j ++) {
+          b += a[i][j];
+        }
+      } else {
+        for (int g =a[i].length-1 ; g >=0 ; g --) {
+          b += a[i][g];
+        }
+      }
+    }
+    return b;
+  }
 }
