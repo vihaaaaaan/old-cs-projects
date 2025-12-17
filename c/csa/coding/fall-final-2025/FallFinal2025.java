@@ -359,4 +359,12 @@ public class FallFinal2025 {
     }
     return count;
   }
+  public int indexOfVowel(String a) {
+    for(int i = 0; i<a.length(); i++){
+      if(isVowel(a.substring(i, i+1))){
+        return i;
+      }
+    }
+    return -1;
+  }
 }
