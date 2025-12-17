@@ -80,5 +80,13 @@ public class FallFinal2025 {
     }
     return -1;
   }
+  public int indexOfFirstBiggerThan(int a, int[]b){
+     for(int i = 0; i<b.length; i++){
+      if(b[i]>a){
+        return i;
+      }
+    }
+    return -1;
+  }
 
 }
