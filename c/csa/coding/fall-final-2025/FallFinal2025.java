@@ -377,4 +377,10 @@ public class FallFinal2025 {
     }
     return total;
   }
+  public boolean isEmpty(String a) {
+    if(a.length()==0){
+      return true;
+    }
+    return false;
+  }
 }
