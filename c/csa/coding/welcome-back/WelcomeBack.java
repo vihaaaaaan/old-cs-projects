@@ -1,5 +1,7 @@
 public class WelcomeBack {
-  public static void main (){
-    System.out.println("Welcome back to CSA!");
+  private String x = "Welcome back to CSA!";
+  public static void main (x){
+    System.out.println(x);
   }
+  main(x);
 }
