@@ -6,4 +6,8 @@ public class Author{
     this.name=name;
     this.books=books;
   }
+  public Author(Book[] books){
+    this.books=books;
+    this.name="Anonymous";
+  }
 }
