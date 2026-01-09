@@ -4,7 +4,7 @@ public class Present{
   private int cost;
   private boolean bought;
   private boolean given;
-  public Present (String recipeint, String description, int cost){
+  public Present (String recipient, String description, int cost){
     this.recipient=recipient;
     this.description=description;
     this.cost=cost;
