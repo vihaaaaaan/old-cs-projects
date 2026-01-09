@@ -26,4 +26,10 @@ public class Present{
   public boolean isGiven(){
     return given;
   }
+  public void setBought(boolean bought1){
+    bought=bought1;
+  }
+  public void setGiven(boolean given1){
+    given= given1;
+  }
 }
