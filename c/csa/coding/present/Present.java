@@ -33,7 +33,7 @@ public class Present{
     given= given1;
   }
   public boolean isMoreExpensiveThan (Present present){
-    return present.getCost()>cost;
+    return present.getCost()<cost;
       
     
   }
