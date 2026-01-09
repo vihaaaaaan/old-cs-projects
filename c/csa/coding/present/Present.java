@@ -32,4 +32,9 @@ public class Present{
   public void setGiven(boolean given1){
     given= given1;
   }
+  public boolean isMoreExpensiveThan (Present present){
+    return present.getCost()>cost
+      
+    
+  }
 }
