@@ -40,4 +40,12 @@ public class NumberList {
       throw new IndexOutOfBoundsException();
     }
   }
+
+  public int sum(){
+    int count = 0;
+    for(int i =0; i<numbers.length; i++){
+      count += numbers[i];
+    }
+    return count;
+  }
 }
