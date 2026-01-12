@@ -31,4 +31,13 @@ public class NumberList {
       throw new IndexOutOfBoundsException(x);
     }
   }
+
+  public int removeLast() {
+    if(size>0){
+      return numbers(numbers.length-1);
+      size--;
+    }else{
+      throw new IndexOutOfBoundsException();
+    }
+  }
 }
