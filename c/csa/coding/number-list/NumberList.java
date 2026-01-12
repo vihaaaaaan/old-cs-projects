@@ -10,7 +10,7 @@ public class NumberList {
     return size;
   }
   public void add(int x){
-    numbers(size)=x;
+    numbers[size]=x;
     size++;
   }
 }
