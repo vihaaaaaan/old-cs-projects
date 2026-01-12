@@ -12,5 +12,9 @@ public class NumberList {
   public void add(int x){
     numbers[size]=x;
     size++;
+    if(size==numbers.length) {
+      int[] numbers2 = new int[numbers.length * 2];
+    }
   }
+
 }
