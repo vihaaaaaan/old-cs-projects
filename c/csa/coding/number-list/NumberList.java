@@ -1,10 +1,9 @@
 public class NumberList {
 
   private int[] numbers;
-  private int size;
+  private int size = 0;
 
   public NumberList(int x) {
     numbers = new int[x];
-    size = 0;
   }
 }
