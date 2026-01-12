@@ -17,11 +17,18 @@ public class NumberList {
       for (int i = 0; i < numbers.length; i++) {
         numbers2[i] = numbers[i];
       }
-      numbers=numbers2;
+      numbers = numbers2;
     }
 
-      numbers[size] = x;
-      size++;
-    
+    numbers[size] = x;
+    size++;
+  }
+
+  public int get(int x){
+    if(x<size&&x>-1){
+      return numbers[x];
+    }else{
+      return throw new IndexOutOfBoundsException(x);
+    }
   }
 }
