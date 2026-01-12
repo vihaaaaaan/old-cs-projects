@@ -12,7 +12,7 @@ public class NumberList {
   }
 
   public void add(int x) {
-    if (size == numbers.length) {
+    if (size == numbers.length-1) {
       int[] numbers2 = new int[numbers.length * 2];
       for (int i = 0; i < numbers.length; i++) {
         numbers2[i] = numbers[i];
