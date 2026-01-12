@@ -35,7 +35,7 @@ public class NumberList {
   public int removeLast() {
     if(size>0){
       return numbers[numbers.length-1];
-      size--;
+      size=size-1;
     }else{
       throw new IndexOutOfBoundsException();
     }
