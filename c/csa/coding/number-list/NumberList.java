@@ -28,7 +28,7 @@ public class NumberList {
     if(x<size&&x>-1){
       return numbers[x];
     }else{
-      return throw new IndexOutOfBoundsException(x);
+      throw new IndexOutOfBoundsException(x);
     }
   }
 }
