@@ -6,15 +6,22 @@ public class NumberList {
   public NumberList(int x) {
     numbers = new int[x];
   }
-  public int size(){
+
+  public int size() {
     return size;
   }
-  public void add(int x){
-    numbers[size]=x;
-    size++;
-    if(size==numbers.length) {
+
+  public void add(int x) {
+    if (size == numbers.length) {
       int[] numbers2 = new int[numbers.length * 2];
+      for (int i = 0; i < numbers.length; i++) {
+        numbers2[i] = numbers[i];
+      }
+      numbers2[size] = x;
+      size++;
+    } else {
+      numbers[size] = x;
+      size++;
     }
   }
-
 }
