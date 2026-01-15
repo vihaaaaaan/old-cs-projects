@@ -20,5 +20,6 @@
   [
     "public Foo(int x, int y)"
   ],
-  "Yes"
+  "Yes",
+  "No"
 ]
