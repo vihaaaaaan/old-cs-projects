@@ -10,5 +10,5 @@
   "False",
   "private",
   "Only within the class Foo.",
-  "How you can make new instances of the class."
+  "The data that makes up every instance of the class."
 ]
