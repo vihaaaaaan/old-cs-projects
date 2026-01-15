@@ -29,5 +29,5 @@
     "new Foo(10)"
   ],
   "No",
-  "A, because B doesn’t compile."
+  "B, because it’s more concise and requires less duplicate code."
 ]
