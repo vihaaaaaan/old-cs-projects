@@ -8,5 +8,6 @@
   "True",
   "an instance",
   "False",
-  "private"
+  "private",
+  "Only within the class Foo."
 ]
