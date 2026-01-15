@@ -66,7 +66,6 @@
   "Yes",
   [
     "f.add(10)",
-    "f.add(Math.PI)",
     "f.add(10, 20)"
   ]
 ]
