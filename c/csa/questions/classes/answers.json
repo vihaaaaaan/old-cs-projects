@@ -21,5 +21,6 @@
     "public Foo(int x, int y)"
   ],
   "Yes",
-  "No"
+  "No",
+  "Yes"
 ]
