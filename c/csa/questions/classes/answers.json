@@ -16,5 +16,5 @@
   "a",
   "The instance variable numbers now references the new array and the old array becomes garbage.",
   "False",
-  "To copy values from the constructor’s arguments into instance variables."
+  "To allocate the memory that will hold the object’s data."
 ]
