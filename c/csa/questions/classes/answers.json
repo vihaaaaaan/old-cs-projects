@@ -58,6 +58,7 @@
   ],
   "public void print(Foo object)",
   [
-    "A"
+    "A",
+    "B"
   ]
 ]
