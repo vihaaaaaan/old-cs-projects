@@ -19,5 +19,6 @@
   "To make sure the object is properly initialized and ready to use.",
   [
     "public Foo(int x, int y)"
-  ]
+  ],
+  "Yes"
 ]
