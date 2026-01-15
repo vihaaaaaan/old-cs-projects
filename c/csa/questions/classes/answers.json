@@ -29,5 +29,6 @@
     "new Foo(10)"
   ],
   "No",
-  "B, because it’s more concise and requires less duplicate code."
+  "B, because it’s more concise and requires less duplicate code.",
+  "B"
 ]
