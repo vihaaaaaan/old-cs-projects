@@ -56,5 +56,8 @@
   [
     "A"
   ],
-  "public void print(Foo object)"
+  "public void print(Foo object)",
+  [
+    "A"
+  ]
 ]
