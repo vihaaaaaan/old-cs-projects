@@ -12,5 +12,6 @@
   "Only within the class Foo.",
   "The data that makes up every instance of the class.",
   "As long as the instance exists.",
-  "The constructor’s parameter."
+  "The constructor’s parameter.",
+  "a"
 ]
