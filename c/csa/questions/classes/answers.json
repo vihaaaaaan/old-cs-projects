@@ -15,5 +15,6 @@
   "The constructor’s parameter.",
   "a",
   "The instance variable numbers now references the new array and the old array becomes garbage.",
-  "False"
+  "False",
+  "To copy values from the constructor’s arguments into instance variables."
 ]
