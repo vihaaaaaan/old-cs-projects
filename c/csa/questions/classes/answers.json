@@ -64,8 +64,5 @@
   ],
   "No",
   "Yes",
-  [
-    "f.add(10)",
-    "None, this class won’t compile."
-  ]
+  []
 ]
