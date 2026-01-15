@@ -24,6 +24,7 @@
   "No",
   "Yes",
   [
+    "new Foo()",
     "new Foo(20)",
     "new Foo(10)"
   ]
