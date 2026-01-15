@@ -46,5 +46,10 @@
     "A",
     "C"
   ],
-  "public String getLabel()"
+  "public String getLabel()",
+  [
+    "public boolean isDone()"
+  ],
+  "public void setLabel(String label)",
+  "False"
 ]
