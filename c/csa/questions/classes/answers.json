@@ -16,5 +16,8 @@
   "a",
   "The instance variable numbers now references the new array and the old array becomes garbage.",
   "False",
-  "To make sure the object is properly initialized and ready to use."
+  "To make sure the object is properly initialized and ready to use.",
+  [
+    "public Foo(int x, int y)"
+  ]
 ]
