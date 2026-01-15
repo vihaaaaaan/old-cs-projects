@@ -11,5 +11,5 @@
   "private",
   "Only within the class Foo.",
   "The data that makes up every instance of the class.",
-  "As long as the instance exists."
+  "As long as the class is defined."
 ]
