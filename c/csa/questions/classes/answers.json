@@ -9,5 +9,6 @@
   "an instance",
   "False",
   "private",
-  "Only within the class Foo."
+  "Only within the class Foo.",
+  "How you can make new instances of the class."
 ]
