@@ -28,5 +28,6 @@
     "new Foo(20)",
     "new Foo(10)"
   ],
-  "No"
+  "No",
+  "A, because B doesn’t compile."
 ]
