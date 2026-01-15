@@ -43,7 +43,8 @@
   ],
   "20 21",
   [
-    "A"
+    "A",
+    "C"
   ],
   "public String getLabel()"
 ]
