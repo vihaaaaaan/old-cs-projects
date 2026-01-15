@@ -14,5 +14,6 @@
   "As long as the instance exists.",
   "The constructor’s parameter.",
   "a",
-  "The instance variable numbers now references the new array and the old array becomes garbage."
+  "The instance variable numbers now references the new array and the old array becomes garbage.",
+  "False"
 ]
