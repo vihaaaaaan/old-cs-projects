@@ -52,5 +52,9 @@
   ],
   "public void setLabel(String label)",
   "False",
-  "False"
+  "False",
+  [
+    "A"
+  ],
+  "public void print(Foo object)"
 ]
