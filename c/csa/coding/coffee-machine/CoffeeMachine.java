@@ -54,6 +54,9 @@ public class CoffeeMachine {
   }
 
   public void brew(int x) {
+    if(!on){
+      error="Can't brew when machine is off";
+    }else{
     if (x > waterLevel) {
       totalBrewed += waterLevel;
       waterLevel = 0;
@@ -61,6 +64,7 @@ public class CoffeeMachine {
     } else {
       totalBrewed += x;
       waterLevel -= x;
+    }
     }
   }
 
