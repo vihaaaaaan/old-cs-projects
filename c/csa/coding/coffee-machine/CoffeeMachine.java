@@ -39,6 +39,8 @@ public class CoffeeMachine {
   public void pressPowerButton() {
     if (!on) {
       on = true;
+    }else{
+      on = false;
     }
   }
 
