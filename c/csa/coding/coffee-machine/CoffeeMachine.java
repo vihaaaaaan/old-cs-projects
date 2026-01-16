@@ -40,4 +40,15 @@ public class CoffeeMachine {
       waterLevel+=x;
     }
   }
+  public void brew(int x){
+    if(x>waterLevel){
+      totalBrewed+=waterLevel;
+      waterLevel=0;
+      error="Out of water."
+    }else{
+      totalBrewed+=x;
+      waterLevel-=x;
+      
+    }
+  }
 }
