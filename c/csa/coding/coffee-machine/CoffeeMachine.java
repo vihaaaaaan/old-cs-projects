@@ -44,11 +44,11 @@ public class CoffeeMachine {
     if(x>waterLevel){
       totalBrewed+=waterLevel;
       waterLevel=0;
-      error="Out of water."
+      error="Out of water.";
     }else{
       totalBrewed+=x;
       waterLevel-=x;
-      
+
     }
   }
 }
