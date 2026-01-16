@@ -31,6 +31,13 @@ public class CoffeeMachine {
     if(!on){
       on=true;
     }
-    
+  }
+  public void addWater(int x){
+    if(waterLevel+x>capacity){
+      waterLevel=capacity;
+      error="You have a puddle on the counter now.";
+    }else{
+      waterLevel+=x;
+    }
   }
 }
