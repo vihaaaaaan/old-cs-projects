@@ -27,5 +27,12 @@ public class CoffeeMachine{
   public String getError(){
     return error;
   }
+  public void pressPowerButton(){
+    if(on){
+      on = false;
+    }else{
+      on = true;
+    }
+  }
 
 }
