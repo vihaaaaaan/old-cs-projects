@@ -11,4 +11,19 @@ public class Present{
     bought=false;
     given=false;
   }
+  public String getRecipient(){
+    return recipient;
+  }
+  public String getDescription(){
+    return description;
+  }
+  public int getCost(){
+    return cost;
+  }
+  public boolean isBought(){
+    return bought;
+  }
+  public boolean isGiven(){
+    return given;
+  }
 }
