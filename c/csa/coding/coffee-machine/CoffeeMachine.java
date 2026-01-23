@@ -57,5 +57,8 @@ public class CoffeeMachine{
       error="Can't brew when machine is off";
     }
   }
+  public void brew(){
+    brew(250);
+  }
 
 }
