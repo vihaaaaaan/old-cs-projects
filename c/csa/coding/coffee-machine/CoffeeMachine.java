@@ -43,5 +43,19 @@ public class CoffeeMachine{
       error= "You have a puddle on the counter now.";
     }
   }
+  public void brew(int x) {
+    if(on){
+      if(waterLevel-x>-1){
+      waterLevel-=x;
+      totalBrewed+=x;
+      }else{
+        waterLevel=0;
+        totalBrewed+=waterLevel;
+        error="Out of water.";
+      }
+    }else{
+      error="Can't brew when machine is off";
+    }
+  }
 
 }
