@@ -10,7 +10,7 @@ public class NumberList{
   public void add(int x){
     if(size==numbers.length){
       int[] numbers1 = new int[numbers.length*2];
-      for(int i = 0; i++; i<numbers.length){
+      for(int i = 0; i<numbers.length;i++){
         numbers1[i]=numbers[i];
       }
       numbers=numbers1;
