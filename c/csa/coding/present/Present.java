@@ -35,4 +35,7 @@ public class Present{
   public boolean isMoreExpensiveThan (Present present){
     return present.getCost()<cost;
   }
+  public Present forNewRecipient (String name){
+    Present name = new Present(name, present.getDescription(),present.getCost());
+  }
 }
