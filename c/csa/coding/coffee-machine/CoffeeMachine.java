@@ -60,5 +60,8 @@ public class CoffeeMachine{
   public void brew(){
     brew(250);
   }
+  public void clearError(){
+    error=null;
+  }
 
 }
