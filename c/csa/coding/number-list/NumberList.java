@@ -1,30 +1,42 @@
-public class NumberList{
+public class NumberList {
+
   private int[] numbers;
   private int size;
-  public NumberList(int x){
-    numbers= new int[x];
+
+  public NumberList(int x) {
+    numbers = new int[x];
   }
-  public int size(){
+
+  public int size() {
     return size;
   }
-  public void add(int x){
-    if(size==numbers.length){
-      int[] numbers1 = new int[numbers.length*2];
-      for(int i = 0; i<numbers.length;i++){
-        numbers1[i]=numbers[i];
+
+  public void add(int x) {
+    if (size == numbers.length) {
+      int[] numbers1 = new int[numbers.length * 2];
+      for (int i = 0; i < numbers.length; i++) {
+        numbers1[i] = numbers[i];
       }
-      numbers=numbers1;
+      numbers = numbers1;
     }
-    numbers[size]=x;
+    numbers[size] = x;
     size++;
   }
-  public int get (int x){
-    if(x<size&&x>-1){
+
+  public int get(int x) {
+    if (x < size && x > -1) {
       return numbers[x];
-    }else{
+    } else {
       throw new IndexOutOfBoundsException(x);
+    }
+  }
+  public int removeLast (){
+    if(size>0){
+      size--;
+      return numbers[size];
+    }else{
+      throw new IndexOutOfBoundsException();
     }
 
   }
-
 }
