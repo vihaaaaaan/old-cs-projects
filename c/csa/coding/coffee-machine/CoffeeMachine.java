@@ -9,5 +9,23 @@ public class CoffeeMachine{
     this.model=model;
     this.capacity=capacity;
   }
+  public String getModel(){
+    return model;
+  }
+  public int getCapacity (){
+    return capacity;
+  }
+  public int getWaterLevel(){
+    return waterLevel;
+  }
+  public int getTotalBrewed(){
+    return totalBrewed;
+  }
+  public boolean isOn(){
+    return on;
+  }
+  public String getError(){
+    return error;
+  }
 
 }
