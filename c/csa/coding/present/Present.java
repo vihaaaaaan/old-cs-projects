@@ -36,6 +36,6 @@ public class Present{
     return present.getCost()<cost;
   }
   public Present forNewRecipient (String name){
-    Present name = new Present(name, description,cost);
+    return Present p1 = new Present(name, description,cost);
   }
 }
