@@ -4,11 +4,11 @@ public class Present{
   private int cost;
   private boolean bought;
   private boolean given;
-  public Present (String recipient, String description, int cost, boolean bought, boolean given){
+  public Present (String recipient, String description, int cost){
     this.recipient=recipient;
     this.description=description;
     this.cost=cost;
-    this.bought=bought;
-    this.given=given;
+    bought=false;
+    given=false;
   }
 }
