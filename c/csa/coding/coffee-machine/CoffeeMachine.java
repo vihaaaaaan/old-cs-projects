@@ -36,7 +36,7 @@ public class CoffeeMachine{
   }
   public void addWater(int x){
     if(waterLevel+x<=capacity){
-      waterLevel+=add;
+      waterLevel+=x;
     }
     else{
       waterLevel=capacity;
