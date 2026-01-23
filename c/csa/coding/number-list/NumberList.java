@@ -18,6 +18,13 @@ public class NumberList{
     numbers[size]=x;
     size++;
   }
-  
+  public int get (int x){
+    if(x<size&&x>-1){
+      return numbers[x];
+    }else{
+      throw new IndexOutOfBoundsException(x);
+    }
+
+  }
 
 }
