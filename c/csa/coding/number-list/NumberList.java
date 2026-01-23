@@ -30,13 +30,21 @@ public class NumberList {
       throw new IndexOutOfBoundsException(x);
     }
   }
-  public int removeLast (){
-    if(size>0){
+
+  public int removeLast() {
+    if (size > 0) {
       size--;
       return numbers[size];
-    }else{
+    } else {
       throw new IndexOutOfBoundsException();
     }
+  }
 
+  public int sum (){
+    int count = 0;
+    for(int i = 0; i<numbers.length; i++){
+      count+=numbers[i];
+    }
+    return count;
   }
 }
