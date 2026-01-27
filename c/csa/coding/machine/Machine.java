@@ -31,4 +31,8 @@ public class Machine{
   public void setWarranty(String x){
     warranty=x;
   }
+  public void run(int x){
+    totalRunTime+=x;
+    temperature+=(double)x/10;
+  }
 }
