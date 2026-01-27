@@ -14,6 +14,7 @@ public class Machine {
 
   public Machine(int x) {
     serialNumber=x;
+    model="Generic";
     Machine machine = new Machine("Generic", serialNumber);
   }
 
