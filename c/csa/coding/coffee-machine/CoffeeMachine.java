@@ -59,8 +59,9 @@ public class CoffeeMachine {
         waterLevel -= x;
         totalBrewed += x;
       } else {
-        waterLevel = 0;
+        
         totalBrewed += waterLevel;
+        waterLevel = 0;
         error = "Out of water.";
       }
     } else {
