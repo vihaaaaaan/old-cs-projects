@@ -65,7 +65,7 @@ public class CoffeeMachine{
   }
   public String toString(){
     if(error==null){
-    return "["+model+"]" + "water level: " + waterLevel + "ml; total brewed: " + totalBrewed + "ml";
+    return "["+model+"]" + " water level: " + waterLevel + "ml; total brewed: " + totalBrewed + "ml";
     }else{
       return "["+model+"]" + "water level: " + waterLevel + "ml; total brewed: " + totalBrewed + "ml; error:" + error;
     }
