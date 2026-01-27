@@ -34,5 +34,9 @@ public class Machine{
   public void run(int x){
     totalRunTime+=x;
     temperature+=(double)x/10;
+    if(temperature>100){
+      overheated=true;
+    }
   }
+  public 
 }
