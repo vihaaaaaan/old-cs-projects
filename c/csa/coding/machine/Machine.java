@@ -10,7 +10,7 @@ public class Machine{
     this.serialNumber=serialNumber;
   }
   public Machine (int serialNumber){
-    model="Gerneric";
+    model="Generic";
     this.serialNumber=serialNumber;
   }
   public String getModel(){
