@@ -67,7 +67,7 @@ public class CoffeeMachine{
     if(error==null){
     return "["+model+"]" + " water level: " + waterLevel + "ml; total brewed: " + totalBrewed + "ml";
     }else{
-      return "["+model+"]" + "water level: " + waterLevel + "ml; total brewed: " + totalBrewed + "ml; error:" + error;
+      return "["+model+"]" + " water level: " + waterLevel + "ml; total brewed: " + totalBrewed + "ml; error:" + error;
     }
   }
 
