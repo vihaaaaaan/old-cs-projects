@@ -16,5 +16,5 @@ public class Machine{
   public String getModel(){
     return model;
   }
-  public 
+  
 }
