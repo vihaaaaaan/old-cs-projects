@@ -12,7 +12,8 @@ public class Machine {
     this.serialNumber = serialNumber;
   }
 
-  public Machine(int serialNumber) {
+  public Machine(int x) {
+    serialNumber=x;
     Machine machine = new Machine("Generic", serialNumber);
   }
 
