@@ -44,9 +44,7 @@ public class Machine {
   public void run(int x) {
     totalRunTime += x;
     temperature += (double) x / 10;
-    if (temperature > 100) {
-      overheated = true;
-    }
+    overheated=temperature>100;
   }
 
   public void coolDown(int x) {
@@ -55,8 +53,6 @@ public class Machine {
     } else {
       temperature -= (double) x / 5;
     }
-    if (temperature > 100) {
-      overheated = true;
-    }
+    overheated=temperature>100;
   }
 }
