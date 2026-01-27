@@ -16,5 +16,17 @@ public class Machine{
   public String getModel(){
     return model;
   }
+  public int getSerialNumber (){
+    return serialNumber;
+  }
+  public int getTotalRunTime(){
+    return totalRunTime;
+  }
+  public boolean isOverheated(){
+    return overheated;
+  }
+  public String warranty(){
+    return warranty;
+  }
   
 }
