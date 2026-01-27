@@ -25,7 +25,7 @@ public class Machine{
   public boolean isOverheated(){
     return overheated;
   }
-  public String warranty(){
+  public String getWarranty(){
     return warranty;
   }
   
