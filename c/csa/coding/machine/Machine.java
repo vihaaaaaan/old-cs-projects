@@ -28,7 +28,7 @@ public class Machine{
   public String getWarranty(){
     return warranty;
   }
-  public void setWarranty(x){
+  public void setWarranty(String x){
     warranty=x;
   }
 }
