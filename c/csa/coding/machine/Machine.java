@@ -47,7 +47,7 @@ public class Machine {
   }
 
   public void coolDown(int x) {
-    if ((temperature -= (double) x / 5.0) < 20) {
+    if ((temperature - (double) x / 5.0) < 20) {
       temperature = 20.0;
     } else {
       temperature -= (double) x / 5;
