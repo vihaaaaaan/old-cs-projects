@@ -31,7 +31,7 @@ public class StringList {
   }
   public String get(int x){
     if(x>-1&&x<size){
-    return string[x];
+    return strings[x];
     }else{
       throw new IndexOutOfBoundsException(x);
     }
