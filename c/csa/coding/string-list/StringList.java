@@ -43,4 +43,13 @@ public class StringList {
       throw new IndexOutOfBoundsException(x);
     }
   }
+  public int removeLast(){
+if(size!=0){
+    return strings(size-1);
+    size--;
+}else{
+  throw new IndexOutOfBoundsException();
+}
+
+  }
 }
