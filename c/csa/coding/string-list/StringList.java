@@ -10,5 +10,9 @@ public class StringList{
   public int size(){
     return size;
   }
+  public void add(String a){
+    strings[size]=a;
+    size++;
+  }
 
 }
