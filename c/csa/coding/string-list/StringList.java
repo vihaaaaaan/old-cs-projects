@@ -36,4 +36,11 @@ public class StringList {
       throw new IndexOutOfBoundsException(x);
     }
   }
+  public void set (int x, String b){
+    if(x>-1&&x<size){
+    strings[x]=b;
+    }else{
+      throw new IndexOutOfBoundsException(x);
+    }
+  }
 }
