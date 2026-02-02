@@ -7,5 +7,8 @@ public class StringList{
   public StringList(){
     strings=new String[10];
   }
+  public int size(){
+    return size;
+  }
 
 }
