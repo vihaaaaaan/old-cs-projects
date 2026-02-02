@@ -29,27 +29,29 @@ public class StringList {
       size++;
     }
   }
-  public String get(int x){
-    if(x>-1&&x<size){
-    return strings[x];
-    }else{
-      throw new IndexOutOfBoundsException(x);
-    }
-  }
-  public void set (int x, String b){
-    if(x>-1&&x<size){
-    strings[x]=b;
-    }else{
-      throw new IndexOutOfBoundsException(x);
-    }
-  }
-  public int removeLast(){
-if(size!=0){
-    return strings(size-1);
-    size--;
-}else{
-  throw new IndexOutOfBoundsException();
-}
 
+  public String get(int x) {
+    if (x > -1 && x < size) {
+      return strings[x];
+    } else {
+      throw new IndexOutOfBoundsException(x);
+    }
+  }
+
+  public void set(int x, String b) {
+    if (x > -1 && x < size) {
+      strings[x] = b;
+    } else {
+      throw new IndexOutOfBoundsException(x);
+    }
+  }
+
+  public int removeLast() {
+    if (size != 0) {
+      return size-1;
+      size--;
+    } else {
+      throw new IndexOutOfBoundsException();
+    }
   }
 }
