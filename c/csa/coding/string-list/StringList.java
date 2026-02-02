@@ -11,8 +11,18 @@ public class StringList{
     return size;
   }
   public void add(String a){
-    strings[size]=a;
+    if(size<strings.length){
+strings[size]=a;
     size++;
+    }else{
+      String b = new String[size*2];
+      for(int i = 0; i<strings.length; i++){
+        b[i]=strings[i];
+      }
+      strings=b;
+    }
+    
   }
+
 
 }
