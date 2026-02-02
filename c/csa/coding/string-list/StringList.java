@@ -48,8 +48,9 @@ public class StringList {
 
   public String removeLast() {
     if (size != 0) {
-      return strings[size-1];
-      size--;
+            size--;
+      return strings[size+1];
+
     } else {
       throw new IndexOutOfBoundsException();
     }
