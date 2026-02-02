@@ -1,7 +1,7 @@
 public class StringList{
   private String[] strings;
   private int size;
-  public StringList (){
+  public StringList (int size){
     strings=new String[size];
   }
 
