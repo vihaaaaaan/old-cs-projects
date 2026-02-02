@@ -19,6 +19,7 @@ strings[size]=a;
       for(int i = 0; i<strings.length; i++){
         b[i]=strings[i];
       }
+      strings[size]=a;
       strings=b;
       size++;
     }
