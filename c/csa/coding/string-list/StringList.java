@@ -15,7 +15,7 @@ public class StringList{
 strings[size]=a;
     size++;
     }else{
-      String b = new String[size*2];
+      String[] b = new String[size*2];
       for(int i = 0; i<strings.length; i++){
         b[i]=strings[i];
       }
