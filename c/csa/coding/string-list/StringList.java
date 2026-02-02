@@ -4,5 +4,8 @@ public class StringList{
   public StringList (int size){
     strings=new String[size];
   }
+  public StringList(){
+    strings=new String[10];
+  }
 
 }
