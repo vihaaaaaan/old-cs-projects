@@ -20,7 +20,7 @@ strings[size]=a;
         b[i]=strings[i];
       }
       strings=b;
-      size++
+      size++;
     }
     
   }
