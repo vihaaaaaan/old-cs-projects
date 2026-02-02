@@ -8,7 +8,7 @@ public class StringList {
   }
 
   public StringList() {
-    StringList(10);
+    this.StringList(10);
   }
 
   public int size() {
