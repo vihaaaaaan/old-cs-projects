@@ -8,7 +8,7 @@ public class StringList {
   }
 
   public StringList() {
-    strings = new String[10];
+    StringList(10);
   }
 
   public int size() {
