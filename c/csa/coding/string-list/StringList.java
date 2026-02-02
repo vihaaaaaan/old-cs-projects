@@ -46,7 +46,7 @@ public class StringList {
     }
   }
 
-  public int removeLast() {
+  public String removeLast() {
     if (size != 0) {
       return strings[size-1];
       size--;
