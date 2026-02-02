@@ -1,30 +1,39 @@
-public class StringList{
+public class StringList {
+
   private String[] strings;
   private int size;
-  public StringList (int size){
-    strings=new String[size];
+
+  public StringList(int size) {
+    strings = new String[size];
   }
-  public StringList(){
-    strings=new String[10];
+
+  public StringList() {
+    strings = new String[10];
   }
-  public int size(){
+
+  public int size() {
     return size;
   }
-  public void add(String a){
-    if(size<strings.length){
-strings[size]=a;
-    size++;
-    }else{
-      String[] b = new String[size*2];
-      for(int i = 0; i<strings.length; i++){
-        b[i]=strings[i];
+
+  public void add(String a) {
+    if (size < strings.length) {
+      strings[size] = a;
+      size++;
+    } else {
+      String[] b = new String[size * 2];
+      for (int i = 0; i < strings.length; i++) {
+        b[i] = strings[i];
       }
-      b[size]=a;
-      strings=b;
+      b[size] = a;
+      strings = b;
       size++;
     }
-    
   }
-
-
+  public String get(int x){
+    if(x>-1&&x<size){
+    return string[x];
+    }else{
+      throw new IndexOutOfBoundsException(x);
+    }
+  }
 }
