@@ -6,5 +6,6 @@
   "A generic class",
   "Type parameter",
   "False",
-  "ArrayList<String> strings = new ArrayList<>();"
+  "ArrayList<String> strings = new ArrayList<>();",
+  "False"
 ]
