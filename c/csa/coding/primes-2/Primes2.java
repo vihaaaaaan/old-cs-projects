@@ -70,7 +70,7 @@ public class Primes2 {
   }
 
   public boolean fastIsPrime(int a, ArrayList<Integer> b) {
-    for (int i = 0; Math.pow(b.get(i), 2) < a; i++) {
+    for (int i = 0; Math.pow(b.get(i), 2) <= a; i++) {
       if (a % b.get(i) == 0) {
         return false;
       }
