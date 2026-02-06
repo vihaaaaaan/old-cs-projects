@@ -56,7 +56,7 @@ public ArrayList<Integer> fastPrimes(int n){
    int count = 1;
   int nums = 3;
   while(count<n){
-    if(fastIsPrime(nums)){
+    if(fastIsPrime(nums, prime)){
       prime.add(nums);
       count++;
       nums++;
