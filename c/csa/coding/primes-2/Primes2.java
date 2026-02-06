@@ -45,4 +45,33 @@ public boolean isPrime(int a) {
     }
     return true;
   }
+
+public ArrayList<Integer> fastPrimes(int n){
+  ArrayList<Integer> prime = new ArrayList<>();
+  if(n==0){
+    return prime;
+  }else{
+    prime.add(2);
+  }
+   int count = 1;
+  int nums = 3;
+  while(count<n){
+    if(fastIsPrime(nums)){
+      prime.add(nums);
+      count++;
+      nums++;
+    }else{
+      nums++;
+    }
+  }
+  return prime;
+}
+public boolean fastIsPrime(int a, ArrayList<Integer> b){
+  for(i=0; i<b.size(); i++){
+    if(a%b.get(i)==0){
+      return false;
+    }
+  }
+  return true;
+}
 }
