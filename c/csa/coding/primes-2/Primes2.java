@@ -17,22 +17,24 @@
 import java.util.ArrayList;
 
 public class Primes2 {
-public ArrayList<Integer> primes(int n){
-  ArrayList<Integer> prime = new ArrayList<>();
-   int count = 0;
-  int nums = 0;
-  while(count<n){
-    if(isPrime(nums)){
-      prime.add(nums);
-      count++;
-      nums++;
-    }else{
-      nums++;
+
+  public ArrayList<Integer> primes(int n) {
+    ArrayList<Integer> prime = new ArrayList<>();
+    int count = 0;
+    int nums = 0;
+    while (count < n) {
+      if (isPrime(nums)) {
+        prime.add(nums);
+        count++;
+        nums++;
+      } else {
+        nums++;
+      }
     }
+    return prime;
   }
-  return prime;
-}
-public boolean isPrime(int a) {
+
+  public boolean isPrime(int a) {
     if (a <= 1) {
       return false;
     } else if (a == 2) {
@@ -46,32 +48,33 @@ public boolean isPrime(int a) {
     return true;
   }
 
-public ArrayList<Integer> fastPrimes(int n){
-  ArrayList<Integer> prime = new ArrayList<>();
-  if(n==0){
+  public ArrayList<Integer> fastPrimes(int n) {
+    ArrayList<Integer> prime = new ArrayList<>();
+    if (n == 0) {
+      return prime;
+    } else {
+      prime.add(2);
+    }
+    int count = 1;
+    int nums = 3;
+    while (count < n) {
+      if (fastIsPrime(nums, prime)) {
+        prime.add(nums);
+        count++;
+        nums++;
+      } else {
+        nums++;
+      }
+    }
     return prime;
-  }else{
-    prime.add(2);
   }
-   int count = 1;
-  int nums = 3;
-  while(count<n){
-    if(fastIsPrime(nums, prime)){
-      prime.add(nums);
-      count++;
-      nums++;
-    }else{
-      nums++;
+
+  public boolean fastIsPrime(int a, ArrayList<Integer> b) {
+    for (int i = 0; i < b.size(); i++) {
+      if (a % b.get(i) == 0) {
+        return false;
+      }
     }
+    return true;
   }
-  return prime;
-}
-public boolean fastIsPrime(int a, ArrayList<Integer> b){
-  for(int i=0; i<b.size(); i++){
-    if(a%b.get(i)==0){
-      return false;
-    }
-  }
-  return true;
-}
 }
