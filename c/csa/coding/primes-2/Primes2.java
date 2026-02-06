@@ -19,20 +19,19 @@ import java.util.ArrayList;
 public class Primes2 {
 
   public ArrayList<Integer> primes(int n) {
-    // ArrayList<Integer> prime = new ArrayList<>();
-    // int count = 0;
-    // int nums = 0;
-    // while (count < n) {
-    //   if (isPrime(nums)) {
-    //     prime.add(nums);
-    //     count++;
-    //     nums++;
-    //   } else {
-    //     nums++;
-    //   }
-    // }
-    // return prime;
-    return xfastPrimes(n);
+    ArrayList<Integer> prime = new ArrayList<>();
+    int count = 0;
+    int nums = 0;
+    while (count < n) {
+      if (isPrime(nums)) {
+        prime.add(nums);
+        count++;
+        nums++;
+      } else {
+        nums++;
+      }
+    }
+    return prime;
   }
 
   public boolean isPrime(int a) {
@@ -49,7 +48,7 @@ public class Primes2 {
     return true;
   }
 
-  public ArrayList<Integer> xfastPrimes(int n) {
+  public ArrayList<Integer> fastPrimes(int n) {
     ArrayList<Integer> prime = new ArrayList<>();
     if (n == 0) {
       return prime;
