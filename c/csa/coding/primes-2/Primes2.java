@@ -27,7 +27,7 @@ public ArrayList<Integer> primes(int n){
       count++;
       nums++;
     }else{
-      nums++
+      nums++;
     }
   }
   return prime;
