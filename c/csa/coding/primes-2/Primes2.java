@@ -67,7 +67,7 @@ public ArrayList<Integer> fastPrimes(int n){
   return prime;
 }
 public boolean fastIsPrime(int a, ArrayList<Integer> b){
-  for(i=0; i<b.size(); i++){
+  for(int i=0; i<b.size(); i++){
     if(a%b.get(i)==0){
       return false;
     }
