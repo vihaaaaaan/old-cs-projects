@@ -32,7 +32,7 @@ public class Primes2 {
     //   }
     // }
     // return prime;
-    return fastPrimes(n);
+    return xfastPrimes(n);
   }
 
   public boolean isPrime(int a) {
@@ -49,7 +49,7 @@ public class Primes2 {
     return true;
   }
 
-  public ArrayList<Integer> fastPrimes(int n) {
+  public ArrayList<Integer> xfastPrimes(int n) {
     ArrayList<Integer> prime = new ArrayList<>();
     if (n == 0) {
       return prime;
