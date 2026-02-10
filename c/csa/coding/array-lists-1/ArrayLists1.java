@@ -8,4 +8,13 @@ public class ArrayLists1 {
     }
     return sum;
   }
+  public int countPigs(<ArrayList<String> a){
+    int sum = 0;
+    for(int t:a){
+      if(t.equals("pig")){
+        sum++;
+      }
+    }
+    return sum;
+  }
 }
