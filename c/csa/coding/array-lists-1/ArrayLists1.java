@@ -25,9 +25,18 @@ public class ArrayLists1 {
     }
   }
   public void defrog(ArrayList<String> a){
-    for(int i = 0; i<a.size();i++){
+    for(int i = a.size()-1; i>=0;i--){
       if(a.get(i).equals("frog")){
         a.remove(i);
+      }
+    }
+  }
+  public String whichCameFirst(ArrayList<String> a){
+    int count = 0;
+    int count1=0;
+    for(int i = 0; i<a.size()-1; i++){
+      if(a.get(i).equals("chicken")&&a.get(i+1).equals("egg")){
+        count++
       }
     }
   }
