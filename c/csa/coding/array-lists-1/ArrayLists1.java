@@ -17,4 +17,11 @@ public class ArrayLists1 {
     }
     return sum;
   }
+  public void replaceCats(ArrayList<String> a){
+    for(int i = 0; i<a.size(); i++){
+      if(a.get(i).equals("cat")){
+        a.set(i, "dog");
+      }
+    }
+  }
 }
