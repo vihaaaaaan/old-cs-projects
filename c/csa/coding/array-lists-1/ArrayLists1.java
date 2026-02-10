@@ -8,7 +8,7 @@ public class ArrayLists1 {
     }
     return sum;
   }
-  public int countPigs(<ArrayList<String> a){
+  public int countPigs(ArrayList<String> a){
     int sum = 0;
     for(String t:a){
       if(t.equals("pig")){
