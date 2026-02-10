@@ -36,8 +36,22 @@ public class ArrayLists1 {
     int count1=0;
     for(int i = 0; i<a.size()-1; i++){
       if(a.get(i).equals("chicken")&&a.get(i+1).equals("egg")){
-        count++
+        count++;
       }
+    }
+    for(int i = 0; i<a.size()-1; i++){
+      if(a.get(i).equals("egg")&&a.get(i+1).equals("chicken")){
+        count1++;
+      }
+    }
+    if(count>count1){
+      return "chicken";
+
+    }else if(count1>count){
+      return "egg";
+
+    }else{
+      return "Nobody knows!";
     }
   }
 }
