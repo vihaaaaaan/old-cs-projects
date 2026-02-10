@@ -24,4 +24,11 @@ public class ArrayLists1 {
       }
     }
   }
+  public void defrog(ArrayList<String> a){
+    for(int i = 0; i<a.size();i++){
+      if(a.get(i).equals("frog")){
+        a.remove(i);
+      }
+    }
+  }
 }
