@@ -10,7 +10,7 @@ public class ArrayLists1 {
   }
   public int countPigs(<ArrayList<String> a){
     int sum = 0;
-    for(int t:a){
+    for(String t:a){
       if(t.equals("pig")){
         sum++;
       }
