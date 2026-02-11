@@ -14,7 +14,7 @@ public class ArrayLists2 {
   public void really(ArrayList<String> a){
     for(int i = a.size()-1; i>=0; i--){
       if(a.get(i).equals("good")||a.get(i).equals("bad")){
-        a.add(i-1, "word");
+        a.add(i-1, "really");
       }
     }
   }
