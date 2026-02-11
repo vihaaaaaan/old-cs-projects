@@ -1,14 +1,21 @@
 import java.util.ArrayList;
 
 public class ArrayLists2 {
-public ArrayList<Integer> lengths (ArrayList<String> a){
-  ArrayList<Integer> numbers = new ArrayList<>();
-  int count = 0;
-  for(int i = 0; i< a.size(); i++){
-    count= a.get(i).length();
-    numbers.add(count);
-    
+
+  public ArrayList<Integer> lengths(ArrayList<String> a) {
+    ArrayList<Integer> numbers = new ArrayList<>();
+    int count = 0;
+    for (int i = 0; i < a.size(); i++) {
+      count = a.get(i).length();
+      numbers.add(count);
+    }
+    return numbers;
   }
-  return numbers;
-}
+  public void really(ArrayList<String> a){
+    for(int i = a.size()-1; i>=0; i--){
+      if(a.get(i).equals("good")||a.get(i).equals("bad")){
+        a.add(i-1, "word");
+      }
+    }
+  }
 }
