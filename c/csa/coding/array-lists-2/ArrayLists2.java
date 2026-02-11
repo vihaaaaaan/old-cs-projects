@@ -12,9 +12,9 @@ public class ArrayLists2 {
     return numbers;
   }
   public void really(ArrayList<String> a){
-    for(int i =0; i<a.size(); i++){
+    for(int i =1; i<a.size()-1; i++){
       if(a.get(i).equals("good")||a.get(i).equals("bad")){
-        a.add(i, "really");
+        a.add(i-1, "really");
       }
     }
   }
