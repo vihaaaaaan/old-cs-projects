@@ -28,4 +28,7 @@ public class ArrayLists2 {
     }
     return objects;
   }
+  public double averageDailyUnits(ArrayList<Sale> a, String b){
+    return dailySales(a,b)/dailySales(a,b).size();
+  }
 }
