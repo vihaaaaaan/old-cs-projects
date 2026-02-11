@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import com.gigamonkeys.bhs.assignments.Sale;
 
 public class ArrayLists2 {
 
@@ -12,7 +13,7 @@ public class ArrayLists2 {
     return numbers;
   }
   public void really(ArrayList<String> a){
-    for(int i =1; i<a.size()-1; i++){
+    for(int i =1; i<a.size(); i++){
       if(a.get(i).equals("good")||a.get(i).equals("bad")){
         a.add(i-1, "really");
       }
