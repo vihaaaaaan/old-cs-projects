@@ -29,6 +29,11 @@ public class ArrayLists2 {
     return objects;
   }
   public double averageDailyUnits(ArrayList<Sale> a, String b){
-    return dailySales(a,b)/dailySales(a,b).size();
+    int count = 0;
+    ArrayList<Sale> c = dailySales(a,b);
+    for(int i = 0; i<c.size(); i++){
+      count+=c.get(i);
+    }
+    return (double)count/c.size();
   }
 }
