@@ -19,7 +19,12 @@ public class ArrayLists2 {
       }
     }
   }
-  public ArrayList<Sale> dailySales(ArrayList<Sale> a, String b){
-
+  public ArrayList<Sale> dailySales(ArrayList<Sale> a, String dayName){
+    ArrayList<Sale> objects = new ArrayList<>();
+    for(int i =0; i<a.size(); i++){
+      if(a.get(i).day().equals(dayName)){
+        objects.add(a.get(i));
+      }
+    }
   }
 }
