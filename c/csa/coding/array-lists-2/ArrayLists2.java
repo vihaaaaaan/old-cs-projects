@@ -36,4 +36,14 @@ public class ArrayLists2 {
     }
     return (double)count/c.size();
   }
+  public Sale maxSale(ArrayList<Sale> a){
+    int count = 0
+    int thing = 0;
+    for(int i = 0; i<a.size(); i++){
+      if(a.get(i).units()*a.get(i).unitPrice()>count){
+        thing=i;
+      }
+    }
+    return a.get(thing);
+  }
 }
