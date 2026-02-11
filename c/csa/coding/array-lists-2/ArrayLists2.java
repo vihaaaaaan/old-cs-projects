@@ -32,7 +32,7 @@ public class ArrayLists2 {
     int count = 0;
     ArrayList<Sale> c = dailySales(a,b);
     for(int i = 0; i<c.size(); i++){
-      count+=c.get(i);
+      count+=c.get(i).units();
     }
     return (double)count/c.size();
   }
