@@ -26,5 +26,6 @@ public class ArrayLists2 {
         objects.add(a.get(i));
       }
     }
+    return objects;
   }
 }
