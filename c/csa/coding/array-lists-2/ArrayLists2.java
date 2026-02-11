@@ -12,10 +12,11 @@ public class ArrayLists2 {
     return numbers;
   }
   public void really(ArrayList<String> a){
-    for(int i = a.size()-1; i>=0; i--){
+    for(int i = a.size()-1; i>0; i--){
       if(a.get(i).equals("good")||a.get(i).equals("bad")){
         a.add(i, "really");
       }
     }
   }
+  public ArrayList<Sale> dailySales(ArrayList<Sale> a, String )
 }
