@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import com.gigamonkeys.bhs.assignments.Sale;
 
 public class ArrayLists2 {
 
@@ -18,5 +19,7 @@ public class ArrayLists2 {
       }
     }
   }
-  public ArrayList<Sale> dailySales(ArrayList<Sale> a, String )
+  public ArrayList<Sale> dailySales(ArrayList<Sale> a, String b){
+
+  }
 }
