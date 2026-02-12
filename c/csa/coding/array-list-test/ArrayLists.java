@@ -138,6 +138,7 @@ public class ArrayLists {
       if (a.get(i).equals("egg") && a.get(i - 1).equals("chicken")) {
         a.set(i, "chicken");
         a.set(i - 1, "egg");
+        i--;
       }
     }
   }
