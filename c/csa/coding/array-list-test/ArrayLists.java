@@ -24,5 +24,12 @@ public class ArrayLists {
     }
     return b;
   }
+  public void replaceEmpty(ArrayList<String> a){
+    for(int i = 0; i<a.size(); i++){
+      if(a.get(i).equals("")){
+        a.set(i, "EMPTY");
+      }
+    }
+  }
 
 }
