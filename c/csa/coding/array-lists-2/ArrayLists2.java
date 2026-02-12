@@ -40,7 +40,8 @@ public class ArrayLists2 {
     int count = 0;
     int thing = 0;
     for(int i = 0; i<a.size(); i++){
-      if(a.get(i).units()*a.get(i).unitPrice()>count){
+      if((a.get(i).units()*a.get(i).unitPrice())>count){
+        count = a.get(i).units()*a.get(i).unitPrice();
         thing=i;
       }
     }
