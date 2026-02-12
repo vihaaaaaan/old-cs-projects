@@ -111,32 +111,31 @@ public class ArrayLists {
     }
   }
 
-  public void rewrite (ArrayList<String> a){
-    for(int i = a.size()-1; i>=0; i--){
-      if(a.get(i).equals("egg")){
+  public void rewrite(ArrayList<String> a) {
+    for (int i = a.size() - 1; i >= 0; i--) {
+      if (a.get(i).equals("egg")) {
         a.set(i, "orange");
       }
-      if(a.get(i).equals("bacon")){
+      if (a.get(i).equals("bacon")) {
         a.set(i, "baloney");
       }
-      if(a.get(i).equals("fruit cup")){
+      if (a.get(i).equals("fruit cup")) {
         a.remove(i);
       }
-      if(a.get(i).equals("chicken")){
+      if (a.get(i).equals("chicken")) {
         a.add(i, "fried");
       }
-      if(a.get(i).equals("cheese")){
-        a.add(i+1, "fondue");
+      if (a.get(i-1).equals("cheese")) {
+        a.add(i , "fondue");
       }
     }
   }
 
-  public void actuallyEggFirst(ArrayList<String> a){
-    for( int i = a.size()-1; i>0; i--){
-      if(a.get(i).equals("egg")&&a.get(i-1).equals("chicken")){
+  public void actuallyEggFirst(ArrayList<String> a) {
+    for (int i = a.size() - 1; i > 0; i--) {
+      if (a.get(i).equals("egg") && a.get(i - 1).equals("chicken")) {
         a.set(i, "chicken");
-          a.set(i-1, "egg");
-        
+        a.set(i - 1, "egg");
       }
     }
   }
