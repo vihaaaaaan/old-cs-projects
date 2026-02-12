@@ -113,6 +113,7 @@ public class ArrayLists {
 
   public void rewrite(ArrayList<String> a) {
     for (int i = a.size() - 1; i >= 0; i--) {
+      
       if (a.get(i).equals("egg")) {
         a.set(i, "orange");
       }
@@ -125,11 +126,8 @@ public class ArrayLists {
       if (a.get(i).equals("chicken")) {
         a.add(i, "fried");
       }
-      
-    }
-    for( int i = 1; i<a.size(); i++){
-      if (a.get(i-1).equals("cheese")) {
-        a.add(i , "fondue");
+      if (a.get(i).equals("cheese")) {
+        a.add(i+1 , "fondue");
       }
     }
   }
