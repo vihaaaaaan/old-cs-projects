@@ -40,5 +40,13 @@ public class ArrayLists {
     }
     return count;
   }
+  public String findFirstCapitalized(ArrayList<String> a){
+    for(String b:a){
+      if(isCapitalized(b)){
+        return b;
+      }
+    }
+    return null;
+  }
 
 }
