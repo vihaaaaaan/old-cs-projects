@@ -112,21 +112,22 @@ public class ArrayLists {
   }
 
   public void rewrite(ArrayList<String> a) {
+    String b = "";
     for (int i = a.size() - 1; i >= 0; i--) {
-      
-      if (a.get(i).equals("egg")) {
+      b = a.get(i);
+      if (b.equals("egg")) {
         a.set(i, "orange");
       }
-      if (a.get(i).equals("bacon")) {
+      if (b.equals("bacon")) {
         a.set(i, "baloney");
       }
-      if (a.get(i).equals("fruit cup")) {
+      if (b.equals("fruit cup")) {
         a.remove(i);
       }
-      if (a.get(i).equals("chicken")) {
+      if (b.equals("chicken")) {
         a.add(i, "fried");
       }
-      if (a.get(i).equals("cheese")) {
+      if (b.equals("cheese")) {
         a.add(i+1 , "fondue");
       }
     }
