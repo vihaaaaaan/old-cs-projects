@@ -13,7 +13,7 @@ public class ArrayLists {
   public ArrayList<String> yummy(int a){
     ArrayList<String> b = new ArrayList<>();
     for(int i = 0; i<a; i++){
-      a.add("yum");
+      b.add("yum");
     }
     return b;
   }
