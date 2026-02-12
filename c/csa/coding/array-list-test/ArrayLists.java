@@ -90,7 +90,7 @@ public class ArrayLists {
     }
     if(counta>countb){
       return a;
-    }else if(count b>count a){
+    }else if(countb>counta){
       return b;
     }else{
       return a;
