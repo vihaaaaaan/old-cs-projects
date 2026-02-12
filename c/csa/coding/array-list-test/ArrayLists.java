@@ -56,5 +56,14 @@ public class ArrayLists {
     }
     return null;
   }
+  public ArrayList<String> justCapitalized(ArrayList<String> a){
+    ArrayList<String> b = new ArrayList<>();
+    for(int i = 0; i<a.size(); i++){
+      if(isCapitalized(a.get(i))){
+        b.add(a.get(i));
+      }
+    }
+    return b;
+  }
 
 }
