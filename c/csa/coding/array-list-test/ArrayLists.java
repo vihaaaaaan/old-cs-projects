@@ -17,5 +17,12 @@ public class ArrayLists {
     }
     return b;
   }
+  public ArrayList<String> shouty(ArrayList<String> a){
+    ArrayList<String> b = new ArrayList<>();
+    for(int i = 0; i<a.size(); i++){
+      b.add(a.get(i).toUpperCase());
+    }
+    return b;
+  }
 
 }
