@@ -46,4 +46,12 @@ public class ArrayLists2 {
     }
     return a.get(thing);
   }
+  public boolean anyOver(ArrayList<Sale> a, int b){
+    for(int i = 0; i<a.size(); i++){
+      if((a.get(i).units()*a.get(i).unitPrice())>b){
+        return true;
+      }
+    }
+    return false;
+  }
 }
