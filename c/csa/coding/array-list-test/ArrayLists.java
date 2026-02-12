@@ -130,4 +130,14 @@ public class ArrayLists {
       }
     }
   }
+
+  public void actuallyEggFirst(ArrayList<String> a){
+    for( int i = a.size()-1; i>=0; i--){
+      if(a.get(i).equals("egg")&&a.get(i-1).equals("chicken")){
+        a.set(i, "chicken");
+          a.set(i-1, "egg");
+        
+      }
+    }
+  }
 }
