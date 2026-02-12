@@ -127,9 +127,9 @@ public class ArrayLists {
       }
       
     }
-    for( int i = 0; i<a.size()-1; i++){
-      if (a.get(i).equals("cheese")) {
-        a.add(i+1 , "fondue");
+    for( int i = 1; i<a.size(); i++){
+      if (a.get(i-1).equals("cheese")) {
+        a.add(i , "fondue");
       }
     }
   }
