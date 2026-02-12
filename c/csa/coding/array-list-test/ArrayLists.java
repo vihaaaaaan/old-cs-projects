@@ -34,7 +34,7 @@ public class ArrayLists {
   public int countCapitalized(ArrayList<String> a){
     int count = 0;
     for(String b: a){
-      if(isCapitalized(d)){
+      if(isCapitalized(b)){
         count++;
       }
     }
