@@ -66,7 +66,7 @@ public class ArrayLists {
     return b;
   }
   public void chickenFirst(ArrayList<String> a){
-    for(int i = a.size-1; i>=0; i--){
+    for(int i = a.size()-1; i>=0; i--){
       if(a.get(i).equals("egg")){
         a.add(i, "chicken");
       }
