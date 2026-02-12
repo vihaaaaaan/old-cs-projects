@@ -112,7 +112,7 @@ public class ArrayLists {
   }
 
   public void rewrite(ArrayList<String> a) {
-    for (int i = a.size() - 1; i >= 0; i--) {
+    for (int i = a.size() - 2; i >= 0; i--) {
       if (a.get(i).equals("egg")) {
         a.set(i, "orange");
       }
