@@ -125,6 +125,9 @@ public class ArrayLists {
       if (a.get(i).equals("chicken")) {
         a.add(i, "fried");
       }
+      
+    }
+    for( int i = 0; i<a.size(); i++){
       if (a.get(i).equals("cheese")) {
         a.add(i+1 , "fondue");
       }
