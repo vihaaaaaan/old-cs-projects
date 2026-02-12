@@ -79,5 +79,22 @@ public class ArrayLists {
       }
      }
   }
+  public ArrayList<Integer> biggerSum(ArrayList<Integer> a, ArrayList<Integer> b){
+    int counta=0;
+    int countb=0;
+    for(int c: a){
+      counta+=c;
+    }
+    for(int d: b){
+      countb+=d;
+    }
+    if(counta>countb){
+      return a;
+    }else if(count b>count a){
+      return b;
+    }else{
+      return a;
+    }
+  }
 
 }
