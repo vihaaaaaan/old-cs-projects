@@ -48,5 +48,13 @@ public class ArrayLists {
     }
     return null;
   }
+  public String findLastCapitalized(ArrayList<String> a){
+    for(int i = a.size()-1; i>=0; i--){
+      if(isCapitalized(a.get(i))){
+        return a.get(i);
+      }
+    }
+    return null;
+  }
 
 }
