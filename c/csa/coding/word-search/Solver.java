@@ -12,7 +12,7 @@ public class Solver {
     
   }
 
-  public boolean down (String a, String [][] lsit){
+  public boolean down (String a, String [][] list){
     for(int i = 0; i<list.length; i++){
       for(int j = 0; j<list[i].length; j++){
         if( list[i][j].equals(a.substring(0,1))){
@@ -26,7 +26,7 @@ public class Solver {
     }
     return false;
   }
-  public boolean up (String a, String [][] lsit){
+  public boolean up (String a, String [][] list){
     for(int i = 0; i<list.length; i++){
       for(int j = 0; j<list[i].length; j++){
         if( list[i][j].equals(a.substring(0,1))){
