@@ -7,8 +7,7 @@ public class Solver {
   }
 
   public boolean inGrid(String a, String[][] list) {
-    return down(a, list);
-    return up(a, list);
+    return down(a, list)||up(a,list)||right(a,list)||left(a,list);
     
   }
 
@@ -32,6 +31,34 @@ public class Solver {
         if( list[i][j].equals(a.substring(0,1))){
           for(int k = 1; k<a.length(); k++){
             if(inBounds(i, j-k, list)&&list[i][j-k].equals(a.substring(k, k+1))){
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+  public boolean right (String a, String [][] list){
+    for(int i = 0; i<list.length; i++){
+      for(int j = 0; j<list[i].length; j++){
+        if( list[i][j].equals(a.substring(0,1))){
+          for(int k = 1; k<a.length(); k++){
+            if(inBounds(i+k, j, list)&&list[i+k][j].equals(a.substring(k, k+1))){
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+  public boolean left (String a, String [][] list){
+    for(int i = 0; i<list.length; i++){
+      for(int j = 0; j<list[i].length; j++){
+        if( list[i][j].equals(a.substring(0,1))){
+          for(int k = 1; k<a.length(); k++){
+            if(inBounds(i-k, j, list)&&list[i-k][j].equals(a.substring(k, k+1))){
               return true;
             }
           }
