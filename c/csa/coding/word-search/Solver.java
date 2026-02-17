@@ -1,8 +1,43 @@
 import java.util.*;
 
 public class Solver {
-  public boolean inBounds (int r, int c, String[][]a){
-    return r>-1&&r<a.length&&c>-1&&c<a[0].length;
+
+  public boolean inBounds(int r, int c, String[][] a) {
+    return r > -1 && r < a.length && c > -1 && c < a[0].length;
   }
 
+  public boolean inGrid(String a, String[][] list) {
+    return down(a, list);
+    return up(a, list);
+    
+  }
+
+  public boolean down (String a, String [][] lsit){
+    for(int i = 0; i<list.length; i++){
+      for(int j = 0; j<list[i].length; j++){
+        if( list[i][j].equals(a.substring(0,1))){
+          for(int k = 1; k<a.length(); k++){
+            if(inBounds(i, j+k, list)&&list[i][j+k].equals(a.substring(k, k+1))){
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+  public boolean up (String a, String [][] lsit){
+    for(int i = 0; i<list.length; i++){
+      for(int j = 0; j<list[i].length; j++){
+        if( list[i][j].equals(a.substring(0,1))){
+          for(int k = 1; k<a.length(); k++){
+            if(inBounds(i, j-k, list)&&list[i][j-k].equals(a.substring(k, k+1))){
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
 }
