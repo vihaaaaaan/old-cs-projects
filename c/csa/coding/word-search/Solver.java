@@ -23,6 +23,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -42,6 +43,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -61,6 +63,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -80,6 +83,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -99,6 +103,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -118,6 +123,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -137,6 +143,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
@@ -156,6 +163,7 @@ public class Solver {
     int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
+        count=0;
         if (list[i][j].equals(a.substring(0, 1))) {
           for (int k = 1; k < a.length(); k++) {
             if (
