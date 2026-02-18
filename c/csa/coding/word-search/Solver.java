@@ -7,16 +7,27 @@ public class Solver {
   }
 
   public boolean inGrid(String a, String[][] list) {
-    return down(a, list)||up(a,list)||right(a,list)||left(a,list);
-    
+    return (
+      down(a, list) ||
+      up(a, list) ||
+      right(a, list) ||
+      left(a, list) ||
+      diagonalUR(a, list) ||
+      diagonalUL(a, list) ||
+      diagonalDR(a, list) ||
+      diagonalDL(a, list)
+    );
   }
 
-  public boolean down (String a, String [][] list){
-    for(int i = 0; i<list.length; i++){
-      for(int j = 0; j<list[i].length; j++){
-        if( list[i][j].equals(a.substring(0,1))){
-          for(int k = 1; k<a.length(); k++){
-            if(inBounds(i, j+k, list)&&list[i][j+k].equals(a.substring(k, k+1))){
+  public boolean down(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i, j + k, list) &&
+              list[i][j + k].equals(a.substring(k, k + 1))
+            ) {
               return true;
             }
           }
@@ -25,12 +36,16 @@ public class Solver {
     }
     return false;
   }
-  public boolean up (String a, String [][] list){
-    for(int i = 0; i<list.length; i++){
-      for(int j = 0; j<list[i].length; j++){
-        if( list[i][j].equals(a.substring(0,1))){
-          for(int k = 1; k<a.length(); k++){
-            if(inBounds(i, j-k, list)&&list[i][j-k].equals(a.substring(k, k+1))){
+
+  public boolean up(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i, j - k, list) &&
+              list[i][j - k].equals(a.substring(k, k + 1))
+            ) {
               return true;
             }
           }
@@ -39,12 +54,16 @@ public class Solver {
     }
     return false;
   }
-  public boolean right (String a, String [][] list){
-    for(int i = 0; i<list.length; i++){
-      for(int j = 0; j<list[i].length; j++){
-        if( list[i][j].equals(a.substring(0,1))){
-          for(int k = 1; k<a.length(); k++){
-            if(inBounds(i+k, j, list)&&list[i+k][j].equals(a.substring(k, k+1))){
+
+  public boolean right(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i + k, j, list) &&
+              list[i + k][j].equals(a.substring(k, k + 1))
+            ) {
               return true;
             }
           }
@@ -53,12 +72,88 @@ public class Solver {
     }
     return false;
   }
-  public boolean left (String a, String [][] list){
-    for(int i = 0; i<list.length; i++){
-      for(int j = 0; j<list[i].length; j++){
-        if( list[i][j].equals(a.substring(0,1))){
-          for(int k = 1; k<a.length(); k++){
-            if(inBounds(i-k, j, list)&&list[i-k][j].equals(a.substring(k, k+1))){
+
+  public boolean left(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i - k, j, list) &&
+              list[i - k][j].equals(a.substring(k, k + 1))
+            ) {
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+
+  public boolean diagonalUR(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i + k, j + k, list) &&
+              list[i + k][j + k].equals(a.substring(k, k + 1))
+            ) {
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+
+  public boolean diagonalUL(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i + k, j - k, list) &&
+              list[i + k][j - k].equals(a.substring(k, k + 1))
+            ) {
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+
+  public boolean diagonalDR(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i - k, j - k, list) &&
+              list[i - k][j - k].equals(a.substring(k, k + 1))
+            ) {
+              return true;
+            }
+          }
+        }
+      }
+    }
+    return false;
+  }
+
+  public boolean diagonalDL(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (list[i][j].equals(a.substring(0, 1))) {
+          for (int k = 1; k < a.length(); k++) {
+            if (
+              inBounds(i - k, j + k, list) &&
+              list[i - k][j + k].equals(a.substring(k, k + 1))
+            ) {
               return true;
             }
           }
