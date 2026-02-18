@@ -35,7 +35,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean up(String a, String[][] list) {
@@ -54,7 +54,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean right(String a, String[][] list) {
@@ -73,7 +73,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean left(String a, String[][] list) {
@@ -92,7 +92,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean diagonalUR(String a, String[][] list) {
@@ -111,7 +111,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean diagonalUL(String a, String[][] list) {
@@ -130,7 +130,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean diagonalDR(String a, String[][] list) {
@@ -149,7 +149,7 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 
   public boolean diagonalDL(String a, String[][] list) {
@@ -168,6 +168,6 @@ public class Solver {
         }
       }
     }
-    return count==a.length();
+    return count==a.length()-1;
   }
 }
