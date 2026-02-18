@@ -20,6 +20,7 @@ public class Solver {
   }
 
   public boolean down(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -28,16 +29,17 @@ public class Solver {
               inBounds(i, j + k, list) &&
               list[i][j + k].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean up(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -46,16 +48,17 @@ public class Solver {
               inBounds(i, j - k, list) &&
               list[i][j - k].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean right(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -64,16 +67,17 @@ public class Solver {
               inBounds(i + k, j, list) &&
               list[i + k][j].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean left(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -82,16 +86,17 @@ public class Solver {
               inBounds(i - k, j, list) &&
               list[i - k][j].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean diagonalUR(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -100,16 +105,17 @@ public class Solver {
               inBounds(i + k, j + k, list) &&
               list[i + k][j + k].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean diagonalUL(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -118,16 +124,17 @@ public class Solver {
               inBounds(i + k, j - k, list) &&
               list[i + k][j - k].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean diagonalDR(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -136,16 +143,17 @@ public class Solver {
               inBounds(i - k, j - k, list) &&
               list[i - k][j - k].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 
   public boolean diagonalDL(String a, String[][] list) {
+    int count = 0;
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
         if (list[i][j].equals(a.substring(0, 1))) {
@@ -154,12 +162,12 @@ public class Solver {
               inBounds(i - k, j + k, list) &&
               list[i - k][j + k].equals(a.substring(k, k + 1))
             ) {
-              return true;
+              count++;
             }
           }
         }
       }
     }
-    return false;
+    return count==a.length();
   }
 }
