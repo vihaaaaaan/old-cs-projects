@@ -50,7 +50,7 @@ public class Solver {
   public boolean found(String[][] list, ArrayList<String> grid){
     ArrayList<String> founds = new ArrayList<>();
     for(String d:list){
-      if(inGrid(d, list)){
+      if(inGrid(d, grid)){
         founds.add(d);
       }
     }
