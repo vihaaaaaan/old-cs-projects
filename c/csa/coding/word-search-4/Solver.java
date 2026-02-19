@@ -18,7 +18,7 @@ public class Solver {
       if (
         list[r][c].equals(a.substring(0, 1)) &&
         inBounds(r + (i * rChange), c + (i * cChange), list) &&
-        list[r + (i * rChange)][c + (i * cChange)].equals(a.substring(1, 2))
+        list[r + (i * rChange)][c + (i * cChange)].equals(a.substring(0+i, 1+i))
       ) {
         return true;
       }
