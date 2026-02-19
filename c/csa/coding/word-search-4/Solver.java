@@ -14,12 +14,14 @@ public class Solver {
     int rChange,
     int cChange
   ) {
-    if (
-      list[r][c].equals(a.substring(0, 1)) &&
-      inBounds(r + rChange, c + cChange, list) &&
-      list[r + rChange][c + cChange].equals(a.substring(1, 2))
-    ) {
-      return true;
+    for (int i = 0; i < a.length(); i++) {
+      if (
+        list[r][c].equals(a.substring(0, 1)) &&
+        inBounds(r + (i * rChange), c + (i * cChange), list) &&
+        list[r + (i * rChange)][c + (i * cChange)].equals(a.substring(1, 2))
+      ) {
+        return true;
+      }
     }
     return false;
   }
