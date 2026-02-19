@@ -9,7 +9,7 @@ public class Solver extends WordSearch2Helper {
 
   public boolean inGrid(String a, String[][]list){
     for(int i = 0; i<list.length; i++){
-      for(int j = 0; j<list[i].length; i++){
+      for(int j = 0; j<list.length; i++){
         if(startingAt(a, list, i, j)){
           return true;
         }
