@@ -22,4 +22,24 @@ public class Solver {
     }
     return false;
   }
+  public boolean startingAt(String a, String[][] list, int r, int c) {
+    for (int i = -1; i <= 1; i++) {
+      for (int j = -1; j <= 1; j++) {
+        if (atAndInDirection(a, list, r, c, i, j)) {
+          return true;
+        }
+      }
+    }
+    return false;
+  }
+  public boolean inGrid(String a, String[][] list) {
+    for (int i = 0; i < list.length; i++) {
+      for (int j = 0; j < list[i].length; j++) {
+        if (startingAt(a, list, i, j)) {
+          return true;
+        }
+      }
+    }
+    return false;
+  }
 }
