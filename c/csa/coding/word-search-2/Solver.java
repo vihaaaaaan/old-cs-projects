@@ -8,8 +8,8 @@ public class Solver extends WordSearch2Helper {
   }
 
   public boolean inGrid(String a, String[][]list){
-    for(int i = 0; i<list.length; i++){
-      for(int j = 0; j<list[i].length; i++){
+    for(int i = 0; i<list.length-1; i++){
+      for(int j = 0; j<list[i].length-1; i++){
         if(startingAt(a, list, i, j)){
           return true;
         }
