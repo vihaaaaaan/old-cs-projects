@@ -9,7 +9,7 @@ public class Solver extends WordSearch3Helper {
   public boolean startingAt(String a, String[][]list, int r, int c){
     for (int i =- 1; i <=  1; i++) {
       for (int j =- 1; j <= 1; j++) {
-        if(atAndInDirection(a, grid, r, c, i, j)){
+        if(atAndInDirection(a, list, r, c, i, j)){
           return true;
         }
       }
