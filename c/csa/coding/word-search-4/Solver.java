@@ -47,4 +47,13 @@ public class Solver {
     }
     return false;
   }
+  public boolean found(String[][] list, ArrayList<String> grid){
+    ArrayList<String> founds = new ArrayList<>();
+    for(String d:list){
+      if(inGrid(d, list)){
+        founds.add(d);
+      }
+    }
+    return founds;
+  }
 }
