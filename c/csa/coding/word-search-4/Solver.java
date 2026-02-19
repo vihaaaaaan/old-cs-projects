@@ -16,12 +16,14 @@ public class Solver {
   ) {
     if (
       list[r][c].equals(a.substring(0, 1)) &&
+      inBounds(r + rChange, c + cChange, list) &&
       list[r + rChange][c + cChange].equals(a.substring(1, 2))
     ) {
       return true;
     }
     return false;
   }
+
   public boolean startingAt(String a, String[][] list, int r, int c) {
     for (int i = -1; i <= 1; i++) {
       for (int j = -1; j <= 1; j++) {
@@ -32,6 +34,7 @@ public class Solver {
     }
     return false;
   }
+
   public boolean inGrid(String a, String[][] list) {
     for (int i = 0; i < list.length; i++) {
       for (int j = 0; j < list[i].length; j++) {
