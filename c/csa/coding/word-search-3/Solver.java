@@ -1,7 +1,19 @@
-import java.util.*;
-
 import com.gigamonkeys.bhs.assignments.WordSearch3Helper;
+import java.util.*;
 
 public class Solver extends WordSearch3Helper {
 
+  public boolean inBounds(int r, int c, String[][] a) {
+    return r > -1 && r < a.length && c > -1 && c < a[0].length;
+  }
+  public boolean startingAt(String a, String[][]list, int r, int c){
+    for (int i =- 1; i <=  1; i++) {
+      for (int j =- 1; j <= 1; j++) {
+        if(atAndInDirection(a, grid, r, c, i, j)){
+          return true;
+        }
+      }
+    }
+    return false;
+  }
 }
