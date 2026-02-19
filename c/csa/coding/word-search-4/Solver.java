@@ -14,16 +14,16 @@ public class Solver {
     int rChange,
     int cChange
   ) {
+    int count = 0;
     for (int i = 0; i < a.length(); i++) {
       if (
-        list[r][c].equals(a.substring(0, 1)) &&
-        inBounds(r + (i * rChange), c + (i * cChange), list) &&
-        list[r + (i * rChange)][c + (i * cChange)].equals(a.substring(0+i, 1+i))
+        inBounds(r + rChange * i, c + cChange * i, list) &&
+        list[r + rChange * i][c + cChange * i].equals(a.substring(i, i + 1))
       ) {
-        return true;
+        count++;
       }
     }
-    return false;
+    return count == a.length();
   }
 
   public boolean startingAt(String a, String[][] list, int r, int c) {
