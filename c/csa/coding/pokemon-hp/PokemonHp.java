@@ -18,8 +18,8 @@ public class PokemonHp {
     while (scan.hasNextLine()) {
       line = scan.nextLine();
       String[] data = line.split(",");
-      if(data[4]>highest){
-        highest=data[4];
+      if(Integer.parseInt(data[4])>highest){
+        highest=Integer.parseInt(data[4]);
         highestLine = line;
       }
     }
