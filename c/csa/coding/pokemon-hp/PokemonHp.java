@@ -8,7 +8,7 @@ public class PokemonHp {
     this.csv=new File(a);
   }
   public String highestHitPoints(){
-    Scanner scan = new Scanner(csv)
+    Scanner scan = new Scanner(csv);
     while(scan.hasNextLine()){
       System.out.println(scan.nextLine);
     }
