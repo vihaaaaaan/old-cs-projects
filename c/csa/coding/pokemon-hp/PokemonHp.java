@@ -4,4 +4,7 @@ import java.io.File;
 
 public class PokemonHp {
   private File csv;
+  public PokemonHp (String a){
+    this.csv=new File(a);
+  }
 }
