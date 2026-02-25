@@ -13,7 +13,7 @@ public class PokemonHp {
   public String highestHitPoints() throws IOException {
     String line = "";
     int highest = 0;
-    String highestLine= ""
+    String highestLine= "";
     Scanner scan = new Scanner(csv);
     while (scan.hasNextLine()) {
       line = scan.nextLine();
