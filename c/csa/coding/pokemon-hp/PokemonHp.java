@@ -15,8 +15,10 @@ public class PokemonHp {
     Scanner scan = new Scanner(csv);
     while (scan.hasNextLine()) {
       line = scan.nextLine();
+      String[] data = line.split(",");
+
     }
-    return line;
+    return data[1]+" (hp: " data[0]+"):"+data[9];
   }
 
 }
