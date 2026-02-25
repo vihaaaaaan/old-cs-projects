@@ -1,16 +1,22 @@
 import java.io.*;
-import java.util.*;
 import java.io.File;
+import java.util.*;
 
 public class PokemonHp {
+
   private File csv;
-  public PokemonHp (String a){
-    this.csv=new File(a);
+
+  public PokemonHp(String a) {
+    this.csv = new File(a);
   }
-  public String highestHitPoints()throws IOException{
+
+  public String highestHitPoints() throws IOException {
+    String line = "";
     Scanner scan = new Scanner(csv);
-    while(scan.hasNextLine()){
-      return System.out.println(scan.nextLine());
+    while (scan.hasNextLine()) {
+      line = scan.nextLine();
     }
+    return line;
   }
+
 }
