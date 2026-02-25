@@ -7,4 +7,10 @@ public class PokemonHp {
   public PokemonHp (String a){
     this.csv=new File(a);
   }
+  public String highestHitPoints(){
+    Scanner scan = new Scanner(csv)
+    while(scan.hasNextLine()){
+      System.out.println(scan.nextLine);
+    }
+  }
 }
