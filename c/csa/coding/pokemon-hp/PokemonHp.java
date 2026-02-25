@@ -17,6 +17,6 @@ public class PokemonHp {
       line = scan.nextLine();
     }
     String[] data = line.split(",");
-    return data[1] + " (hp: " + data[4] + "):" + data[9];
+    return data[1] + " (hp: " + data[4] + "): " + data[9];
   }
 }
