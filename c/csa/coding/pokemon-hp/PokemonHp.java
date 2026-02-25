@@ -15,7 +15,7 @@ public class PokemonHp {
     int highest = 0;
     String highestLine = "";
     Scanner scan = new Scanner(csv);
-     if (scan.hasNextLine()) scan.nextLine(){
+     if ((scan.hasNextLine()) scan.nextLine()){
     while (scan.hasNextLine()) {
       line = scan.nextLine();
       String[] data = line.split(",");
