@@ -11,12 +11,11 @@ public class StudentData {
   }
 
   public int countStudents() throws IOException {
-    String line = "";
     int count = 0;
     Scanner scan = new Scanner(csv);
     if (scan.hasNextLine()) scan.nextLine();
     while (scan.hasNextLine()) {
-      line = scan.nextLine();
+      scan.nextLine();
       count++;
     }
     return count;
