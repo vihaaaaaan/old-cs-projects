@@ -17,7 +17,6 @@ public class StudentData {
     while (scan.hasNextLine()) {
       count++;
     }
-    
+    return count;
   }
-  return count;
 }
