@@ -31,7 +31,7 @@ public class StudentData {
       line = scan.nextLine();
       String[] data = line.split(",");
       if (Double.parseDouble(data[1]) > highest) {
-        highest = Double.parseDouble(data[4]);
+        highest = Double.parseDouble(data[1]);
         highestLine = line;
       }
     }
