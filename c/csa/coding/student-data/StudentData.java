@@ -23,7 +23,7 @@ public class StudentData {
   }
   public String highestGPA() throws IOException {
     String line = "";
-    Double highest = 0.0;
+    double highest = 0.0;
     String highestLine = "";
     Scanner scan = new Scanner(csv);
     if (scan.hasNextLine()) scan.nextLine();
