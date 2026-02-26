@@ -21,7 +21,7 @@ public class StudentData {
     }
     return count;
   }
-  public String highestHitPoints() throws IOException {
+  public String highestGPA() throws IOException {
     String line = "";
     Double highest = 0.0;
     String highestLine = "";
