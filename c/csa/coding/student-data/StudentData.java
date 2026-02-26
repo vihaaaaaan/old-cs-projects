@@ -39,7 +39,7 @@ public class StudentData {
     return highestData[0] + " (gpa: " + highestData[1]+")";
     
   }
-  public double averageGPA (){
+  public double averageGPA ()throws IOException{
     String line = "";
     double count = 0.0;
     Scanner scan = new Scanner(csv);
