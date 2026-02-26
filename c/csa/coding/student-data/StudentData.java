@@ -39,4 +39,16 @@ public class StudentData {
     return highestData[0] + " (gpa: " + highestData[1]+")";
     
   }
+  public double averageGPA (){
+    String line = "";
+    int count = 0;
+    Scanner scan = new Scanner(csv);
+    if (scan.hasNextLine()) scan.nextLine();
+    while (scan.hasNextLine()) {
+      line = scan.nextLine();
+      String[] data = line.split(",");
+      count+=data[1];
+    }
+    return (double)count/countStudents();
+  }
 }
