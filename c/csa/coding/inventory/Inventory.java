@@ -104,7 +104,7 @@ public class Inventory {
     ArrayList<Product> b = products();
     ArrayList<Product> a = new ArrayList<>();
     for(int i = 0; i<b.size(); i++){
-      if(b.get(i).name()substring(0,name.length() ).equals(name)){
+      if(b.get(i).name().substring(0,name.length() ).equals(name)){
         a.add(b.get(i));
       }
     }
