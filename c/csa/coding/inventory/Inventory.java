@@ -52,5 +52,17 @@ public class Inventory {
     }
     return b.get(indexExpensive);
   }
+  public Product oldest() throws IOException{
+    int oldest = 2027;
+    int indexOldest = -1;
+    ArrayList<Product> b = products();
+    for(int i = 0; i< b.size(); i++){
+      if(b.get(i).year()<oldest){
+        oldest = b.get(i).year();
+        indexOldest = i;
+      }
+    }
+    return b.get(indexOldest);
+  }
 
 }
