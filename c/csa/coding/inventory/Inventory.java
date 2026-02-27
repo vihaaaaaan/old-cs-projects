@@ -29,4 +29,14 @@ public class Inventory {
     }
     return list;
   }
+
+  public int skus() throws IOException {
+    int count = 0;
+    Scanner s = new Scanner(csv);
+    s.nextLine();
+    while (s.hasNextLine()) {
+      count++;
+    }
+    return count;
+  }
 }
