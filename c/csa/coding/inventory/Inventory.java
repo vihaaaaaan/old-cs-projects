@@ -99,4 +99,15 @@ public class Inventory {
     }
     return total/count;
   }
+
+  public ArrayList<Product> productVersions(String name) throws IOException{
+    ArrayList<Product> b = products();
+    ArrayList<Product> a = new ArrayList<>();
+    for(int i = 0; i<b.size(); i++){
+      if(b.get(i).name()substring(0,name.length() ).equals(name)){
+        a.add(b.get(i));
+      }
+    }
+    return a;
+  }
 }
