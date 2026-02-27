@@ -19,4 +19,18 @@ public class Inventory {
     );
     return a;
   }
+
+  public void products (){
+    ArrayList<Product> list = new ArrayList<>();
+    Scanner s = new Scanner(csv);
+    String line = "";
+    s.nextLine();
+    while(s.hasNextLine()){
+      line+=s.nextLine();
+      String[] data = line.split(",");
+      list.add(parseRow(data));
+      
+
+    }
+  }
 }
