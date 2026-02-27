@@ -40,5 +40,17 @@ public class Inventory {
     }
     return count;
   }
+  public Product mostExpensiveProduct() {
+    int mostExpensive= -1;
+    int indexExpensize = -1;
+    ArrayList<Product> b = products();
+    for(int i = 0; i< b.size(); i++){
+      if(b.get(i).price()>mostExpensive){
+        mostExpensive = b.get(i).price();
+        indexExpensive = i;
+      }
+    }
+    return b.get(indexExpensive);
+  }
 
 }
