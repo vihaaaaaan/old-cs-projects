@@ -88,4 +88,15 @@ public class Inventory {
     }
     return count;
   }
+
+  public double averagePrice() throws IOException {
+    double count = 0.0;
+    double total = 0.0;
+    ArrayList<Product> b = products();
+    for (int i = 0; i < b.size(); i++) {
+      total += b.get(i).price();
+      count ++;
+    }
+    return total/count;
+  }
 }
