@@ -66,6 +66,7 @@ public class Inventory {
     }
     return b.get(indexOldest);
   }
+
   public Product longestName() throws IOException {
     int longest = 0;
     int indexLong = -1;
@@ -78,11 +79,12 @@ public class Inventory {
     }
     return b.get(indexLong);
   }
+
   public double inventoryValue() throws IOException {
     double count = 0.0;
     ArrayList<Product> b = products();
     for (int i = 0; i < b.size(); i++) {
-      count+=b.get(i).price();
+      count += (b.get(i).price() * b.get(i).inStock());
     }
     return count;
   }
