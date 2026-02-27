@@ -23,12 +23,9 @@ public class Inventory {
   public ArrayList<Product> products() throws IOException {
     ArrayList<Product> list = new ArrayList<>();
     Scanner s = new Scanner(csv);
-    String line = "";
     s.nextLine();
     while (s.hasNextLine()) {
-      line += s.nextLine();
-      String[] data = line.split(",");
-      list.add(parseRow(data));
+      list.add(parseRow(s.nextLine().split(",")));
     }
     return list;
   }
