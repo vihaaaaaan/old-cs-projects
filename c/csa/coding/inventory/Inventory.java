@@ -40,29 +40,42 @@ public class Inventory {
     }
     return count;
   }
-  public Product mostExpensiveProduct()throws IOException {
-    double mostExpensive= 0.0;
+
+  public Product mostExpensiveProduct() throws IOException {
+    double mostExpensive = 0.0;
     int indexExpensive = -1;
     ArrayList<Product> b = products();
-    for(int i = 0; i< b.size(); i++){
-      if(b.get(i).price()>mostExpensive){
+    for (int i = 0; i < b.size(); i++) {
+      if (b.get(i).price() > mostExpensive) {
         mostExpensive = b.get(i).price();
         indexExpensive = i;
       }
     }
     return b.get(indexExpensive);
   }
-  public Product oldest() throws IOException{
+
+  public Product oldest() throws IOException {
     int oldest = 2027;
     int indexOldest = -1;
     ArrayList<Product> b = products();
-    for(int i = 0; i< b.size(); i++){
-      if(b.get(i).year()<oldest){
+    for (int i = 0; i < b.size(); i++) {
+      if (b.get(i).year() < oldest) {
         oldest = b.get(i).year();
         indexOldest = i;
       }
     }
     return b.get(indexOldest);
   }
-
+  public Product longestName() throws IOException {
+    int longest = 0;
+    int indexLong = -1;
+    ArrayList<Product> b = products();
+    for (int i = 0; i < b.size(); i++) {
+      if (b.get(i).name().length() > longest) {
+        longest = b.get(i).name().length();
+        indexLong = i;
+      }
+    }
+    return b.get(indexLong);
+  }
 }
