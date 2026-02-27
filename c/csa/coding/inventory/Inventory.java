@@ -40,7 +40,7 @@ public class Inventory {
     }
     return count;
   }
-  public Product mostExpensiveProduct() {
+  public Product mostExpensiveProduct()throws IOException {
     double mostExpensive= 0.0;
     int indexExpensive = -1;
     ArrayList<Product> b = products();
