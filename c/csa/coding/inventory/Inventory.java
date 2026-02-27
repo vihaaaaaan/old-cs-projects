@@ -20,17 +20,15 @@ public class Inventory {
     return a;
   }
 
-  public void products (){
+  public void products() throws IOException {
     ArrayList<Product> list = new ArrayList<>();
     Scanner s = new Scanner(csv);
     String line = "";
     s.nextLine();
-    while(s.hasNextLine()){
-      line+=s.nextLine();
+    while (s.hasNextLine()) {
+      line += s.nextLine();
       String[] data = line.split(",");
       list.add(parseRow(data));
-      
-
     }
   }
 }
