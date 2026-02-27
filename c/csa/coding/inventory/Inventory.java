@@ -78,4 +78,12 @@ public class Inventory {
     }
     return b.get(indexLong);
   }
+  public double inventoryValue() throws IOException {
+    double count = 0.0;
+    ArrayList<Product> b = products();
+    for (int i = 0; i < b.size(); i++) {
+      count+=b.get(i).price();
+    }
+    return count;
+  }
 }
