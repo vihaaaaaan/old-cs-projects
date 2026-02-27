@@ -1,9 +1,22 @@
 import com.gigamonkeys.bhs.assignments.reference.Product;
 import java.io.*;
 import java.util.*;
+
 public class Inventory {
+
   private File csv;
-  public Inventory (String a){
+
+  public Inventory(String a) {
     csv = new File(a);
+  }
+
+  public Product parseRow(String[] row) {
+    Product a = new Product(
+      row[0],
+      Integer.parseInt(row[1]),
+      Double.parseDouble(row[2]),
+      Integer.parseInt(row[3])
+    );
+    return a;
   }
 }
