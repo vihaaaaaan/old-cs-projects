@@ -20,7 +20,7 @@ public class Inventory {
     return a;
   }
 
-  public void products() throws IOException {
+  public ArrayList<Product> products() throws IOException {
     ArrayList<Product> list = new ArrayList<>();
     Scanner s = new Scanner(csv);
     String line = "";
@@ -30,5 +30,6 @@ public class Inventory {
       String[] data = line.split(",");
       list.add(parseRow(data));
     }
+    return list;
   }
 }
