@@ -35,8 +35,10 @@ public class Inventory {
     Scanner s = new Scanner(csv);
     s.nextLine();
     while (s.hasNextLine()) {
+      s.nextLine();
       count++;
     }
     return count;
   }
+
 }
