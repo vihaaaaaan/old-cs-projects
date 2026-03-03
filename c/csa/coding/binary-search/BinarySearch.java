@@ -4,17 +4,15 @@ public class BinarySearch {
     boolean targetFound = false;
     int high = list.length;
     int low = 0;
-    while (!targetFound) {
-      if (high == low) {
-        targetFound = true;
+    while (low<high) {
+      int guess = (((high - low) / 2) + low)
+      if (list[guess]==target) {
+        return guess;
       }
-      if ((((high - low) / 2) + low) == target) {
-        return (((high - low) / 2) + low);
-      }
-      if ((((high - low) / 2) + low) < target) {
-        low = (((high - low) / 2) + low);
-      } else {
-        high = (((high - low) / 2) + low);
+      else if(list[guess] < target){
+        low = guess+1;
+      }else{
+        high=guess;
       }
     }
     return -1;
