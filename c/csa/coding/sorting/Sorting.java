@@ -14,4 +14,17 @@ public class Sorting {
       }
     }
   }
+
+  public void sortStringArray(String[] a) {
+    String hold = "";
+    for (int i = a.length - 1; i >= 0; i--) {
+      for (int j = 0; j < i; j++) {
+        if ((a[j].compareTo(a[j + 1])) > 0) {
+          hold = a[j];
+          a[j] = a[j + 1];
+          a[j + 1] = hold;
+        }
+      }
+    }
+  }
 }
