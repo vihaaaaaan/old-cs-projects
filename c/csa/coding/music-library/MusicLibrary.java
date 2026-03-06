@@ -80,4 +80,13 @@ public class MusicLibrary {
     }
     return b.get(indexPlayedMost);
   }
+
+  public int totalPlaytime() throws IOException {
+    int count = 0;
+    ArrayList<Track> b = tracks();
+    for (int i = 0; i < b.size(); i++) {
+      count += Integer.parseInt(b.get(i).duration());
+    }
+    return count;
+  }
 }
