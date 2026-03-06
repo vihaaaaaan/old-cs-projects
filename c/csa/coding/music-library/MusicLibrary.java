@@ -31,7 +31,14 @@ public class MusicLibrary {
     return list;
   }
 
-  public int trackCount() {
-    return tracks().size;
+  public int trackCount() throws IOException {
+    int count = 0;
+    Scanner s = new Scanner(csv);
+    s.nextLine();
+    while (s.hasNextLine()) {
+      s.nextLine();
+      count++;
+    }
+    return count;
   }
 }
