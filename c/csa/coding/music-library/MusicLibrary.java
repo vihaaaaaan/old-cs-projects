@@ -85,7 +85,7 @@ public class MusicLibrary {
     int count = 0;
     ArrayList<Track> b = tracks();
     for (int i = 0; i < b.size(); i++) {
-      count += Integer.parseInt(b.get(i).duration());
+      count += (b.get(i).duration());
     }
     return count;
   }
