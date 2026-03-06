@@ -117,4 +117,13 @@ public class MusicLibrary {
     }
     return false;
   }
+
+  public int inventoryValue() throws IOException {
+    int count = 0;
+    ArrayList<Product> b = tracks();
+    for (int i = 0; i < b.size(); i++) {
+      count += (b.get(i).plays() * b.get(i).duration());
+    }
+    return count;
+  }
 }
