@@ -96,4 +96,15 @@ public class MusicLibrary {
     int size = b.size();
     return (double) count / size;
   }
+
+  public ArrayList<Track> tracksByArtist(String name) throws IOException {
+    ArrayList<Track> b = tracks();
+    ArrayList<Track> a = new ArrayList<>();
+    for (int i = 0; i < b.size(); i++) {
+      if (b.get(i).artist().equals(name)) {
+        a.add(b.get(i));
+      }
+    }
+    return a;
+  }
 }
