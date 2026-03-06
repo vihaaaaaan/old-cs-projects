@@ -89,4 +89,11 @@ public class MusicLibrary {
     }
     return count;
   }
+
+  public double averageDuration() throws IOException {
+    int count = totalPlaytime();
+    ArrayList<Track> b = tracks();
+    int size = b.size();
+    return (double) count / size;
+  }
 }
