@@ -67,4 +67,17 @@ public class MusicLibrary {
     }
     return b.get(indexPlayedMost);
   }
+
+  public Track longestTitle() throws IOException {
+    int playedMost = 0;
+    int indexPlayedMost = -1;
+    ArrayList<Track> b = tracks();
+    for (int i = 0; i < b.size(); i++) {
+      if (b.get(i).title().length() > playedMost) {
+        playedMost = b.get(i).title().length();
+        indexPlayedMost = i;
+      }
+    }
+    return b.get(indexPlayedMost);
+  }
 }
