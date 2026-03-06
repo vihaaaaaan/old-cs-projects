@@ -118,7 +118,7 @@ public class MusicLibrary {
     return false;
   }
 
-  public int inventoryValue() throws IOException {
+  public int totalListeningTime() throws IOException {
     int count = 0;
     ArrayList<Track> b = tracks();
     for (int i = 0; i < b.size(); i++) {
