@@ -30,4 +30,8 @@ public class MusicLibrary {
     }
     return list;
   }
+
+  public int trackCount() {
+    return tracks().size;
+  }
 }
