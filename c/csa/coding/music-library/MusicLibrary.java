@@ -107,4 +107,14 @@ public class MusicLibrary {
     }
     return a;
   }
+
+  public boolean anyPlaysOver(int a) throws IOException {
+    ArrayList<Track> b = tracks();
+    for (int i = 0; i < b.size(); i++) {
+      if (b.get(i).plays() > a) {
+        return true;
+      }
+    }
+    return false;
+  }
 }
