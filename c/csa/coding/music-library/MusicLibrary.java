@@ -20,4 +20,14 @@ public class MusicLibrary {
     );
     return t;
   }
+
+  public ArrayList<Track> tracks() throws IOException {
+    ArrayList<Track> list = new ArrayList<>();
+    Scanner s = new Scanner(csv);
+    s.nextLine();
+    while (s.hasNextLine()) {
+      list.add(parseRow(s.nextLine().split(",")));
+    }
+    return list;
+  }
 }
