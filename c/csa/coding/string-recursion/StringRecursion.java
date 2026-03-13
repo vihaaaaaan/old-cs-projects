@@ -4,7 +4,7 @@ public class StringRecursion {
     String b = a;
     if (a.isEmpty()) {
       return 0;
-     } else{
+    } else {
       return 1 + length(a.substring(1));
     }
   }
