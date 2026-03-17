@@ -5,5 +5,6 @@
   "count the numbers of time string x is in string s",
   "it counts the number of times string x appears in string s without overlapping completely.",
   "it counts the length of the string",
-  "returns if string x occurs in string s"
+  "returns if string x occurs in string s",
+  "checks if all elements of the array are even"
 ]
