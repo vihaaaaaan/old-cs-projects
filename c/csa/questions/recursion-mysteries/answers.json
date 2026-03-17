@@ -1,5 +1,6 @@
 [
   "adds up all numbers from 1 to n",
   "adds up all the numbers from i to the end of the array.",
-  "it returns a count of how many x's are in the string."
+  "it returns a count of how many x's are in the string.",
+  "count the numbers of time string x is in string s"
 ]
