@@ -3,5 +3,6 @@
   "adds up all the numbers from i to the end of the array.",
   "it returns a count of how many x's are in the string.",
   "count the numbers of time string x is in string s",
-  "it counts the number of times string x appears in string s without overlapping completely."
+  "it counts the number of times string x appears in string s without overlapping completely.",
+  "it counts the length of the string"
 ]
