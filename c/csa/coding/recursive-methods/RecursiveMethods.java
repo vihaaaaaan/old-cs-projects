@@ -17,4 +17,12 @@ public class RecursiveMethods {
       return fibonacci(n - 1) + fibonacci(n - 2);
     }
   }
+
+  public int sumDigits (int n){
+    if(n==0){
+      return 0;
+
+    }
+    return n%10+sumDigits(n/10);
+  }
 }
