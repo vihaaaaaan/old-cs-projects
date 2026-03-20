@@ -12,11 +12,17 @@ public class ListRecursion {
     return new ArrayList<>(list.subList(1, list.size()));
   }
 
-
-public int sum(ArrayList<Integer> list) {
-  if (list.isEmpty()) {
-    return 0;
+  public int sum(ArrayList<Integer> list) {
+    if (list.isEmpty()) {
+      return 0;
+    }
+    return list.get(0) + sum(rest(list));
   }
-  return list.get(0) + sum(rest(list));
-}
+
+  public int product(ArrayList<Integer> list) {
+    if (list.isEmpty()) {
+      return 1;
+    }
+    return list.get(0) * product(rest(list));
+  }
 }
