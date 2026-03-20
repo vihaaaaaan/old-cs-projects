@@ -32,4 +32,12 @@ public class RecursiveMethods {
     }
     return base*power(base, exp-1);
   }
+
+  public int countDigits (int n){
+    if(n<10){
+      return 1;
+
+    }
+    return 1+countDigits(n/10);
+  }
 }
