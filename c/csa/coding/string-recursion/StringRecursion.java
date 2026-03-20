@@ -10,7 +10,7 @@ public class StringRecursion {
   }
 
   public int countXs(String a) {
-    if (!a.countains("x")) {
+    if (!a.contains("x")) {
       return 0;
     }
     int count = 0;
