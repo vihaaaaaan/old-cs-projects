@@ -25,4 +25,14 @@ public class ListRecursion {
     }
     return list.get(0) * product(rest(list));
   }
+
+  public boolean allEven(ArrayList<Integer> list) {
+    if (list.isEmpty()) {
+      return true;
+    }
+    if (list.get(0) % 2 != 0) {
+      return false;
+    }
+    return allEven(rest(list));
+  }
 }
