@@ -35,4 +35,14 @@ public class ListRecursion {
     }
     return allEven(rest(list));
   }
+
+  public boolean someEven(ArrayList<Integer> list) {
+    if (list.isEmpty()) {
+      return false;
+    }
+    if (list.get(0) % 2 == 0) {
+      return true;
+    }
+    return someEven(rest(list));
+  }
 }
