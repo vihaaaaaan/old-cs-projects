@@ -3,5 +3,8 @@
   "It abstracts over all the possible values the variable could take on",
   "Writing a main method that calls other methods",
   "Data abstraction",
-  "Procedural abstraction"
+  "Procedural abstraction",
+  [
+    "Reducing the complexity of individual methods"
+  ]
 ]
