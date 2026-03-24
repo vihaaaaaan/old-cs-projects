@@ -8,5 +8,6 @@
     "Reducing the complexity of individual methods",
     "Making code easier to maintain and change",
     "Avoiding repetition of code"
-  ]
+  ],
+  "Student, Course, Teacher, Assignment"
 ]
