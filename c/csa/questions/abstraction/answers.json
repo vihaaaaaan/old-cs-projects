@@ -11,5 +11,6 @@
   ],
   "Student, Course, Teacher, Assignment",
   "- indicates a private member and + indicates a public member",
-  "Code that calls the method does not need to change because of procedural abstraction"
+  "Code that calls the method does not need to change because of procedural abstraction",
+  "Adding 1 to Integer.MAX_VALUE produces a negative number instead of a larger positive number"
 ]
