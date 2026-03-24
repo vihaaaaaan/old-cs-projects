@@ -9,5 +9,6 @@
     "Making code easier to maintain and change",
     "Avoiding repetition of code"
   ],
-  "Student, Course, Teacher, Assignment"
+  "Student, Course, Teacher, Assignment",
+  "- indicates a private member and + indicates a public member"
 ]
