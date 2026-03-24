@@ -2,5 +2,6 @@
   "Reducing complexity by focusing on the main idea and hiding irrelevant details",
   "It abstracts over all the possible values the variable could take on",
   "Writing a main method that calls other methods",
-  "Data abstraction"
+  "Data abstraction",
+  "Procedural abstraction"
 ]
