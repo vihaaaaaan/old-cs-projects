@@ -10,5 +10,6 @@
     "Avoiding repetition of code"
   ],
   "Student, Course, Teacher, Assignment",
-  "- indicates a private member and + indicates a public member"
+  "- indicates a private member and + indicates a public member",
+  "Code that calls the method does not need to change because of procedural abstraction"
 ]
