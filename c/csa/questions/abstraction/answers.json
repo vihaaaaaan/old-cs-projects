@@ -1,4 +1,5 @@
 [
   "Reducing complexity by focusing on the main idea and hiding irrelevant details",
-  "It abstracts over all the possible values the variable could take on"
+  "It abstracts over all the possible values the variable could take on",
+  "Writing a main method that calls other methods"
 ]
