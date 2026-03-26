@@ -1,6 +1,6 @@
 import com.gigamonkeys.bhs.graphics.ImageGenerator;
 import java.awt.Color;
-import java.awt.Graphics;
+import java.awt.Graphics2D;
 import java.awt.Polygon;
 
 public class Flag implements ImageGenerator {
@@ -9,11 +9,11 @@ public class Flag implements ImageGenerator {
   private static final Color WHITE = Color.WHITE;
   private static final Color BLUE = new Color(10, 49, 97);
 
-  public void drawFlag(Graphics g, int width, int height) {
+  public void drawFlag(Graphics2D g, int width, int height) {
     flagOutline(g, width, height);
   }
 
-  public void flagOutline(Graphics g, int width, int height) {
+  public void flagOutline(Graphics2D g, int width, int height) {
     g.setColor(RED);
     int hoist = 0;
     int fly = 0;
@@ -31,14 +31,14 @@ public class Flag implements ImageGenerator {
     union(g, x, y, fly, hoist);
   }
 
-  public void stripes(Graphics g, int x, int y, int fly, int hoist) {
+  public void stripes(Graphics2D g, int x, int y, int fly, int hoist) {
     for (int i = 1; i < 13; i += 2) {
       g.setColor(WHITE);
       g.fillRect(x, y + ((hoist / 13) * i), fly, hoist / 13);
     }
   }
 
-  public void union(Graphics g, int x, int y, int fly, int hoist) {
+  public void union(Graphics2D g, int x, int y, int fly, int hoist) {
     g.setColor(BLUE);
     int unionFly = (int) (fly * (2.0 / 5));
     int unionHoist = ((hoist / 13) * 7);
@@ -47,7 +47,7 @@ public class Flag implements ImageGenerator {
   }
 
   public void drawStars(
-    Graphics g,
+    Graphics2D g,
     int unionFly,
     int unionHoist,
     int x,
@@ -99,17 +99,17 @@ public class Flag implements ImageGenerator {
    * Draw a five pointed star of Color c with its center at the coordinates x, y
    * and with a diameter of d.
    */
-  private void drawStar(Graphics g, Color c, int x, int y, int d) {
+  private void drawStar(Graphics2D g, Color c, int x, int y, int d) {
     g.setColor(c);
     g.fillPolygon(makeStar(x, y, d));
   }
 
   /*
-   * This is the entry point invoked by the graphics framework to create your
+   * This is the entry point invoked by the Graphics2D framework to create your
    * image. You don't need to touch it as it already fills in the grey
    * background and then calls the drawFlag method that you will implement.
    */
-  public void draw(Graphics g, int width, int height) {
+  public void draw(Graphics2D g, int width, int height) {
     drawBackground(g, width, height);
     drawFlag(g, width, height);
   }
@@ -117,7 +117,7 @@ public class Flag implements ImageGenerator {
   /*
    * Fills in the background with gray.
    */
-  private void drawBackground(Graphics g, int width, int height) {
+  private void drawBackground(Graphics2D g, int width, int height) {
     g.setColor(Color.GRAY);
     g.fillRect(0, 0, width, height);
   }
