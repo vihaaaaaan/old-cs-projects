@@ -4,6 +4,9 @@ public class SeatingSwap {
 
   public void swapStudents(Student[][] ary) {
     int[] nums = new int[(ary.length * ary[0].length) / 2];
+    for (int d = 0; d < nums.length; d++) {
+      nums[d] = -1;
+    }
     int b = 0;
     int pairNumber = 0;
     for (int i = 0; i < ary.length; i++) {
