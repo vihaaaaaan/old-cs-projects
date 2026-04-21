@@ -13,7 +13,8 @@ public class SeatingSwap {
           for (int c = 0; c < ary.length; c++) {
             if (
               ary[r][c].getPairNumber() == pairNumber &&
-              (!alreadyFound(nums, ary[r][c].getPairNumber()))
+              (!alreadyFound(nums, ary[r][c].getPairNumber())) &&
+              (ary[r][c] != ary[i][j])
             ) {
               swap(ary, i, j, r, c);
               nums[b] = ary[r][c].getPairNumber();
