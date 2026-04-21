@@ -8,15 +8,15 @@ public class SeatingSwap {
     int pairNumber = 0;
     for (int i = 0; i < ary.length; i++) {
       for (int j = 0; j < ary[i].length; j++) {
-        pairNumber = ary[i][j].getPairNumber;
+        pairNumber = ary[i][j].getPairNumber();
         for (int r = i; r < ary.legnth; r++) {
           for (int c = j; c < ary.length; c++) {
             if (
-              ary[r][c].getPairNumber == pairNumber &&
-              (!alreadyFound(nums, ary[r][c].getPairNumber))
+              ary[r][c].getPairNumber() == pairNumber &&
+              (!alreadyFound(nums, ary[r][c].getPairNumber()))
             ) {
               swap(ary, i, j, r, c);
-              nums[b] = ary[r][c].getPairNumber;
+              nums[b] = ary[r][c].getPairNumber();
               b++;
             }
           }
