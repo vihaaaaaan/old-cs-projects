@@ -1,5 +1,37 @@
 import com.gigamonkeys.bhs.assignments.reference.Student;
 
 public class SeatingSwap {
+  public void swapStudents(Student [][] ary){
+    int[] nums = new int[ary.length*ary[0].length/2]
+    int b = 0;
+    int pairNumber = 0;
+    for (int i = 0 ; i<ary.length; i++){
+      for(int j=0; j<ary[i].length; j++){
+        pairNumber=ary[i][j].getPairNumber
+        for(int r= i ; r<ary.legnth; r++){
+          for(int c = j; c<ary.length; c++){
+            if(ary[r][c].getPairNumber == pairNumber&&(!alreadyFound(nums,ary[r][c].getPairNumber ))){
+              swap(ary, i, j, r, c);
+              nums[b]=ary[r][c].getPairNumber;
+              b++;
+            }
+          }
+        }
 
+      }
+    }
+  }
+  public boolean alreadyFound(int[] nums, int target){
+    for(int i = 0; i<nums.length; i++){
+      if(nums[i]==target){
+        return true;
+      }
+    }
+    return false;
+  }
+  public void swap (Student [][] ary, int r, int c, int r1, int c1){
+    Student temp = ary[r][c];
+    ary[r][c]=ary[r1][c1];
+    ary[r1][c1]=temp;
+  }
 }
