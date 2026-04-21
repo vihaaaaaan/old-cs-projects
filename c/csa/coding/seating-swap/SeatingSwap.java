@@ -9,8 +9,8 @@ public class SeatingSwap {
     for (int i = 0; i < ary.length; i++) {
       for (int j = 0; j < ary[i].length; j++) {
         pairNumber = ary[i][j].getPairNumber();
-        for (int r = i; r < ary.length; r++) {
-          for (int c = j; c < ary.length; c++) {
+        for (int r = 0; r < ary.length; r++) {
+          for (int c = 0; c < ary.length; c++) {
             if (
               ary[r][c].getPairNumber() == pairNumber &&
               (!alreadyFound(nums, ary[r][c].getPairNumber()))
