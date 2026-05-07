@@ -6,5 +6,6 @@
   "String result = \"\";\nfor(String word: words){\n  result += word;\n}\n\n\n\n\n\n",
   "double total = 0;\nfor(double temp: temps){\n  total+= temp;\n}\ndouble avg = total/temps.length;\n\n\n\n\n\n",
   "boolean found = false;\nfor(String item: items){\n  if(item.equals(target)){\n    found=true;\n  }\n}\n\n\n\n\n\n",
-  "for(Dog dog: dogs){\n  dog.feed();\n}\n\n\n\n\n\n"
+  "for(Dog dog: dogs){\n  dog.feed();\n}\n\n\n\n\n\n",
+  "\n\n\n\n\n\n"
 ]
