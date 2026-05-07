@@ -4,5 +4,6 @@
   "int count = 0;\nfor(String word: words){\n  if(word.length()>5){\n    count++;\n  }\n}\n\n\n\n\n\n",
   "double max = scores[0];\nfor(double score: scores){\n  if(score>max){\n    max=score;\n  }\n}\n\n\n\n\n\n",
   "String result = \"\";\nfor(String word: words){\n  result += word;\n}\n\n\n\n\n\n",
-  "double total = 0;\nfor(double temp: temps){\n  total+= temp;\n}\ndouble avg = total/temps.length;\n\n\n\n\n\n"
+  "double total = 0;\nfor(double temp: temps){\n  total+= temp;\n}\ndouble avg = total/temps.length;\n\n\n\n\n\n",
+  "boolean found = false;\nfor(String item: items){\n  if(item.equals(target)){\n    found=true;\n  }\n}\n\n\n\n\n\n"
 ]
