@@ -1,3 +1,4 @@
 [
-  "\nint sum = 0;\nfor(int val: nums){\n  sum+=val;\n}\n\n\n\n\n"
+  "\nint sum = 0;\nfor(int val: nums){\n  sum+=val;\n}\n\n\n\n\n",
+  "for(String name: names){\n  System.out.println(name);\n}\n\n\n\n\n\n"
 ]
