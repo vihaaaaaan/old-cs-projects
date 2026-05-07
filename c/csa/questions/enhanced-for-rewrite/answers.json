@@ -2,5 +2,6 @@
   "\nint sum = 0;\nfor(int val: nums){\n  sum+=val;\n}\n\n\n\n\n",
   "for(String name: names){\n  System.out.println(name);\n}\n\n\n\n\n\n",
   "int count = 0;\nfor(String word: words){\n  if(word.length()>5){\n    count++;\n  }\n}\n\n\n\n\n\n",
-  "double max = scores[0];\nfor(double score: scores){\n  if(score>max){\n    max=score;\n  }\n}\n\n\n\n\n\n"
+  "double max = scores[0];\nfor(double score: scores){\n  if(score>max){\n    max=score;\n  }\n}\n\n\n\n\n\n",
+  "String result = \"\";\nfor(String word: words){\n  result += word;\n}\n\n\n\n\n\n"
 ]
