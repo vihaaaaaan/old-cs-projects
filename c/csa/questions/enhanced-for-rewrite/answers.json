@@ -8,5 +8,5 @@
   "boolean found = false;\nfor(String item: items){\n  if(item.equals(target)){\n    found=true;\n  }\n}\n\n\n\n\n\n",
   "for(Dog dog: dogs){\n  dog.feed();\n}\n\n\n\n\n\n",
   "ArrayList<String> copy = new ArrayList<>();\nfor(String val: source){\n  copy.add(val);\n}\n\n\n\n\n\n",
-  "\n\n\n\n\n\n"
+  "int total = 0;\nfor(String word: words){\n  total+=word.length();\n}\n\n\n\n\n\n"
 ]
