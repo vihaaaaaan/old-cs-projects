@@ -10,7 +10,11 @@ public class Biker {
         location = start;
     }
 
-    public Campsite location() {
+    public String getLocationName() {
+        return location.getDescription();
+    }
+
+    public Campsite getLocation() {
         return location;
     }
 
@@ -18,19 +22,28 @@ public class Biker {
         meals.add(new Food(name));
     }
 
+    public int getNumMeals() {
+        return meals.size();
+    }
+
     public String takeMeal() {
         String a = "";
-        if (meals.size() < 1) {
-            return "No more meals, Game Over";
+        int b = (int) (Math.random() * 2);
+        if (b == 0) {
+            if (meals.size() < 1) {
+                return "No more meals, Game Over";
+            } else {
+                a = meals.get(meals.size() - 1).getName();
+                meals.remove(meals.size() - 1);
+                return "The"+ this.getLocation().getAnimal().getName() +" ate your " + a + ".";
+            }
         } else {
-            a = meals.get(meals.size() - 1).getName();
-            meals.remove(meals.size() - 1);
-            return "The animal ate your " + a + ".";
+            return "No animals took your food!";
         }
     }
 
     public void bikeTo(Campsite location) {
         this.location = location;
-        System.out.println(location.getDescription());
     }
+
 }

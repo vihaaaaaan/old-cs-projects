@@ -9,7 +9,7 @@ public class Campsite {
 
     public Campsite(String description, Animal animal) {
         this.description = description;
-        this.animal=animal;
+        this.animal = animal;
     }
 
     public void addRoute(String direction, Campsite campsite) {
@@ -20,17 +20,29 @@ public class Campsite {
         return description;
     }
 
-    public Animal getAnimal(){
+    public String getRoutes() {
+        String a = "";
+        for (int i = 0; i < routes.size(); i++) {
+            a += " To the " + routes.get(i).direction() + " is " + routes.get(i).campsite().getDescription() + ".";
+        }
+        return a;
+    }
+
+    public int getNumRoutes() {
+        return routes.size();
+    }
+
+    public Animal getAnimal() {
         return animal;
     }
 
     public Campsite inDirection(String direction) {
-    for (Route d: routes) {
-      if (d.direction().equals(direction)) {
-        return d.campsite();
-      }
+        for (Route d : routes) {
+            if (d.direction().equals(direction)) {
+                return d.campsite();
+            }
+        }
+        return null;
     }
-    return null;
-  }
 
 }
