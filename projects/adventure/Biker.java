@@ -29,13 +29,18 @@ public class Biker {
     public String takeMeal() {
         String a = "";
         int b = (int) (Math.random() * 2);
-        if (b == 0) {
-            if (meals.size() < 1) {
-                return "No more meals, Game Over";
+        if (b == 1) {
+            if (meals.size() - this.getLocation().getAnimal().getMealsEaten() < 1) {
+                return "The "+this.getLocation().getAnimal().getName()+" took the rest of your food. No more meals left, Game Over";
             } else {
                 a = meals.get(meals.size() - 1).getName();
                 meals.remove(meals.size() - 1);
-                return "The"+ this.getLocation().getAnimal().getName() +" ate your " + a + ".";
+                for (int i = 1; i < this.getLocation().getAnimal().getMealsEaten(); i++) {
+                    a += " and " + meals.get(meals.size() - 1).getName();
+                    meals.remove(meals.size() - 1);
+
+                }
+                return "The " + this.getLocation().getAnimal().getName() + " ate your " + a + ".";
             }
         } else {
             return "No animals took your food!";

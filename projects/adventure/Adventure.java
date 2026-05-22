@@ -36,6 +36,8 @@ public class Adventure {
 
         Scanner input = new Scanner(System.in);
 
+        String a = "";
+
         while (!gameOver) {
             System.out.println("You are at " + biker.getLocationName() + ". You have " + biker.getNumMeals() + " meals left.");
             System.out.println(biker.getLocation().getRoutes());
@@ -45,8 +47,12 @@ public class Adventure {
                 Campsite next = biker.getLocation().inDirection(direction);
                 if (next != null) {
                     biker.bikeTo(next);
-                    biker.takeMeal();
-                    //finish this
+                    a = biker.takeMeal();
+                    if(a.substring(a.length()-4).equals("Over")){
+                        System.out.println(a);
+                        break;
+                    }
+                    System.out.println(a);
                 } else {
                     System.out.println("No campsite to the " + direction);
                 }
