@@ -41,6 +41,8 @@ public class Adventure {
         while (!gameOver) {
             System.out.println("You are at " + biker.getLocationName() + ". You have " + biker.getNumMeals() + " meals left.");
             System.out.println(biker.getLocation().getRoutes());
+            System.out.println("To move locations type go and then the direction of the camp you want to go.");
+            System.out.print("> ");
             String command = input.nextLine();
             if (command.toLowerCase().startsWith("go")) {
                 String direction = command.substring(command.indexOf(" ") + 1);
@@ -48,11 +50,26 @@ public class Adventure {
                 if (next != null) {
                     biker.bikeTo(next);
                     a = biker.takeMeal();
-                    if(a.substring(a.length()-4).equals("Over")){
+                    if (a.substring(a.length() - 4).equals("Over")) {
                         System.out.println(a);
                         break;
                     }
                     System.out.println(a);
+                    if (!(a.equals("No animals took your food!"))) {
+                        //code the possibility of you dying from the animal;
+                        System.out.println("You have " + biker.getNumMeals() + " meals left.");
+                        System.out.println("Do you want to try to get your food back?");
+                        System.out.println("Type yes or no");
+                        System.out.print("> ");
+                        command = input.nextLine();
+                        if (command.equals("yes")) {
+                            a = biker.snatchBack();
+                            System.out.println(a);
+                            if(a.substring(a.length()-1).equals("(")){
+                                break;
+                            }
+                        }
+                    }
                 } else {
                     System.out.println("No campsite to the " + direction);
                 }
