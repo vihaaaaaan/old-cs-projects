@@ -12,6 +12,10 @@ public class Campsite {
         this.animal = animal;
     }
 
+    public Campsite(String description) {
+        this.description = description;
+    }
+
     public void addRoute(String direction, Campsite campsite) {
         routes.add(new Route(direction, campsite));
     }

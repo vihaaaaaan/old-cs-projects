@@ -4,15 +4,32 @@ import java.util.*;
 public class Adventure {
 
     public static void main(String[] args) {
+        int nights = 0;
+
+        //fix double print when die
+
         Animal fox = new Animal("fox", 2);
         Animal bear = new Animal("bear", 3);
         Animal squirrel = new Animal("squirrel", 1);
         Animal bird = new Animal("bird", 1);
+        Animal raccoon = new Animal("raccoon", 2);
+        Animal chipmunk = new Animal("chipmunk", 1);
+        Animal bobcat = new Animal("bobcat", 2);
+        Animal snake = new Animal("snake", 1);
 
         Campsite pointReyes = new Campsite("Point Reyes Coast Camp", bird);
         Campsite samuelP = new Campsite("Samuel P. Taylor Camp", bear);
         Campsite portola = new Campsite("Portola camp", squirrel);
         Campsite china = new Campsite("China camp", fox);
+        Campsite pantoll = new Campsite("Pantoll Mt. Tam Camp");
+        Campsite francis = new Campsite("Francis Beach Camp", chipmunk);
+        Campsite haypress = new Campsite("Haypress Camp", raccoon);
+        Campsite chabot = new Campsite("Chabot Camp");
+        Campsite olema = new Campsite("Olema Camp", snake);
+        Campsite castle = new Campsite("Castle Rock Camp", bobcat);
+        Campsite moon = new Campsite("Half Moon Bay Camp");
+        Campsite creekside = new Campsite("Creek Side Camp");
+        Campsite oak = new Campsite("Live Oak Camp");
 
         pointReyes.addRoute("north", samuelP);
         samuelP.addRoute("south", pointReyes);
@@ -22,6 +39,33 @@ public class Adventure {
 
         pointReyes.addRoute("west", china);
         china.addRoute("east", pointReyes);
+
+        samuelP.addRoute("west", pantoll);
+        pantoll.addRoute("east", samuelP);
+
+        samuelP.addRoute("north", francis);
+        francis.addRoute("south", samuelP);
+
+        portola.addRoute("east", haypress);
+        haypress.addRoute("west", portola);
+
+        portola.addRoute("north", chabot);
+        chabot.addRoute("south", portola);
+
+        china.addRoute("west", olema);
+        olema.addRoute("east", china);
+
+        china.addRoute("north", castle);
+        castle.addRoute("south", china);
+
+        olema.addRoute("west", moon);
+        moon.addRoute("east", olema);
+
+        castle.addRoute("north", oak);
+        oak.addRoute("south", castle);
+
+        chabot.addRoute("north", creekside);
+        creekside.addRoute("south", chabot);
 
         Biker biker = new Biker(pointReyes);
 
@@ -49,9 +93,10 @@ public class Adventure {
                 Campsite next = biker.getLocation().inDirection(direction);
                 if (next != null) {
                     biker.bikeTo(next);
+                    nights++;
                     a = biker.takeMeal();
                     if (a.substring(a.length() - 4).equals("Over")) {
-                        System.out.println(a);
+                        System.out.println(a + " You survived " + nights + " nights.");
                         break;
                     }
                     System.out.println(a);
@@ -65,7 +110,8 @@ public class Adventure {
                         if (command.equals("yes")) {
                             a = biker.snatchBack();
                             System.out.println(a);
-                            if(a.substring(a.length()-1).equals("(")){
+                            if (a.substring(a.length() - 1).equals("(")) {
+                                System.out.println(a + " You survived " + nights + " nights.");
                                 break;
                             }
                         }

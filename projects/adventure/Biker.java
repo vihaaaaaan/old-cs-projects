@@ -29,18 +29,23 @@ public class Biker {
     public String takeMeal() {
         String a = "";
         int b = (int) (Math.random() * 2);
-        if (b == 1) {
-            if (meals.size() - this.getLocation().getAnimal().getMealsEaten() < 1) {
-                return "The " + this.getLocation().getAnimal().getName() + " took the rest of your food. No more meals left, Game Over";
-            } else {
-                a = meals.get(meals.size() - 1).getName();
-                meals.remove(meals.size() - 1);
-                for (int i = 1; i < this.getLocation().getAnimal().getMealsEaten(); i++) {
-                    a += " and " + meals.get(meals.size() - 1).getName();
+        Animal animal = this.getLocation().getAnimal();
+        if (animal != null) {
+            if (b == 1) {
+                if (meals.size() - animal.getMealsEaten() < 1) {
+                    return "The " + animal.getName() + " took the rest of your food. No more meals left, Game Over";
+                } else {
+                    a = meals.get(meals.size() - 1).getName();
                     meals.remove(meals.size() - 1);
+                    for (int i = 1; i < animal.getMealsEaten(); i++) {
+                        a += " and " + meals.get(meals.size() - 1).getName();
+                        meals.remove(meals.size() - 1);
 
+                    }
+                    return "The " + animal.getName() + " ate your " + a + ".";
                 }
-                return "The " + this.getLocation().getAnimal().getName() + " ate your " + a + ".";
+            } else {
+                return "No animals took your food!";
             }
         } else {
             return "No animals took your food!";
@@ -48,17 +53,18 @@ public class Biker {
     }
 
     public String snatchBack() {
+        Animal animal = this.getLocation().getAnimal();
         String a = "";
         Food[] ogMeals = {new Food("chili"), new Food("pasta"), new Food("chicken"), new Food("oatmeal"), new Food("salami"), new Food("soup")};
         int b = (int) (Math.random() * 2);
-        int c = (int)(Math.random()*5);
-        if(c==0){
-            return "While trying to get your food back the "+this.getLocation().getAnimal().getName()+" attacked and killed you. Game Over :(";
+        int c = (int) (Math.random() * 2);
+        if (c == 0) {
+            return "While trying to get your food back the " + animal.getName() + " attacked and killed you. Game Over :(";
         }
         if (b == 0) {
             a = ogMeals[ogMeals.length - 1].getName();
             meals.add(ogMeals[ogMeals.length - 1]);
-            for (int i = ogMeals.length - 2; i >= ogMeals.length - (this.getLocation().getAnimal().getMealsEaten()); i--) {
+            for (int i = ogMeals.length - 2; i >= ogMeals.length - (animal.getMealsEaten()); i--) {
                 a += " and " + ogMeals[i].getName();
                 meals.add(ogMeals[i]);
             }
