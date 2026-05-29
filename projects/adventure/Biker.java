@@ -57,7 +57,7 @@ public class Biker {
         String a = "";
         Food[] ogMeals = {new Food("chili"), new Food("pasta"), new Food("chicken"), new Food("oatmeal"), new Food("salami"), new Food("soup")};
         int b = (int) (Math.random() * 2);
-        int c = (int) (Math.random() * 2);
+        int c = (int) (Math.random() * animal.getChanceDeath());
         if (c == 0) {
             return "While trying to get your food back the " + animal.getName() + " attacked and killed you. Game Over :(";
         }

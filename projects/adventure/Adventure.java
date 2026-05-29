@@ -6,16 +6,14 @@ public class Adventure {
     public static void main(String[] args) {
         int nights = 0;
 
-        //fix double print when die
-
-        Animal fox = new Animal("fox", 2);
-        Animal bear = new Animal("bear", 3);
-        Animal squirrel = new Animal("squirrel", 1);
-        Animal bird = new Animal("bird", 1);
-        Animal raccoon = new Animal("raccoon", 2);
-        Animal chipmunk = new Animal("chipmunk", 1);
-        Animal bobcat = new Animal("bobcat", 2);
-        Animal snake = new Animal("snake", 1);
+        Animal fox = new Animal("fox", 2, 3);
+        Animal bear = new Animal("bear", 3, 2);
+        Animal squirrel = new Animal("squirrel", 1, 8);
+        Animal bird = new Animal("bird", 1, 6);
+        Animal raccoon = new Animal("raccoon", 2, 4);
+        Animal chipmunk = new Animal("chipmunk", 1, 10);
+        Animal bobcat = new Animal("bobcat", 2, 4);
+        Animal snake = new Animal("snake", 1, 3);
 
         Campsite pointReyes = new Campsite("Point Reyes Coast Camp", bird);
         Campsite samuelP = new Campsite("Samuel P. Taylor Camp", bear);
@@ -96,7 +94,7 @@ public class Adventure {
                     nights++;
                     a = biker.takeMeal();
                     if (a.substring(a.length() - 4).equals("Over")) {
-                        System.out.println(a + " You survived " + nights + " nights.");
+                        System.out.println(a + ". You survived " + nights + " nights.");
                         break;
                     }
                     System.out.println(a);
@@ -111,7 +109,7 @@ public class Adventure {
                             a = biker.snatchBack();
                             System.out.println(a);
                             if (a.substring(a.length() - 1).equals("(")) {
-                                System.out.println(a + " You survived " + nights + " nights.");
+                                System.out.println("You survived " + nights + " nights.");
                                 break;
                             }
                         }
