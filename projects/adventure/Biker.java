@@ -5,9 +5,14 @@ public class Biker {
 
     private Campsite location;
     private ArrayList<Food> meals = new ArrayList<>();
+    private int hit = 100;
 
     public Biker(Campsite start) {
         location = start;
+    }
+
+    public int getHit() {
+        return hit;
     }
 
     public String getLocationName() {
@@ -55,11 +60,19 @@ public class Biker {
     public String snatchBack() {
         Animal animal = this.getLocation().getAnimal();
         String a = "";
-        Food[] ogMeals = {new Food("chili"), new Food("pasta"), new Food("chicken"), new Food("oatmeal"), new Food("salami"), new Food("soup")};
+        Food[] ogMeals = { new Food("chili"), new Food("pasta"), new Food("chicken"), new Food("oatmeal"),
+                new Food("salami"), new Food("soup") };
         int b = (int) (Math.random() * 2);
         int c = (int) (Math.random() * animal.getChanceDeath());
         if (c == 0) {
-            return "While trying to get your food back the " + animal.getName() + " attacked and killed you. Game Over :(";
+            if (hit - animal.getDamage() > 1) {
+                hit -= animal.getDamage();
+                return "While trying to get your food back the " + animal.getName()
+                        + " attacked you and you lost health. It took " + animal.getDamage() + " hitpoints.";
+            } else {
+                return "While trying to get your food back the " + animal.getName()
+                        + " attacked and killed you. Game Over :(";
+            }
         }
         if (b == 0) {
             a = ogMeals[ogMeals.length - 1].getName();

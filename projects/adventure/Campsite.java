@@ -27,7 +27,7 @@ public class Campsite {
     public String getRoutes() {
         String a = "";
         for (int i = 0; i < routes.size(); i++) {
-            a += " To the " + routes.get(i).direction() + " is " + routes.get(i).campsite().getDescription() + ".";
+            a += "To the " + routes.get(i).direction() + " is " + routes.get(i).campsite().getDescription() + ".";
         }
         return a;
     }

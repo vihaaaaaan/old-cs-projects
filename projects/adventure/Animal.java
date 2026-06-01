@@ -4,11 +4,13 @@ public class Animal {
     private String name;
     private int mealsEaten;
     private int chanceDeath;
+    private int damage;
 
-    public Animal(String name, int mealsEaten, int chanceDeath) {
+    public Animal(String name, int mealsEaten, int chanceDeath, int damage) {
         this.name = name;
         this.mealsEaten = mealsEaten;
-        this.chanceDeath=chanceDeath;
+        this.chanceDeath = chanceDeath;
+        this.damage = damage;
     }
 
     public String getName() {
@@ -19,8 +21,12 @@ public class Animal {
         return mealsEaten;
     }
 
-    public int getChanceDeath(){
+    public int getChanceDeath() {
         return chanceDeath;
+    }
+
+    public int getDamage() {
+        return damage;
     }
 
 }

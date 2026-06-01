@@ -6,14 +6,14 @@ public class Adventure {
     public static void main(String[] args) {
         int nights = 0;
 
-        Animal fox = new Animal("fox", 2, 3);
-        Animal bear = new Animal("bear", 3, 2);
-        Animal squirrel = new Animal("squirrel", 1, 8);
-        Animal bird = new Animal("bird", 1, 6);
-        Animal raccoon = new Animal("raccoon", 2, 4);
-        Animal chipmunk = new Animal("chipmunk", 1, 10);
-        Animal bobcat = new Animal("bobcat", 2, 4);
-        Animal snake = new Animal("snake", 1, 3);
+        Animal fox = new Animal("fox", 2, 3, 60);
+        Animal bear = new Animal("bear", 3, 2, 90);
+        Animal squirrel = new Animal("squirrel", 1, 8, 10);
+        Animal bird = new Animal("bird", 1, 6, 15);
+        Animal raccoon = new Animal("raccoon", 2, 4, 35);
+        Animal chipmunk = new Animal("chipmunk", 1, 10, 8);
+        Animal bobcat = new Animal("bobcat", 2, 4, 35);
+        Animal snake = new Animal("snake", 1, 3, 70);
 
         Campsite pointReyes = new Campsite("Point Reyes Coast Camp", bird);
         Campsite samuelP = new Campsite("Samuel P. Taylor Camp", bear);
@@ -81,9 +81,16 @@ public class Adventure {
         String a = "";
 
         while (!gameOver) {
-            System.out.println("You are at " + biker.getLocationName() + ". You have " + biker.getNumMeals() + " meals left.");
+            if (nights == 30) {
+                System.out.println("Congradulations!, You survived 30 nights! Game Over");
+                break;
+            }
+            System.out.println(
+                    "You are at " + biker.getLocationName() + ". You have " + biker.getNumMeals() + " meals left.");
             System.out.println(biker.getLocation().getRoutes());
             System.out.println("To move locations type go and then the direction of the camp you want to go.");
+            System.out.println("You have " + biker.getHit() + " hitpoints.");
+            System.out.println("Your goal is to survive 30 nights. So far you have survived " + nights + " nights.");
             System.out.print("> ");
             String command = input.nextLine();
             if (command.toLowerCase().startsWith("go")) {
@@ -99,7 +106,6 @@ public class Adventure {
                     }
                     System.out.println(a);
                     if (!(a.equals("No animals took your food!"))) {
-                        //code the possibility of you dying from the animal;
                         System.out.println("You have " + biker.getNumMeals() + " meals left.");
                         System.out.println("Do you want to try to get your food back?");
                         System.out.println("Type yes or no");
