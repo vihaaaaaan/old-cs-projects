@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>D1 Mines</title>
+    <style>body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Helvetica;
+  height: 100vh;
+  width: 100vw;
+}
+
+#instructions {
+  text-wrap: wrap;
+  font-weight: bold;
+  width: 38vw;
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-family: Helvetica;
+  margin-bottom: 0em;
+}
+
+#board {
+  /* Use display: grid to get the grid layout */
+  display: grid;
+
+  /* Give the width a particular size */
+  width: min(700px, 60vmin);
+
+  /* And a particular height so it will be square. */
+  height: min(700px, 60vmin);
+
+  /* Gap between the grid cells. */
+  gap: 8px;
+
+  /* Three columns each taking up an even fraction of the space. */
+  grid-template-columns: repeat(5, 1fr);
+
+  /* Likewise for the rows. */
+  grid-template-rows: repeat(5, 1fr);
+
+  background: rgb(0, 0, 0);
+  border: solid 5mm rgb(0, 0, 0);
+}
+
+#board > div {
+  background: rgb(202, 175, 22);
+  display: flex;
+  font-size: 45px;
+  justify-content: center;
+  align-items: center;
+  border: 2mm ridge rgb(188, 131, 31);
+}
+
+#moneyLabel {
+  padding: 0.5em;
+}
+
+#counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+  padding-right: 2em;
+  padding-bottom: 0em;
+}
+
+#wager {
+  display: block;
+  font: 1rem "Fira Sans", sans-serif;
+}
+
+#wagerLabel {
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+}
+
+#bet {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 2em;
+}
+
+#counters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#multiplier {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+  padding-top: 0em;
+  padding-right: 2em;
+}
+
+#multCash {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#cashOut {
+  font-family: Helvetica;
+  padding-left: 2em;
+    font-size: 1rem;
+  text-align: center;
+  color: #f71b1b;
+  text-shadow: 1px 1px 1px #000;
+    height: 50px;
+  width: 200px;
+    font-weight: bold;
+}
+</style>
+    <script type="module">// Write your code here.
+
+let clicked = [];
+const mines = [];
+let mult = 1;
+let wage = 0;
+let mon = 500;
+document.querySelector("#wager").value = 0;
+const board = document.querySelector("#board");
+const money = document.querySelector("#money");
+const multi = document.querySelector("#multi");
+
+const reset = (mines) => {
+  for (let r = 0; r < 5; r++) {
+    for (let c = 0; c < 5; c++) {
+      mines[r][c].cell.innerText = "🚪";
+      mines[r][c].mark = "";
+    }
+  }
+  placeMines(5);
+};
+
+document.querySelector("#wager").onchange = (e) => {
+  if (e.target.value > mon) {
+    e.target.value;
+  } else {
+    wage = e.target.value;
+    mon -= wage;
+    money.innerText = mon;
+    console.log(wage);
+  }
+};
+
+const cash = () => {
+  if (wage !== 0) {
+    mon = mon + wage * mult;
+    money.innerText = mon;
+    document.querySelector("#wager").value = 0;
+    wage = 0;
+    mult = 1;
+    multi.innerText = 1;
+    reset(mines);
+    clicked = [];
+  }
+};
+
+document.querySelector("#cashOut").onclick = cash;
+
+const checkClick = (tile) => {
+  for (let i = 0; i < clicked.length; i++) {
+    if (tile === clicked[i]) {
+      return false;
+    }
+  }
+  return true;
+};
+
+for (let r = 0; r < 5; r++) {
+  mines.push([]);
+  for (let c = 0; c < 5; c++) {
+    const tile = { cell: document.createElement("div"), mark: "", r, c };
+    mines[r].push(tile);
+    board.append(tile.cell);
+    tile.cell.innerText = "🚪";
+    tile.cell.onclick = (e) => {
+      if (checkClick(tile)) {
+        if (wage !== 0) {
+          if (tile.mark === "💣") {
+            tile.cell.innerText = "💣";
+            mult = 0;
+            multi.innerText = mult;
+          } else {
+            tile.cell.innerText = "💎";
+            mult = mult * 2;
+            multi.innerText = mult;
+            clicked.push(tile);
+          }
+        }
+      }
+    };
+  }
+}
+
+const placeMines = (n) => {
+  let count = 0;
+  while (count < n) {
+    const r = Math.floor(Math.random() * 5);
+    const c = Math.floor(Math.random() * 5);
+    if (mines[r][c].mark !== "💣") {
+      mines[r][c].mark = "💣";
+      count++;
+    }
+  }
+  console.log(mines);
+};
+placeMines(5);
+</script>
+  </head>
+  <body>
+    <h1>D1 Mines</h1>
+    <p id="instructions">
+      How To Play: You start at $500. Enter your wager (It cant be above the money you currently have or negative) and hit enter. If you lose all your money you have lost
+      the game. The goal is to gather as many diamonds as possibel and take out your wins before you hit a mine!
+    </p>
+    <div id="board"></div>
+    <div id="counters">
+      <div id="counter">
+        <div id="moneyLabel">$Money$:</div>
+        <div id="money">500</div>
+      </div>
+      <div id="bet">
+        <label id="wagerLabel" for="wager">Wager: </label>
+        <input id="wager" min="0" />
+      </div>
+    </div>
+    <div id="multCash">
+    <div id="multiplier">
+      <div id="multiLabel">Current Multiplier:</div>
+      <div id="multi">1</div>
+    </div>
+    <button id="cashOut" class="favorite styled" type="button">CASH OUT</button>
+    </div>
+  <p>Uses pretend money only. Refresh the page to start over.</p></body>
+</html>
