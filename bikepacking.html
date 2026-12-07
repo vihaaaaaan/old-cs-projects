@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bikepacking Adventure</title><style>body{background:#eff3e9;color:#21392e;font:18px/1.6 system-ui;max-width:760px;margin:32px auto;padding:0 20px}h1{line-height:1.2}#log{background:white;border-radius:16px;padding:24px;min-height:180px;white-space:pre-line}button,input{font:inherit;padding:10px 16px;margin:5px;border:1px solid #446b50;border-radius:8px}button{cursor:pointer;background:#244c35;color:white}#status{font-weight:bold}small{display:block;margin-top:24px}form{display:flex;flex-wrap:wrap}input{flex:1;min-width:120px}</style><h1>Bikepacking Adventure</h1><p>Explore the campsites, protect your meals, and survive 30 nights.</p><p id="status" aria-live="polite"></p><div id="log" role="log" aria-live="polite"></div><div id="choices"></div><form id="command"><input id="input" aria-label="Command" placeholder="Try: go north" autocomplete="off"><button>Go</button></form><button id="restart">New adventure</button><small>Browser adaptation of Vihaan’s original Java adventure. Campsites, routes, animal encounters, and survival rules are preserved. Each move counts as one night.</small><script>
+const camps={"pointReyes": {"name": "Point Reyes Coast Camp", "animal": {"name": "bird", "eaten": 1, "chance": 6, "damage": 15}, "routes": {"north": "samuelP", "east": "portola", "west": "china"}}, "samuelP": {"name": "Samuel P. Taylor Camp", "animal": {"name": "bear", "eaten": 3, "chance": 2, "damage": 90}, "routes": {"south": "pointReyes", "west": "pantoll", "north": "francis"}}, "portola": {"name": "Portola camp", "animal": {"name": "squirrel", "eaten": 1, "chance": 8, "damage": 10}, "routes": {"west": "pointReyes", "east": "haypress", "north": "chabot"}}, "china": {"name": "China camp", "animal": {"name": "fox", "eaten": 2, "chance": 3, "damage": 60}, "routes": {"east": "pointReyes", "west": "olema", "north": "castle"}}, "pantoll": {"name": "Pantoll Mt. Tam Camp", "animal": null, "routes": {"east": "samuelP"}}, "francis": {"name": "Francis Beach Camp", "animal": {"name": "chipmunk", "eaten": 1, "chance": 10, "damage": 8}, "routes": {"south": "samuelP"}}, "haypress": {"name": "Haypress Camp", "animal": {"name": "raccoon", "eaten": 2, "chance": 4, "damage": 35}, "routes": {"west": "portola"}}, "chabot": {"name": "Chabot Camp", "animal": null, "routes": {"south": "portola", "north": "creekside"}}, "olema": {"name": "Olema Camp", "animal": {"name": "snake", "eaten": 1, "chance": 3, "damage": 70}, "routes": {"east": "china", "west": "moon"}}, "castle": {"name": "Castle Rock Camp", "animal": {"name": "bobcat", "eaten": 2, "chance": 4, "damage": 35}, "routes": {"south": "china", "north": "oak"}}, "moon": {"name": "Half Moon Bay Camp", "animal": null, "routes": {"east": "olema"}}, "creekside": {"name": "Creek Side Camp", "animal": null, "routes": {"south": "chabot"}}, "oak": {"name": "Live Oak Camp", "animal": null, "routes": {"south": "castle"}}};
+const originalMeals=['chili','pasta','chicken','oatmeal','salami','soup'];
+let place,meals,hp,nights,phase;
+const log=document.querySelector('#log'), status=document.querySelector('#status'),choices=document.querySelector('#choices');
+function say(s){log.textContent=s;}
+function render(){
+ status.textContent=`${camps[place].name} · ${nights}/30 nights · ${meals.length} meals · ${hp} HP`;
+ choices.replaceChildren();
+ let options=phase==='rescue'?['yes','no']:phase==='travel'?Object.keys(camps[place].routes).map(d=>'go '+d):[];
+ for(const value of options){let b=document.createElement('button');b.textContent=phase==='travel'?value+' → '+camps[camps[place].routes[value.slice(3)]].name:value;b.onclick=()=>command(value);choices.append(b);}
+ document.querySelector('#input').disabled=phase==='over';
+}
+function finish(message){phase='over';say(message+`\nYou survived ${nights} nights.`);}
+function afterTurn(){if(nights===30)finish('Congratulations! You survived 30 nights! Game Over');render();}
+function command(text){
+ text=text.trim().toLowerCase();if(phase==='over')return;
+ if(text==='quit'){finish('Adventure ended.');render();return;}
+ if(phase==='rescue'){
+  if(!['yes','no'].includes(text)){say('Type yes or no to decide whether to recover your food.');return;}
+  phase='travel';const a=camps[place].animal;
+  if(text==='no')say('You leave the food behind and get ready to ride.');
+  else {
+   const b=Math.floor(Math.random()*2),c=Math.floor(Math.random()*a.chance);
+   if(c===0){if(hp-a.damage>1){hp-=a.damage;say(`While trying to get your food back the ${a.name} attacked you. You lost ${a.damage} hitpoints.`);}else{finish(`The ${a.name} attacked and killed you. Game Over :(`);render();return;}}
+   else if(b===0){const back=originalMeals.slice(-a.eaten).reverse();meals.push(...back);say('You got back your '+back.join(' and ')+'.');}
+   else say('You did not successfully get your food back.');
+  }
+  afterTurn();return;
+ }
+ if(!text.startsWith('go ')){say('Choose a route, type “go north” (or another direction), or type “quit”.');return;}
+ const direction=text.slice(3).trim(),next=camps[place].routes[direction];
+ if(!next){say('No campsite to the '+direction);return;}
+ place=next;nights++;const a=camps[place].animal,b=Math.floor(Math.random()*2);
+ if(a&&b===1){
+  if(meals.length-a.eaten<1){finish(`The ${a.name} took the rest of your food. No more meals left, Game Over.`);render();return;}
+  const lost=[];for(let i=0;i<a.eaten;i++)lost.push(meals.pop());
+  phase='rescue';say(`The ${a.name} ate your ${lost.join(' and ')}.\nDo you want to try to get your food back? Type yes or no.`);render();
+ }else{say('No animals took your food!\nChoose your next campsite.');afterTurn();}
+}
+function restart(){place='pointReyes';meals=[...originalMeals];hp=100;nights=0;phase='travel';say('You are at Point Reyes Coast Camp.\nYour goal is to survive 30 nights. Choose a route to begin.');render();}
+document.querySelector('#command').onsubmit=e=>{e.preventDefault();const input=document.querySelector('#input');command(input.value);input.value='';};document.querySelector('#restart').onclick=restart;restart();
+</script></html>
